@@ -1,0 +1,699 @@
+{
+  "id": "sentinel_weekly_brief_2026-11-23_2026-11-29",
+  "eyebrow": "SENTINEL",
+  "title": "GEOPÓLEM SENTINEL · Brief semanal de inflexiones conflicto-ambiente",
+  "brief_title": "GEOPÓLEM SENTINEL · Brief semanal de inflexiones conflicto-ambiente",
+  "main_status": "dos acoples confirmados (Ucrania: primera helada y guerra contra la red; Ormuz: ataques a petroleros y vertidos sin balance actualizado) y una señal en observación (Gaza: nuevo sistema de lluvias); sin causalidad forzada",
+  "generated_at": "2026-11-30T07:50:00+01:00",
+  "published_at": "2026-11-30T07:50:00+01:00",
+  "window": "EDICIÓN DEL 30 DE NOVIEMBRE 2026 · DATOS DEL 23 AL 29 NOV",
+  "window_label": "EDICIÓN DEL 30 DE NOVIEMBRE 2026 · DATOS DEL 23 AL 29 NOV",
+  "week_window": {
+    "local": {
+      "start": "2026-11-23T00:00:00+01:00",
+      "end": "2026-11-29T23:59:59+01:00",
+      "timezone": "Europe/Luxembourg"
+    },
+    "utc": {
+      "start": "2026-11-22T23:00:00Z",
+      "end": "2026-11-29T22:59:59Z"
+    }
+  },
+  "summary": [
+    "Ucrania: la primera helada de la temporada (28 nov) coincidió con cortes eléctricos programados por horas en todo el país tras nuevos ataques rusos contra subestaciones.",
+    "Ucrania ya había suspendido sus exportaciones de electricidad, y la central de Zaporiyia perdió su suministro externo por 17.ª vez este año.",
+    "Ormuz: el UKMTO registró 10 incidentes en una semana, con «impacto ambiental desconocido»; el último recuento de Greenpeace y Kpler (más de 609 manchas) cierra el 19 de noviembre.",
+    "Gaza (en observación): un nuevo sistema de lluvias llega con unos 1.000 lugares en riesgo de inundación y solo 162 de 356 sitios preparados, según OCHA.",
+    "Se revisaron 38 eventos del feed SENTINEL, 33 titulares de 4 instantáneas semanales, 43 eventos NASA EONET y 84 sismos M4,5+ de USGS (8 de M5,5+); el hundimiento de la Merkury en Bengasi y el sismo de Kamchatka quedan en vigilancia sin acople ambiental confirmado."
+  ],
+  "method_note": "Se cruzaron el feed SENTINEL/GDELT de GEOPÓLEM (instantánea actual y 4 instantáneas de la semana), NASA EONET, USGS y GDACS con fuentes institucionales y periodísticas verificables (UKMTO/JMIC, Greenpeace/Kpler, ACLED, OCHA, UN News, Reuters, AP, Al Jazeera, Kyiv Independent, bne IntelliNews, EMSC). La selección prioriza impacto geopolítico, refugio, rutas marítimas, energía y capacidad estatal. Donde la evidencia no sostiene causalidad o daño medido, se etiqueta como observación.",
+  "caveat": "Se descartó la cifra de «más de 800.000 personas sin luz» (Lviv 523.000, Rivne 280.000) difundida el 28 de noviembre porque reproduce exactamente las cifras de un ataque del 28 de noviembre de 2024. Las reclamaciones de la CGRI sobre minas no están verificadas. El recuento de Greenpeace/Kpler cierra el 19 de noviembre (ventana anterior) y se usa como línea de base. El impacto de la lluvia del 28–29 de noviembre en Gaza no tiene aún balance verificado. La temperatura procede de previsiones de Ukrhydrometcentre citadas por bne IntelliNews. Correlación no implica causalidad.",
+  "source_urls": {
+    "sentinel_feed": "https://mdiaznaranjo-a11y.github.io/geopolem-public-site/data/sentinel/conflict-events.json",
+    "nasa_eonet_window": "https://eonet.gsfc.nasa.gov/api/v3/events?start=2026-11-22&end=2026-11-30&status=all",
+    "nasa_eonet_open": "https://eonet.gsfc.nasa.gov/api/v3/events?days=7&status=open",
+    "usgs_m45": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-22T23:00:00&endtime=2026-11-29T22:59:59&minmagnitude=4.5&orderby=magnitude",
+    "bne_yahoo_first_freeze": "https://www.yahoo.com/news/world/articles/russia-targets-ukraines-substations-first-173626107.html",
+    "kyivindependent_exports_halted": "https://kyivindependent.com/ukraine-stops-electricity-exports-as-russian-attacks-strain-power-grid/",
+    "un_news_security_council_energy": "https://news.un.org/en/story/2026/11/1168859",
+    "ap_zelenskyy_grid_warning": "https://apnews.com/article/russia-ukraine-war-zelenskyy-power-122f7f187eea20d4d2b659692b4c4f1e",
+    "reuters_outages_five_regions": "https://www.reuters.com/world/europe/russian-attack-damages-ukraines-energy-gas-sites-cuts-power-five-regions-2026-11-25/",
+    "aljazeera_znpp_external_power": "https://www.aljazeera.com/news/2026/11/25/russian-strikes-on-ukraine-cause-power-outages-in-five-regions",
+    "acled_winter_strikes": "https://acleddata.com/expert-comment/russia-pushes-winter-strikes-west-ukraines-power-grid-comes-under-sustained-attack",
+    "ukmto_jmic_update_117": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf",
+    "ukmto_jmic_update_118": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_118_29-nov.pdf?rev=9e8df312c250498094ab3a215c73afdb",
+    "ukmto_vra_overview_27nov": "https://www.ukmto.org/-/media/ukmto/products/20261127-ukmto_vra_overview_u.pdf?rev=e205c7ed9f124a9fb9c4f087feb9c2a8",
+    "ukmto_warning_223": "https://www.ukmto.org/-/media/ukmto/products/20261125-ukmto_warning_223-26.pdf",
+    "reuters_irgc_mines_25nov": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/",
+    "greenpeace_hormuz_map": "https://maps.greenpeace.org/maps/gpde/hormuz-strait-2026/",
+    "ahram_greenpeace_609": "https://english.ahram.org.eg/News/582914.aspx",
+    "npr_oil_slicks_24nov": "https://www.npr.org/2026/11/24/nx-s1-6051361/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
+    "thenational_rak_beaches": "https://www.thenationalnews.com/news/uae/2026/11/27/ras-al-khaimah-reopens-all-hotel-beaches-after-oil-spill/",
+    "aljazeera_gaza_1000_sites": "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn",
+    "anadolu_tribune_gaza_civil_defence": "https://tribune.com.pk/story/2642789/gaza-weather-system-threatens-13m-palestinians-with-humanitarian-disaster",
+    "gazaherald_alert_29nov": "https://gazaherald.com/2026/11/29/gaza-herald-flood-fears-mount-as-rain-hits-displaced-families-in-gaza/",
+    "ocha_sitrep_18nov": "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026",
+    "reliefweb_icrc_winter": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-working-alongside-communities-prepare-winter-rains",
+    "reuters_benghazi_merkury": "https://www.reuters.com/world/middle-east/libyas-eastern-government-suspects-drone-attack-caused-explosion-russian-ship-2026-11-22/",
+    "diplomacyandlaw_merkury_env": "https://www.diplomacyandlaw.com/post/merkury-ship",
+    "emsc_kamchatka_m67": "https://emsc-csem.org/Earthquake_information/earthquake.php?id=2096644"
+  },
+  "data_scan_counts": {
+    "sentinel_events_reviewed": 38,
+    "sentinel_feed_status": "operativo: 38 eventos en la instantánea del 2026-11-28 (7 alta, 7 media); 33 titulares únicos alta/media en 4 instantáneas de la semana",
+    "nasa_events_in_window": 43,
+    "nasa_open_events": 4,
+    "nasa_closed_events": 39,
+    "usgs_m45_plus": 84,
+    "usgs_m55_plus": 8,
+    "total_candidates": 10,
+    "selected_confirmed_couplings": 2,
+    "selected_watch_signals": 1
+  },
+  "stats": [
+    {
+      "label": "SentinelEvents",
+      "value": 38
+    },
+    {
+      "label": "NasaEventsInWindow",
+      "value": 43
+    },
+    {
+      "label": "UsgsM55Plus",
+      "value": 8
+    },
+    {
+      "label": "ConfirmedCouplings",
+      "value": 2
+    },
+    {
+      "label": "WatchSignals",
+      "value": 1
+    }
+  ],
+  "total_candidates": 10,
+  "selected_inflection_points": [
+    {
+      "id": "ukraine-grid-first-freeze",
+      "rank": 1,
+      "status": "confirmado",
+      "status_en": "confirmed",
+      "priority": "Alta",
+      "priorityEn": "High",
+      "accent": "#EF4444",
+      "location": "Ucrania (Kiev, Dnipropetrovsk, Járkov, Jersón, Zaporiyia, Kirovohrad, Sumy y el oeste del país)",
+      "lat": 50.45,
+      "lon": 30.52,
+      "headline": "Ucrania: la primera helada llega con la red eléctrica bajo ataque",
+      "headlineEn": "Ukraine: the first freeze arrives with the power grid under attack",
+      "conflict_event": "Campaña rusa contra subestaciones y redes de distribución. Las ofensivas del 24–25, 26–27 y 28 de noviembre dejaron cortes en varias regiones; Zelenski había advertido el 26 de un gran ataque inminente. El Consejo de Seguridad trató el 23 de noviembre los ataques de invierno contra la red y el transporte marítimo en el mar Negro.",
+      "conflictEventEn": "Russian campaign against substations and distribution networks. Strikes on 24–25, 26–27 and 28 November caused outages in several regions; Zelensky had warned on 26 November of an imminent major attack. The Security Council discussed winter attacks on the grid and Black Sea shipping on 23 November.",
+      "environmental_event": "Primera ola de frío de la temporada: el 28 de noviembre las temperaturas quedaron bajo cero de día y de noche en casi todo el país (previsión de Ukrhydrometcentre de -3 °C a -8 °C de noche), por un anticiclón con aire ártico seco.",
+      "environmentalEventEn": "First cold wave of the season: on 28 November temperatures stayed below zero day and night across almost the whole country (Ukrhydrometcentre forecast -3 °C to -8 °C at night), driven by an anticyclone with dry Arctic air.",
+      "coupling_type": [
+        "frío extremo",
+        "red eléctrica",
+        "calefacción y agua",
+        "seguridad nuclear"
+      ],
+      "couplingTypeEn": [
+        "extreme cold",
+        "power grid",
+        "heating and water",
+        "nuclear safety"
+      ],
+      "why_it_matters": "Importa porque la llegada del frío convierte cada daño en la red en un problema de calefacción, agua y seguridad nuclear, y aumenta la presión sobre la población mientras siguen las negociaciones.",
+      "fact": "Hecho: el 28 de noviembre, Ukrenergo aplicó cortes programados por horas a todas las categorías de consumidores, con cortes de emergencia en Zaporiyia y Dnipropetrovsk (bne IntelliNews). Ucrania suspendió la exportación de electricidad el 22 de noviembre y sus importaciones alcanzaron el nivel diario más alto desde junio (Kyiv Independent). La central de Zaporiyia, ocupada por Rusia, perdió el suministro externo por 17.ª vez este año y pasó a generadores diésel (Al Jazeera).",
+      "coupling": "Dato de acople: el mismo día en que el país quedó bajo cero, Ucrania pasó a cortes por horas en todo el territorio. En Dnipro, residentes citados por bne IntelliNews hablaban de habitaciones a 12 °C tras cinco días de cortes. ACLED señala que los ataques contra la energía casi se duplicaron en el segundo semestre de 2026 y llegaron antes que en 2025.",
+      "couplingEn": "Coupling datum: on the same day the country fell below zero, Ukraine moved to hourly cuts nationwide. In Dnipro, residents quoted by bne IntelliNews described rooms at 12 °C after five days of outages. ACLED notes strikes on energy nearly doubled in the second half of 2026 and came earlier than in 2025.",
+      "implication": "Implicación estratégica (Evaluación): Moscú usa el invierno como multiplicador de presión sobre la población y la economía ucranianas. La dependencia de tres centrales nucleares, cuya energía pasa por subestaciones atacadas, convierte la red en un riesgo de seguridad nuclear, como advirtieron 38 reguladores nucleares el 16 de noviembre (bne IntelliNews).",
+      "strategic_implication": "El frío convierte la red eléctrica en el frente decisivo del invierno.",
+      "tripolar": "Lectura tripolar (Evaluación): EE. UU. media en las negociaciones y la presión sobre la red refuerza la posición negociadora rusa. La UE sostiene a Ucrania con importaciones eléctricas y financiación, aunque el último préstamo encuentra resistencias internas. China no interviene directamente. Hipótesis: si los cortes se prolongan con frío intenso, aumentarán la salida de población y la presión sobre Kiev para aceptar condiciones.",
+      "confidence": "Alta en los cortes y el frío (fuentes oficiales ucranianas, Reuters, AP, ACLED); se descarta la cifra de «800.000 sin luz» del 28 nov por coincidir con datos de 2024",
+      "sources": [
+        {
+          "label": "bne IntelliNews (vía Yahoo)",
+          "url": "https://www.yahoo.com/news/world/articles/russia-targets-ukraines-substations-first-173626107.html"
+        },
+        {
+          "label": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-stops-electricity-exports-as-russian-attacks-strain-power-grid/"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/25/russian-strikes-on-ukraine-cause-power-outages-in-five-regions"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russian-attack-damages-ukraines-energy-gas-sites-cuts-power-five-regions-2026-11-25/"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-power-122f7f187eea20d4d2b659692b4c4f1e"
+        },
+        {
+          "label": "ACLED",
+          "url": "https://acleddata.com/expert-comment/russia-pushes-winter-strikes-west-ukraines-power-grid-comes-under-sustained-attack"
+        },
+        {
+          "label": "UN News, Consejo de Seguridad",
+          "url": "https://news.un.org/en/story/2026/11/1168859"
+        }
+      ],
+      "conflictEvent": "Campaña rusa contra subestaciones y redes de distribución. Las ofensivas del 24–25, 26–27 y 28 de noviembre dejaron cortes en varias regiones; Zelenski había advertido el 26 de un gran ataque inminente. El Consejo de Seguridad trató el 23 de noviembre los ataques de invierno contra la red y el transporte marítimo en el mar Negro.",
+      "environmentalEvent": "Primera ola de frío de la temporada: el 28 de noviembre las temperaturas quedaron bajo cero de día y de noche en casi todo el país (previsión de Ukrhydrometcentre de -3 °C a -8 °C de noche), por un anticiclón con aire ártico seco.",
+      "couplingType": [
+        "frío extremo",
+        "red eléctrica",
+        "calefacción y agua",
+        "seguridad nuclear"
+      ]
+    },
+    {
+      "id": "hormuz-tanker-war-oil-followup",
+      "rank": 2,
+      "status": "confirmado (ataques); impacto ambiental de los nuevos incidentes desconocido",
+      "status_en": "confirmed (attacks); environmental impact of new incidents unknown",
+      "priority": "Media-alta",
+      "priorityEn": "Medium-high",
+      "accent": "#F59E0B",
+      "location": "Estrecho de Ormuz / Golfo de Omán / costa norte de EAU",
+      "lat": 26.4,
+      "lon": 56.5,
+      "headline": "Ormuz: diez incidentes en una semana y un mar sin balance ambiental",
+      "headlineEn": "Hormuz: ten incidents in a week and a sea without an environmental account",
+      "conflict_event": "El UKMTO registró 10 incidentes en una semana (7 en el estrecho de Ormuz). El 22 de noviembre, tres petroleros fueron alcanzados en unos 17 minutos; el 25, otro petrolero a 18 millas al este de Khasab. El 26, un avión estadounidense inmovilizó al granelero PACIFIC ARCHER al aplicar el bloqueo. La CGRI afirma que varios petroleros chocaron con minas, sin confirmación independiente.",
+      "conflictEventEn": "UKMTO recorded 10 incidents in one week (7 in the Strait of Hormuz). On 22 November three tankers were hit within about 17 minutes; on 25 November another tanker 18 nm east of Khasab. On 26 November a US aircraft disabled the bulk carrier PACIFIC ARCHER while enforcing the blockade. The IRGC claims several tankers hit mines, without independent confirmation.",
+      "environmental_event": "Recuento acumulado de Greenpeace y Kpler: más de 609 posibles manchas y unos 21.000 km² de huella, con datos hasta el 19 de noviembre. Ras al Jaima reabrió sus playas hoteleras el 27 de noviembre; las de Umm al Quwain siguen cerradas.",
+      "environmentalEventEn": "Greenpeace/Kpler cumulative count: more than 609 possible slicks and a footprint of about 21,000 km², with data to 19 November. Ras Al Khaimah reopened its hotel beaches on 27 November; Umm Al Quwain beaches remain closed.",
+      "coupling_type": [
+        "vertidos de petróleo",
+        "ruta marítima crítica",
+        "costas"
+      ],
+      "couplingTypeEn": [
+        "oil spills",
+        "critical sea lane",
+        "coastlines"
+      ],
+      "why_it_matters": "Importa porque los ataques siguen a un ritmo de más de uno al día y los avisos oficiales repiten «impacto ambiental desconocido»: la contaminación se acumula sin un balance público actualizado.",
+      "fact": "Hecho: según el JMIC, el «daño y el impacto ambiental son desconocidos» en los tres petroleros alcanzados el 22 de noviembre, y en el ataque del 25 «no hay informe de impacto ambiental» (UKMTO). Irán dijo el 25 de noviembre que dos petroleros chocaron con minas y se incendiaron (Reuters); no hay confirmación independiente.",
+      "coupling": "Dato de acople: el último recuento de Greenpeace cierra el 19 de noviembre (más de 609 manchas). La nueva serie de ataques no tiene todavía un recuento independiente de vertidos. En la costa, Ras al Jaima y Sharjah dieron por contenido el vertido del superpetrolero Gem No 2, pero Umm al Quwain sigue sin playas (The National).",
+      "couplingEn": "Coupling datum: Greenpeace's latest count closes on 19 November (over 609 slicks). The new wave of attacks has no independent spill count yet. Onshore, Ras Al Khaimah and Sharjah declared the Gem No 2 supertanker spill contained, but Umm Al Quwain still has no beaches open (The National).",
+      "implication": "Implicación estratégica (Evaluación): el estrecho sigue abierto pero en guerra de desgaste. La falta de datos ambientales actualizados es en sí misma un riesgo: dificulta medir el daño, reclamar responsabilidades y planificar la limpieza.",
+      "strategic_implication": "El daño ambiental se acumula sin contabilidad pública.",
+      "tripolar": "Lectura tripolar (Evaluación): EE. UU. endurece el bloqueo (PACIFIC ARCHER); China y la India dependen del crudo que cruza el estrecho; Rusia se beneficia de precios altos. Los Estados del Golfo cargan con el coste costero. Hipótesis: la acumulación de daños costeros reforzará la demanda del Golfo de un mecanismo internacional de respuesta a vertidos.",
+      "confidence": "Alta en los incidentes (UKMTO/JMIC); baja en los hundimientos o minas que reclama Irán; sin dato nuevo de vertidos en la ventana",
+      "sources": [
+        {
+          "label": "UKMTO/JMIC, actualización 117",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf"
+        },
+        {
+          "label": "UKMTO, aviso 223-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261125-ukmto_warning_223-26.pdf"
+        },
+        {
+          "label": "UKMTO, resumen semanal 27 nov",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261127-ukmto_vra_overview_u.pdf?rev=e205c7ed9f124a9fb9c4f087feb9c2a8"
+        },
+        {
+          "label": "UKMTO/JMIC, actualización 118",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_118_29-nov.pdf?rev=9e8df312c250498094ab3a215c73afdb"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/"
+        },
+        {
+          "label": "Greenpeace, mapa de Ormuz",
+          "url": "https://maps.greenpeace.org/maps/gpde/hormuz-strait-2026/"
+        },
+        {
+          "label": "Ahram Online",
+          "url": "https://english.ahram.org.eg/News/582914.aspx"
+        },
+        {
+          "label": "The National",
+          "url": "https://www.thenationalnews.com/news/uae/2026/11/27/ras-al-khaimah-reopens-all-hotel-beaches-after-oil-spill/"
+        }
+      ],
+      "conflictEvent": "El UKMTO registró 10 incidentes en una semana (7 en el estrecho de Ormuz). El 22 de noviembre, tres petroleros fueron alcanzados en unos 17 minutos; el 25, otro petrolero a 18 millas al este de Khasab. El 26, un avión estadounidense inmovilizó al granelero PACIFIC ARCHER al aplicar el bloqueo. La CGRI afirma que varios petroleros chocaron con minas, sin confirmación independiente.",
+      "environmentalEvent": "Recuento acumulado de Greenpeace y Kpler: más de 609 posibles manchas y unos 21.000 km² de huella, con datos hasta el 19 de noviembre. Ras al Jaima reabrió sus playas hoteleras el 27 de noviembre; las de Umm al Quwain siguen cerradas.",
+      "couplingType": [
+        "vertidos de petróleo",
+        "ruta marítima crítica",
+        "costas"
+      ]
+    },
+    {
+      "id": "gaza-second-winter-system-watch",
+      "rank": 3,
+      "status": "observación",
+      "status_en": "watch",
+      "priority": "Media",
+      "priorityEn": "Medium",
+      "accent": "#22D3EE",
+      "location": "Gaza (Wadi Gaza, Al-Mughraqa, Az-Zahra, Deir al-Balah)",
+      "lat": 31.42,
+      "lon": 34.35,
+      "headline": "Gaza: alerta por un nuevo sistema de lluvias sobre tiendas deterioradas",
+      "headlineEn": "Gaza: alert over a new rain system hitting worn-out tents",
+      "conflict_event": "Tregua frágil y restricciones a la entrada de material de refugio. El 25 de noviembre, la UE pidió a Israel reabrir todos los pasos para la ayuda (Al Jazeera).",
+      "conflictEventEn": "Fragile truce and restrictions on entry of shelter materials. On 25 November the EU urged Israel to reopen all crossings for aid (Al Jazeera).",
+      "environmental_event": "Un nuevo sistema de bajas presiones se acercaba a final de semana; el 29 de noviembre empezó a llover en zonas dispersas y la Oficina de Medios de Gaza elevó la alerta (Gaza Herald). Aún no hay un balance verificado de daños.",
+      "environmentalEventEn": "A new low-pressure system was approaching at the end of the week; on 29 November rain began in scattered areas and the Gaza Media Office raised its alert (Gaza Herald). No verified damage count yet.",
+      "coupling_type": [
+        "lluvia e inundación",
+        "refugio",
+        "saneamiento"
+      ],
+      "couplingTypeEn": [
+        "rain and flooding",
+        "shelter",
+        "sanitation"
+      ],
+      "why_it_matters": "Importa porque las alertas locales cifran en unos 1.000 los lugares en riesgo y en 200.000 las tiendas que deben sustituirse; si la lluvia repite el patrón del 6–8 de noviembre, el problema del refugio volverá al Consejo de Seguridad.",
+      "fact": "Hecho: la Unión de Municipios de Gaza advirtió el 25 de noviembre que unos 1.000 lugares de acogida pueden inundarse y que unas 200.000 tiendas necesitan sustitución (Al Jazeera). La Defensa Civil advirtió el 27 de noviembre de que el 65% de la población vive en tiendas no aptas (Anadolu, vía Express Tribune).",
+      "coupling": "Dato de acople: según OCHA, hasta el 18 de noviembre solo se había completado la preparación en 162 de los 356 lugares identificados como vulnerables a inundaciones.",
+      "couplingEn": "Coupling datum: according to OCHA, by 18 November winter preparation had been completed at only 162 of 356 sites identified as flood-prone.",
+      "implication": "Implicación estratégica (Evaluación): cada episodio de lluvia pone a prueba la capacidad del alto el fuego de entregar mejoras visibles. Se mantiene en observación hasta que haya un balance verificado.",
+      "strategic_implication": "El invierno sigue siendo el indicador de la viabilidad de la tregua.",
+      "tripolar": "Lectura tripolar (Evaluación): EE. UU. es garante del plan de paz; la UE presiona por la apertura de pasos; Rusia y China usan el caso en foros multilaterales.",
+      "confidence": "Media (alertas de autoridades locales y OCHA; impacto de la nueva lluvia no verificado)",
+      "sources": [
+        {
+          "label": "Al Jazeera, 1.000 lugares en riesgo",
+          "url": "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn"
+        },
+        {
+          "label": "Anadolu (Express Tribune)",
+          "url": "https://tribune.com.pk/story/2642789/gaza-weather-system-threatens-13m-palestinians-with-humanitarian-disaster"
+        },
+        {
+          "label": "Gaza Herald",
+          "url": "https://gazaherald.com/2026/11/29/gaza-herald-flood-fears-mount-as-rain-hits-displaced-families-in-gaza/"
+        },
+        {
+          "label": "OCHA, informe 18 nov",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026"
+        },
+        {
+          "label": "CICR (ReliefWeb)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-working-alongside-communities-prepare-winter-rains"
+        }
+      ],
+      "conflictEvent": "Tregua frágil y restricciones a la entrada de material de refugio. El 25 de noviembre, la UE pidió a Israel reabrir todos los pasos para la ayuda (Al Jazeera).",
+      "environmentalEvent": "Un nuevo sistema de bajas presiones se acercaba a final de semana; el 29 de noviembre empezó a llover en zonas dispersas y la Oficina de Medios de Gaza elevó la alerta (Gaza Herald). Aún no hay un balance verificado de daños.",
+      "couplingType": [
+        "lluvia e inundación",
+        "refugio",
+        "saneamiento"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "ukraine-grid-first-freeze",
+      "rank": 1,
+      "status": "confirmado",
+      "status_en": "confirmed",
+      "priority": "Alta",
+      "priorityEn": "High",
+      "accent": "#EF4444",
+      "location": "Ucrania (Kiev, Dnipropetrovsk, Járkov, Jersón, Zaporiyia, Kirovohrad, Sumy y el oeste del país)",
+      "lat": 50.45,
+      "lon": 30.52,
+      "headline": "Ucrania: la primera helada llega con la red eléctrica bajo ataque",
+      "headlineEn": "Ukraine: the first freeze arrives with the power grid under attack",
+      "conflict_event": "Campaña rusa contra subestaciones y redes de distribución. Las ofensivas del 24–25, 26–27 y 28 de noviembre dejaron cortes en varias regiones; Zelenski había advertido el 26 de un gran ataque inminente. El Consejo de Seguridad trató el 23 de noviembre los ataques de invierno contra la red y el transporte marítimo en el mar Negro.",
+      "conflictEventEn": "Russian campaign against substations and distribution networks. Strikes on 24–25, 26–27 and 28 November caused outages in several regions; Zelensky had warned on 26 November of an imminent major attack. The Security Council discussed winter attacks on the grid and Black Sea shipping on 23 November.",
+      "environmental_event": "Primera ola de frío de la temporada: el 28 de noviembre las temperaturas quedaron bajo cero de día y de noche en casi todo el país (previsión de Ukrhydrometcentre de -3 °C a -8 °C de noche), por un anticiclón con aire ártico seco.",
+      "environmentalEventEn": "First cold wave of the season: on 28 November temperatures stayed below zero day and night across almost the whole country (Ukrhydrometcentre forecast -3 °C to -8 °C at night), driven by an anticyclone with dry Arctic air.",
+      "coupling_type": [
+        "frío extremo",
+        "red eléctrica",
+        "calefacción y agua",
+        "seguridad nuclear"
+      ],
+      "couplingTypeEn": [
+        "extreme cold",
+        "power grid",
+        "heating and water",
+        "nuclear safety"
+      ],
+      "why_it_matters": "Importa porque la llegada del frío convierte cada daño en la red en un problema de calefacción, agua y seguridad nuclear, y aumenta la presión sobre la población mientras siguen las negociaciones.",
+      "fact": "Hecho: el 28 de noviembre, Ukrenergo aplicó cortes programados por horas a todas las categorías de consumidores, con cortes de emergencia en Zaporiyia y Dnipropetrovsk (bne IntelliNews). Ucrania suspendió la exportación de electricidad el 22 de noviembre y sus importaciones alcanzaron el nivel diario más alto desde junio (Kyiv Independent). La central de Zaporiyia, ocupada por Rusia, perdió el suministro externo por 17.ª vez este año y pasó a generadores diésel (Al Jazeera).",
+      "coupling": "Dato de acople: el mismo día en que el país quedó bajo cero, Ucrania pasó a cortes por horas en todo el territorio. En Dnipro, residentes citados por bne IntelliNews hablaban de habitaciones a 12 °C tras cinco días de cortes. ACLED señala que los ataques contra la energía casi se duplicaron en el segundo semestre de 2026 y llegaron antes que en 2025.",
+      "couplingEn": "Coupling datum: on the same day the country fell below zero, Ukraine moved to hourly cuts nationwide. In Dnipro, residents quoted by bne IntelliNews described rooms at 12 °C after five days of outages. ACLED notes strikes on energy nearly doubled in the second half of 2026 and came earlier than in 2025.",
+      "implication": "Implicación estratégica (Evaluación): Moscú usa el invierno como multiplicador de presión sobre la población y la economía ucranianas. La dependencia de tres centrales nucleares, cuya energía pasa por subestaciones atacadas, convierte la red en un riesgo de seguridad nuclear, como advirtieron 38 reguladores nucleares el 16 de noviembre (bne IntelliNews).",
+      "strategic_implication": "El frío convierte la red eléctrica en el frente decisivo del invierno.",
+      "tripolar": "Lectura tripolar (Evaluación): EE. UU. media en las negociaciones y la presión sobre la red refuerza la posición negociadora rusa. La UE sostiene a Ucrania con importaciones eléctricas y financiación, aunque el último préstamo encuentra resistencias internas. China no interviene directamente. Hipótesis: si los cortes se prolongan con frío intenso, aumentarán la salida de población y la presión sobre Kiev para aceptar condiciones.",
+      "confidence": "Alta en los cortes y el frío (fuentes oficiales ucranianas, Reuters, AP, ACLED); se descarta la cifra de «800.000 sin luz» del 28 nov por coincidir con datos de 2024",
+      "sources": [
+        {
+          "label": "bne IntelliNews (vía Yahoo)",
+          "url": "https://www.yahoo.com/news/world/articles/russia-targets-ukraines-substations-first-173626107.html"
+        },
+        {
+          "label": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-stops-electricity-exports-as-russian-attacks-strain-power-grid/"
+        },
+        {
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/25/russian-strikes-on-ukraine-cause-power-outages-in-five-regions"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russian-attack-damages-ukraines-energy-gas-sites-cuts-power-five-regions-2026-11-25/"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-power-122f7f187eea20d4d2b659692b4c4f1e"
+        },
+        {
+          "label": "ACLED",
+          "url": "https://acleddata.com/expert-comment/russia-pushes-winter-strikes-west-ukraines-power-grid-comes-under-sustained-attack"
+        },
+        {
+          "label": "UN News, Consejo de Seguridad",
+          "url": "https://news.un.org/en/story/2026/11/1168859"
+        }
+      ],
+      "conflictEvent": "Campaña rusa contra subestaciones y redes de distribución. Las ofensivas del 24–25, 26–27 y 28 de noviembre dejaron cortes en varias regiones; Zelenski había advertido el 26 de un gran ataque inminente. El Consejo de Seguridad trató el 23 de noviembre los ataques de invierno contra la red y el transporte marítimo en el mar Negro.",
+      "environmentalEvent": "Primera ola de frío de la temporada: el 28 de noviembre las temperaturas quedaron bajo cero de día y de noche en casi todo el país (previsión de Ukrhydrometcentre de -3 °C a -8 °C de noche), por un anticiclón con aire ártico seco.",
+      "couplingType": [
+        "frío extremo",
+        "red eléctrica",
+        "calefacción y agua",
+        "seguridad nuclear"
+      ]
+    },
+    {
+      "id": "hormuz-tanker-war-oil-followup",
+      "rank": 2,
+      "status": "confirmado (ataques); impacto ambiental de los nuevos incidentes desconocido",
+      "status_en": "confirmed (attacks); environmental impact of new incidents unknown",
+      "priority": "Media-alta",
+      "priorityEn": "Medium-high",
+      "accent": "#F59E0B",
+      "location": "Estrecho de Ormuz / Golfo de Omán / costa norte de EAU",
+      "lat": 26.4,
+      "lon": 56.5,
+      "headline": "Ormuz: diez incidentes en una semana y un mar sin balance ambiental",
+      "headlineEn": "Hormuz: ten incidents in a week and a sea without an environmental account",
+      "conflict_event": "El UKMTO registró 10 incidentes en una semana (7 en el estrecho de Ormuz). El 22 de noviembre, tres petroleros fueron alcanzados en unos 17 minutos; el 25, otro petrolero a 18 millas al este de Khasab. El 26, un avión estadounidense inmovilizó al granelero PACIFIC ARCHER al aplicar el bloqueo. La CGRI afirma que varios petroleros chocaron con minas, sin confirmación independiente.",
+      "conflictEventEn": "UKMTO recorded 10 incidents in one week (7 in the Strait of Hormuz). On 22 November three tankers were hit within about 17 minutes; on 25 November another tanker 18 nm east of Khasab. On 26 November a US aircraft disabled the bulk carrier PACIFIC ARCHER while enforcing the blockade. The IRGC claims several tankers hit mines, without independent confirmation.",
+      "environmental_event": "Recuento acumulado de Greenpeace y Kpler: más de 609 posibles manchas y unos 21.000 km² de huella, con datos hasta el 19 de noviembre. Ras al Jaima reabrió sus playas hoteleras el 27 de noviembre; las de Umm al Quwain siguen cerradas.",
+      "environmentalEventEn": "Greenpeace/Kpler cumulative count: more than 609 possible slicks and a footprint of about 21,000 km², with data to 19 November. Ras Al Khaimah reopened its hotel beaches on 27 November; Umm Al Quwain beaches remain closed.",
+      "coupling_type": [
+        "vertidos de petróleo",
+        "ruta marítima crítica",
+        "costas"
+      ],
+      "couplingTypeEn": [
+        "oil spills",
+        "critical sea lane",
+        "coastlines"
+      ],
+      "why_it_matters": "Importa porque los ataques siguen a un ritmo de más de uno al día y los avisos oficiales repiten «impacto ambiental desconocido»: la contaminación se acumula sin un balance público actualizado.",
+      "fact": "Hecho: según el JMIC, el «daño y el impacto ambiental son desconocidos» en los tres petroleros alcanzados el 22 de noviembre, y en el ataque del 25 «no hay informe de impacto ambiental» (UKMTO). Irán dijo el 25 de noviembre que dos petroleros chocaron con minas y se incendiaron (Reuters); no hay confirmación independiente.",
+      "coupling": "Dato de acople: el último recuento de Greenpeace cierra el 19 de noviembre (más de 609 manchas). La nueva serie de ataques no tiene todavía un recuento independiente de vertidos. En la costa, Ras al Jaima y Sharjah dieron por contenido el vertido del superpetrolero Gem No 2, pero Umm al Quwain sigue sin playas (The National).",
+      "couplingEn": "Coupling datum: Greenpeace's latest count closes on 19 November (over 609 slicks). The new wave of attacks has no independent spill count yet. Onshore, Ras Al Khaimah and Sharjah declared the Gem No 2 supertanker spill contained, but Umm Al Quwain still has no beaches open (The National).",
+      "implication": "Implicación estratégica (Evaluación): el estrecho sigue abierto pero en guerra de desgaste. La falta de datos ambientales actualizados es en sí misma un riesgo: dificulta medir el daño, reclamar responsabilidades y planificar la limpieza.",
+      "strategic_implication": "El daño ambiental se acumula sin contabilidad pública.",
+      "tripolar": "Lectura tripolar (Evaluación): EE. UU. endurece el bloqueo (PACIFIC ARCHER); China y la India dependen del crudo que cruza el estrecho; Rusia se beneficia de precios altos. Los Estados del Golfo cargan con el coste costero. Hipótesis: la acumulación de daños costeros reforzará la demanda del Golfo de un mecanismo internacional de respuesta a vertidos.",
+      "confidence": "Alta en los incidentes (UKMTO/JMIC); baja en los hundimientos o minas que reclama Irán; sin dato nuevo de vertidos en la ventana",
+      "sources": [
+        {
+          "label": "UKMTO/JMIC, actualización 117",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf"
+        },
+        {
+          "label": "UKMTO, aviso 223-26",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261125-ukmto_warning_223-26.pdf"
+        },
+        {
+          "label": "UKMTO, resumen semanal 27 nov",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261127-ukmto_vra_overview_u.pdf?rev=e205c7ed9f124a9fb9c4f087feb9c2a8"
+        },
+        {
+          "label": "UKMTO/JMIC, actualización 118",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_118_29-nov.pdf?rev=9e8df312c250498094ab3a215c73afdb"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/"
+        },
+        {
+          "label": "Greenpeace, mapa de Ormuz",
+          "url": "https://maps.greenpeace.org/maps/gpde/hormuz-strait-2026/"
+        },
+        {
+          "label": "Ahram Online",
+          "url": "https://english.ahram.org.eg/News/582914.aspx"
+        },
+        {
+          "label": "The National",
+          "url": "https://www.thenationalnews.com/news/uae/2026/11/27/ras-al-khaimah-reopens-all-hotel-beaches-after-oil-spill/"
+        }
+      ],
+      "conflictEvent": "El UKMTO registró 10 incidentes en una semana (7 en el estrecho de Ormuz). El 22 de noviembre, tres petroleros fueron alcanzados en unos 17 minutos; el 25, otro petrolero a 18 millas al este de Khasab. El 26, un avión estadounidense inmovilizó al granelero PACIFIC ARCHER al aplicar el bloqueo. La CGRI afirma que varios petroleros chocaron con minas, sin confirmación independiente.",
+      "environmentalEvent": "Recuento acumulado de Greenpeace y Kpler: más de 609 posibles manchas y unos 21.000 km² de huella, con datos hasta el 19 de noviembre. Ras al Jaima reabrió sus playas hoteleras el 27 de noviembre; las de Umm al Quwain siguen cerradas.",
+      "couplingType": [
+        "vertidos de petróleo",
+        "ruta marítima crítica",
+        "costas"
+      ]
+    },
+    {
+      "id": "gaza-second-winter-system-watch",
+      "rank": 3,
+      "status": "observación",
+      "status_en": "watch",
+      "priority": "Media",
+      "priorityEn": "Medium",
+      "accent": "#22D3EE",
+      "location": "Gaza (Wadi Gaza, Al-Mughraqa, Az-Zahra, Deir al-Balah)",
+      "lat": 31.42,
+      "lon": 34.35,
+      "headline": "Gaza: alerta por un nuevo sistema de lluvias sobre tiendas deterioradas",
+      "headlineEn": "Gaza: alert over a new rain system hitting worn-out tents",
+      "conflict_event": "Tregua frágil y restricciones a la entrada de material de refugio. El 25 de noviembre, la UE pidió a Israel reabrir todos los pasos para la ayuda (Al Jazeera).",
+      "conflictEventEn": "Fragile truce and restrictions on entry of shelter materials. On 25 November the EU urged Israel to reopen all crossings for aid (Al Jazeera).",
+      "environmental_event": "Un nuevo sistema de bajas presiones se acercaba a final de semana; el 29 de noviembre empezó a llover en zonas dispersas y la Oficina de Medios de Gaza elevó la alerta (Gaza Herald). Aún no hay un balance verificado de daños.",
+      "environmentalEventEn": "A new low-pressure system was approaching at the end of the week; on 29 November rain began in scattered areas and the Gaza Media Office raised its alert (Gaza Herald). No verified damage count yet.",
+      "coupling_type": [
+        "lluvia e inundación",
+        "refugio",
+        "saneamiento"
+      ],
+      "couplingTypeEn": [
+        "rain and flooding",
+        "shelter",
+        "sanitation"
+      ],
+      "why_it_matters": "Importa porque las alertas locales cifran en unos 1.000 los lugares en riesgo y en 200.000 las tiendas que deben sustituirse; si la lluvia repite el patrón del 6–8 de noviembre, el problema del refugio volverá al Consejo de Seguridad.",
+      "fact": "Hecho: la Unión de Municipios de Gaza advirtió el 25 de noviembre que unos 1.000 lugares de acogida pueden inundarse y que unas 200.000 tiendas necesitan sustitución (Al Jazeera). La Defensa Civil advirtió el 27 de noviembre de que el 65% de la población vive en tiendas no aptas (Anadolu, vía Express Tribune).",
+      "coupling": "Dato de acople: según OCHA, hasta el 18 de noviembre solo se había completado la preparación en 162 de los 356 lugares identificados como vulnerables a inundaciones.",
+      "couplingEn": "Coupling datum: according to OCHA, by 18 November winter preparation had been completed at only 162 of 356 sites identified as flood-prone.",
+      "implication": "Implicación estratégica (Evaluación): cada episodio de lluvia pone a prueba la capacidad del alto el fuego de entregar mejoras visibles. Se mantiene en observación hasta que haya un balance verificado.",
+      "strategic_implication": "El invierno sigue siendo el indicador de la viabilidad de la tregua.",
+      "tripolar": "Lectura tripolar (Evaluación): EE. UU. es garante del plan de paz; la UE presiona por la apertura de pasos; Rusia y China usan el caso en foros multilaterales.",
+      "confidence": "Media (alertas de autoridades locales y OCHA; impacto de la nueva lluvia no verificado)",
+      "sources": [
+        {
+          "label": "Al Jazeera, 1.000 lugares en riesgo",
+          "url": "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn"
+        },
+        {
+          "label": "Anadolu (Express Tribune)",
+          "url": "https://tribune.com.pk/story/2642789/gaza-weather-system-threatens-13m-palestinians-with-humanitarian-disaster"
+        },
+        {
+          "label": "Gaza Herald",
+          "url": "https://gazaherald.com/2026/11/29/gaza-herald-flood-fears-mount-as-rain-hits-displaced-families-in-gaza/"
+        },
+        {
+          "label": "OCHA, informe 18 nov",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026"
+        },
+        {
+          "label": "CICR (ReliefWeb)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-working-alongside-communities-prepare-winter-rains"
+        }
+      ],
+      "conflictEvent": "Tregua frágil y restricciones a la entrada de material de refugio. El 25 de noviembre, la UE pidió a Israel reabrir todos los pasos para la ayuda (Al Jazeera).",
+      "environmentalEvent": "Un nuevo sistema de bajas presiones se acercaba a final de semana; el 29 de noviembre empezó a llover en zonas dispersas y la Oficina de Medios de Gaza elevó la alerta (Gaza Herald). Aún no hay un balance verificado de daños.",
+      "couplingType": [
+        "lluvia e inundación",
+        "refugio",
+        "saneamiento"
+      ]
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "benghazi-merkury",
+      "location": "Libia / puerto de Bengasi",
+      "note": "Ucrania hundió la corbeta rusa Merkury el 22 de noviembre. Imágenes satelitales del 28 muestran barreras flotantes alrededor del casco; no hay confirmación pública de contaminación (Diplomacy & Law, 24 nov). Se vigila un posible vertido."
+    },
+    {
+      "id": "kamchatka",
+      "location": "Rusia / Kamchatka",
+      "note": "Sismo M6,7 a 190 km de profundidad, a unos 85 km de Petropávlovsk-Kamchatski; alerta USGS verde, sin tsunami ni daños (EMSC)."
+    },
+    {
+      "id": "floods",
+      "location": "Eslovenia, Bolivia, Argentina",
+      "note": "Inundaciones registradas por NASA EONET (24–25 nov) sin conflicto asociado."
+    },
+    {
+      "id": "quakes",
+      "location": "Vanuatu, Mauricio-Reunión, islas Balleny",
+      "note": "Sismos M5,9–6,5 con alerta USGS verde, lejos de zonas de conflicto."
+    },
+    {
+      "id": "gulf-finland",
+      "location": "Golfo de Finlandia",
+      "note": "Ataque ucraniano con drones contra un carguero ruso (21 nov); sin evento ambiental informado."
+    },
+    {
+      "id": "gulf-aden",
+      "location": "Golfo de Adén",
+      "note": "Abordaje del portacontenedores MARSA VIRGO (28 nov); sin impacto ambiental."
+    },
+    {
+      "id": "sahel-fires",
+      "location": "Sahel y Sudán del Sur",
+      "note": "Incendios de estación seca detectados por EONET; patrón estacional."
+    }
+  ],
+  "best_short_candidate": {
+    "id": "ukraine-grid-first-freeze-short",
+    "title": "Ucrania: el frío como arma",
+    "reason": "Es el acople más claro de la semana: un evento físico medido (la primera helada) coincide con una decisión operativa verificada (cortes por horas en todo el país), tiene lectura tripolar directa y no repite el Short de la semana pasada (Ormuz)."
+  },
+  "bestShort": {
+    "id": "ukraine-grid-first-freeze-short",
+    "title": "Ucrania: el frío como arma",
+    "reason": "Es el acople más claro de la semana: un evento físico medido (la primera helada) coincide con una decisión operativa verificada (cortes por horas en todo el país), tiene lectura tripolar directa y no repite el Short de la semana pasada (Ormuz)."
+  },
+  "short_script": {
+    "title": "Ucrania: el frío como arma",
+    "hook_3s": "El primer día bajo cero, Ucrania pasó a cortes de luz por horas en todo el país.",
+    "scene_1": "Hecho: Rusia ataca subestaciones y redes de distribución. El 28 de noviembre, Ukrenergo aplicó cortes por horas a todos los consumidores, y Ucrania ya había dejado de exportar electricidad.",
+    "scene_2": "Dato de acople: ese mismo día, el país quedó bajo cero de día y de noche, con previsiones de hasta ocho grados bajo cero. La central de Zaporiyia perdió su conexión externa por 17.ª vez este año.",
+    "scene_3": "Implicación estratégica: EE. UU. media, Rusia usa el invierno como presión y la UE sostiene la red ucraniana con importaciones y financiación. El frío entra en la mesa de negociación.",
+    "close": "¿Puede el invierno decidir una negociación? Analista jefe · María del Carmen Díaz Naranjo\n\nGEOPÓLEM. Bienvenidos al tablero.",
+    "visuals": [
+      "Mapa de Ucrania en navy/teal con isotermas bajo cero apareciendo",
+      "Subestaciones marcadas en rojo y regiones con cortes",
+      "Contador de temperatura: 0 °C → -8 °C",
+      "Icono de la central de Zaporiyia con el aviso «17.ª pérdida de suministro externo»",
+      "Flechas: EE. UU. (mediación), Rusia (presión), UE (importaciones)",
+      "Línea de fuente: Ukrenergo · Ukrhydrometcentre · ACLED",
+      "Cierre: logo, BIENVENIDOS AL TABLERO, firma y pregunta CTA en rojo"
+    ],
+    "english_subtitles": [
+      "On its first day below zero, Ukraine moved to hourly power cuts nationwide.",
+      "Russia is hitting substations and distribution networks.",
+      "On 28 November, Ukrenergo applied hourly cuts to all consumers.",
+      "Ukraine had already stopped exporting electricity.",
+      "That day, the country stayed below zero day and night, down to minus eight.",
+      "The Zaporizhzhia plant lost external power for the 17th time this year.",
+      "The US mediates, Russia uses winter as leverage, the EU keeps Ukraine's grid supplied.",
+      "Can winter decide a negotiation? GEOPÓLEM. Welcome to the board."
+    ],
+    "hashtags": [
+      "#GEOPÓLEM",
+      "#Ucrania",
+      "#Energía",
+      "#Invierno",
+      "#Geopolítica"
+    ]
+  },
+  "tags": [
+    "#GEOPÓLEM",
+    "#SENTINEL",
+    "#Ucrania",
+    "#Energía",
+    "#Ormuz",
+    "#Gaza",
+    "#Tripolaridad",
+    "#OSINT"
+  ],
+  "dataUrl": "./data/sentinel/weekly-brief.json",
+  "archiveUrl": "./data/sentinel/sentinel_weekly_brief_2026-11-23_2026-11-29.json",
+  "markdownUrl": "./data/sentinel/weekly-brief-2026-11-30.md",
+  "close": "GEOPÓLEM. Bienvenidos al tablero.",
+  "layerLabel": "Acople ambiental significativo",
+  "monitor_layer": {
+    "label": "Acople ambiental significativo",
+    "status": "2 confirmados · 1 en observación",
+    "items": [
+      {
+        "id": "ukraine-grid-first-freeze",
+        "location": "Ucrania (Kiev, Dnipropetrovsk, Járkov, Jersón, Zaporiyia, Kirovohrad, Sumy y el oeste del país)",
+        "status": "confirmado",
+        "priority": "Alta",
+        "accent": "#EF4444",
+        "lat": 50.45,
+        "lon": 30.52
+      },
+      {
+        "id": "hormuz-tanker-war-oil-followup",
+        "location": "Estrecho de Ormuz / Golfo de Omán / costa norte de EAU",
+        "status": "confirmado (ataques); impacto ambiental de los nuevos incidentes desconocido",
+        "priority": "Media-alta",
+        "accent": "#F59E0B",
+        "lat": 26.4,
+        "lon": 56.5
+      },
+      {
+        "id": "gaza-second-winter-system-watch",
+        "location": "Gaza (Wadi Gaza, Al-Mughraqa, Az-Zahra, Deir al-Balah)",
+        "status": "observación",
+        "priority": "Media",
+        "accent": "#22D3EE",
+        "lat": 31.42,
+        "lon": 34.35
+      }
+    ]
+  },
+  "media_publication": {
+    "status": "prepared",
+    "published_at": "2026-11-30T07:50:00+01:00",
+    "youtube_long": {
+      "title": "GEOPÓLEM SENTINEL · Ucrania, Ormuz y Gaza: el tablero conflicto-ambiente",
+      "url": "./data/sentinel/weekly-brief-2026-11-30.md",
+      "format": "guion editorial",
+      "duration": "4-6 min"
+    },
+    "youtube_short": {
+      "title": "Ucrania: el frío como arma | GEOPÓLEM SENTINEL",
+      "url": "./data/sentinel/weekly-brief-2026-11-30.md#short-del-martes",
+      "format": "9:16 guion",
+      "duration": "45-55 s"
+    },
+    "editorial_note": "No se publicó video en YouTube ni en redes automáticamente. El guion del Short queda listo para revisión y aprobación editorial."
+  },
+  "mediaPublication": {
+    "status": "prepared",
+    "published_at": "2026-11-30T07:50:00+01:00",
+    "youtube_long": {
+      "title": "GEOPÓLEM SENTINEL · Ucrania, Ormuz y Gaza: el tablero conflicto-ambiente",
+      "url": "./data/sentinel/weekly-brief-2026-11-30.md",
+      "format": "guion editorial",
+      "duration": "4-6 min"
+    },
+    "youtube_short": {
+      "title": "Ucrania: el frío como arma | GEOPÓLEM SENTINEL",
+      "url": "./data/sentinel/weekly-brief-2026-11-30.md#short-del-martes",
+      "format": "9:16 guion",
+      "duration": "45-55 s"
+    },
+    "editorial_note": "No se publicó video en YouTube ni en redes automáticamente. El guion del Short queda listo para revisión y aprobación editorial."
+  }
+}

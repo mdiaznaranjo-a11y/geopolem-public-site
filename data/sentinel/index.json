@@ -1,10 +1,17 @@
 {
   "project": "GEOPÓLEM",
   "collection": "SENTINEL · Brief semanal de inflexiones conflicto-ambiente",
-  "updated_at": "2026-11-23T07:55:00+01:00",
+  "updated_at": "2026-11-30T07:50:00+01:00",
   "latest": "./weekly-brief.json",
   "feed": "./conflict-events.json",
   "items": [
+    {
+      "date": "2026-11-30",
+      "window": "EDICIÓN DEL 30 DE NOVIEMBRE 2026 · DATOS DEL 23 AL 29 NOV",
+      "status": "dos acoples confirmados (Ucrania: primera helada y guerra contra la red; Ormuz: ataques a petroleros y vertidos sin balance actualizado) y una señal en observación (Gaza: nuevo sistema de lluvias); sin causalidad forzada",
+      "json": "./sentinel_weekly_brief_2026-11-23_2026-11-29.json",
+      "markdown": "./weekly-brief-2026-11-30.md"
+    },
     {
       "date": "2026-11-23",
       "window": "EDICIÓN DEL 23 DE NOVIEMBRE 2026 · DATOS DEL 16 AL 22 NOV",
