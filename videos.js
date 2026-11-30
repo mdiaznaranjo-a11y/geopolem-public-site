@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'venezuela-opep-quien-decide',
+    title: '¿Quién decide cuando Venezuela se sienta en la OPEP?',
+    category: 'energia', language: 'ES', subtitles: ['ES'], duration: '18:59',
+    description: 'Una cuenta, dos cifras de producción y cuatro escenarios. Aprende a distinguir una señal de presión de una prueba de que Caracas cambió su posición.',
+    poster: './venezuela-opep-quien-decide/miniatura.jpg',
+    webUrl: './venezuela-opep-quien-decide/',
+    episodeLabel: 'Ver el análisis completo',
+    youtubeUrl: 'https://www.youtube.com/watch?v=3CksQECKI6w',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'sentinel-lo-que-viene-2026-11-23-29',
     src: './assets/videos/geopolem_sentinel_2026_11_23_29_revista.mp4',
     poster: './assets/videos/posters/geopolem_sentinel_2026_11_23_29_revista.jpg',

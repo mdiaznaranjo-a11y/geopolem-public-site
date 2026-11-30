@@ -4,7 +4,7 @@ import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client';
 import htm from 'https://esm.sh/htm@3.1.1';
 import { FOCOS, CATEGORIES, REGIONS, SYSTEMA_NODES, SYSTEMA_LINKS, BRIEF_DIARIO, KPIS, MILEX, DOCTRINA, SENTINEL_BRIEF, PLAN_Z, FICHA_VENTAJA, WAICO_INVESTIGACION, CONFLICTOS_ACTIVOS, CONFLICT_WATCHLIST_2026, CABLES_SUBMARINOS } from './data.js?v=sentinel-weekly-20261102';
 import { CONTINENTS, MAP_W, MAP_H, project } from './worldmap.js';
-import { VIDEOS, VIDEO_CATEGORIES } from './videos.js?v=greenland-short-clean-20260924';
+import { VIDEOS, VIDEO_CATEGORIES } from './videos.js?v=venezuela-opep-20261130';
 import { loadWatchlistFocos } from './api-adapter.js';
 
 const html = htm.bind(React.createElement);
@@ -2361,6 +2361,9 @@ function EditorWorkspace({ t, focos, onCreate, onDelete, onPasswordChange, histo
    Sala audiovisual · Video Intelligence
    ======================================================================== */
 function VideoCard({ video, copy, onOpen }) {
+  if (video.episodeLabel && video.webUrl) {
+    onOpen = () => window.location.assign(video.webUrl);
+  }
   const cat = VIDEO_CATEGORIES[video.category] || { label: video.category, tone: 'cyan', accent: '#22d3ee' };
   const tone = TONE_TO_COLOR[cat.tone] || TONE_TO_COLOR.cyan;
   const isVertical = video.orientation === 'vertical';
@@ -2429,7 +2432,7 @@ function VideoCard({ video, copy, onOpen }) {
         </div>
         <button onClick=${onOpen}
           class="px-2.5 py-1 rounded border border-radar/40 text-radar text-[10.5px] font-mono uppercase tracking-widest hover:bg-radar/10 transition">
-          ${copy.play}
+          ${video.episodeLabel || copy.play}
         </button>
       </div>
     </div>
