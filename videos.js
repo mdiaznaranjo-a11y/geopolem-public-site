@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'por-que-ahora-venezuela-renace',
+    title: '¿Por qué ahora? Venezuela Renace leído con lápiz rojo',
+    category: 'energia', language: 'ES', subtitles: ['ES'], duration: '12:07',
+    description: 'Una deuda de 237.544 millones, terremotos y cuatro silencios. Aprende a preguntar quién firma hoy lo que otro tendrá que pagar mañana.',
+    poster: './por-que-ahora-venezuela-renace/miniatura.jpg',
+    webUrl: './por-que-ahora-venezuela-renace/',
+    episodeLabel: 'Ver el análisis completo',
+    youtubeUrl: 'https://www.youtube.com/watch?v=Aooc4tgq9Q4',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'la-duda-como-arma',
     title: 'La duda como arma',
     category: 'soberania', language: 'ES', subtitles: ['ES', 'EN'], duration: '8:31',
