@@ -44,12 +44,12 @@ export const VIDEOS = [
   {
     id: 'la-duda-como-arma',
     title: 'La duda como arma',
-    category: 'soberania', language: 'ES', subtitles: ['ES'], duration: '8:01',
+    category: 'soberania', language: 'ES', subtitles: ['ES', 'EN'], duration: '8:31',
     description: '1.612 mensajes sobre fraude y un lunes en silencio. Aprende a preguntar «¿de dónde viene?» antes de «¿es cierto?».',
     poster: './la-duda-como-arma/miniatura.jpg',
     webUrl: './la-duda-como-arma/',
     episodeLabel: 'Ver el análisis completo',
-    youtubeUrl: 'https://www.youtube.com/watch?v=vYlez6HGKr8',
+    youtubeUrl: 'https://www.youtube.com/watch?v=WSF2feLHzvc',
     orientation: 'horizontal', featured: false,
   },
   {
