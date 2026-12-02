@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'la-duda-como-arma',
+    title: 'La duda como arma',
+    category: 'soberania', language: 'ES', subtitles: ['ES', 'EN'], duration: '8:31',
+    description: '1.612 mensajes sobre fraude y un lunes en silencio. Aprende a preguntar «¿de dónde viene?» antes de «¿es cierto?».',
+    poster: './la-duda-como-arma/miniatura.jpg',
+    webUrl: './la-duda-como-arma/',
+    episodeLabel: 'Ver el análisis completo',
+    youtubeUrl: 'https://www.youtube.com/watch?v=WSF2feLHzvc',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'venezuela-opep-quien-decide',
     title: '¿Quién decide cuando Venezuela se sienta en la OPEP?',
     category: 'energia', language: 'ES', subtitles: ['ES'], duration: '18:59',
