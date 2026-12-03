@@ -2,177 +2,185 @@
   "events": [
     {
       "actors": [
+        "Pakistan"
+      ],
+      "domain": "thenews.com.pk",
+      "id": "evt_85131f028f67e3e7",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "russia",
+        "nato"
+      ],
+      "matched_themes": [
+        "war",
+        "conflict"
+      ],
+      "region": "Europa del Este",
+      "score": 9.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 5.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "Pakistan",
+      "tier": "high",
+      "title": "Rubio warns Russia - Ukraine conflict could  metastasize  into other nations amid NATO airspace threats",
+      "tone": null,
+      "url": "https://www.thenews.com.pk/latest/1426153-rubio-warns-russia-ukraine-conflict-could-metastasize-into-other-nations-amid-nato-airspace-threats"
+    },
+    {
+      "actors": [
         "United States"
       ],
-      "domain": "tomshardware.com",
-      "id": "evt_fff1d6a6afef6b78",
+      "domain": "investmentwatchblog.com",
+      "id": "evt_4fe9dba50b152521",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "russia",
+        "israel"
+      ],
+      "matched_themes": [
+        "war",
+        "blockade"
+      ],
+      "region": "Europa del Este",
+      "score": 9.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 5.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "US Expands De facto Blockade on Russia Through EU , Launders War on Russia in Ukraine Through Israel",
+      "tone": null,
+      "url": "https://www.investmentwatchblog.com/us-expands-de-facto-blockade-on-russia-through-eu-launders-war-on-russia-in-ukraine-through-israel/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "investmentwatchblog.com",
+      "id": "evt_67ca6502d082ac51",
       "language": "English",
       "matched_regions": [
         "russia",
         "russian"
       ],
       "matched_themes": [
-        "drone",
-        "deploy"
+        "war",
+        "nuclear"
       ],
       "region": "Eurasia",
-      "score": 7.0,
+      "score": 8.5,
       "score_breakdown": {
         "region": 3.5,
-        "themes": 3.5,
+        "themes": 5.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
+      "seen_date": "20261203T023000Z",
       "source_country": "United States",
       "tier": "high",
-      "title": "Russian firm deploys brain - implanted pigeons as remote - controlled biodrones with cameras pigeons offer hours - long aerial photography services without drone permits",
+      "title": "We Will Stop At Nothing : Putin Nuclear Warning , Russians Get A Manual for Surviving Armageddon",
       "tone": null,
-      "url": "https://www.tomshardware.com/tech-industry/drones/russian-firm-deploys-brain-implanted-pigeons-as-remote-controlled-biodrones-with-cameras-pigeons-offer-hours-long-aerial-photography-services-without-drone-permits"
+      "url": "https://www.investmentwatchblog.com/we-will-stop-at-nothing-putins-nuclear-warning-russians-get-a-manual-for-surviving-armageddon/"
     },
     {
       "actors": [
-        "United Kingdom"
+        "Singapore"
       ],
-      "domain": "eveningnews24.co.uk",
-      "id": "evt_8bd357e0c18dcf91",
+      "domain": "asiaone.com",
+      "id": "evt_dce4e8a63424c901",
       "language": "English",
       "matched_regions": [
-        "gaza",
-        "hamas"
+        "russia",
+        "russian",
+        "kyiv"
       ],
       "matched_themes": [
-        "ceasefire"
+        "attack"
       ],
-      "region": "MENA",
-      "score": 5.0,
+      "region": "Eurasia",
+      "score": 5.5,
       "score_breakdown": {
-        "region": 3.5,
+        "region": 4.0,
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
-      "source_country": "United Kingdom",
+      "seen_date": "20261203T033000Z",
+      "source_country": "Singapore",
       "tier": "medium",
-      "title": "Hamas urges real ceasefire in Gaza and repeats commitment to disarm",
+      "title": "Russian attacks in Kyiv and Kharkiv kill 14 people , Ukrainian officials say",
       "tone": null,
-      "url": "https://www.eveningnews24.co.uk/news/national/26773511.hamas-urges-real-ceasefire-gaza-repeats-commitment-disarm/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "stardem.com",
-      "id": "evt_384c1cc556c8623b",
-      "language": "English",
-      "matched_regions": [
-        "gaza",
-        "hamas"
-      ],
-      "matched_themes": [
-        "ceasefire"
-      ],
-      "region": "MENA",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Hamas urges real ceasefire in Gaza and repeats commitment to disarm , and other Mideast news",
-      "tone": null,
-      "url": "http://www.stardem.com/ap/nation/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/article_4e281090-a3eb-5ebd-9771-d2f3f6369cb1.html"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "falmouthpacket.co.uk",
-      "id": "evt_46d4414852447e68",
-      "language": "English",
-      "matched_regions": [
-        "gaza",
-        "hamas"
-      ],
-      "matched_themes": [
-        "ceasefire"
-      ],
-      "region": "MENA",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "United Kingdom",
-      "tier": "medium",
-      "title": "Hamas urges real ceasefire in Gaza and repeats commitment to disarm",
-      "tone": null,
-      "url": "https://www.falmouthpacket.co.uk/news/national/26773511.hamas-urges-real-ceasefire-gaza-repeats-commitment-disarm/"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "focus.de",
-      "id": "evt_23bd02f67a997bf9",
-      "language": "German",
-      "matched_regions": [
-        "nato"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 4.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "Germany",
-      "tier": "medium",
-      "title": "Polen ist bereit , Truppen gegen Russland im Baltikum zu entsenden , ohne auf die Anwendung von Artikel 5 des Nato - Vertrags zu warten",
-      "tone": null,
-      "url": "https://www.focus.de/politik/ausland/polen-ist-bereit-truppen-gegen-russland-im-baltikum-zu-entsenden-ohne-auf-die-anwendung-von-artikel-5-des-nato-vertrags-zu-warten_2e492f09-de14-409c-8f38-a1014b25d9c0.html"
+      "url": "https://www.asiaone.com/world/russian-attacks-kyiv-and-kharkiv-kill-14-people-ukrainian-officials-say"
     },
     {
       "actors": [
         "India"
       ],
-      "domain": "timesofindia.indiatimes.com",
-      "id": "evt_0028b1cc9a51a237",
+      "domain": "prokerala.com",
+      "id": "evt_deba36110a69d4b7",
       "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war",
-        "attack"
+      "matched_regions": [
+        "hezbollah"
       ],
-      "region": "Global",
-      "score": 4.5,
+      "matched_themes": [
+        "clash",
+        "clashes"
+      ],
+      "region": "MENA",
+      "score": 5.5,
       "score_breakdown": {
-        "region": 0.0,
-        "themes": 4.5,
+        "region": 1.5,
+        "themes": 4.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
+      "seen_date": "20261203T023000Z",
       "source_country": "India",
       "tier": "medium",
-      "title": "Anwar Ibrahim :  Risk of political violence : Malaysian PM Anwar Ibrahim postpones Bangladesh trip over unrest , cites arson attack on Yunus home",
+      "title": "Clashes continue as Hezbollah supporters protest over explosives case",
       "tone": null,
-      "url": "https://timesofindia.indiatimes.com/world/south-asia/risk-of-political-violence-malaysian-pm-anwar-ibrahim-postpones-bangladesh-trip-over-unrest-cites-arson-attack-on-yunuss-home/articleshow/136290231.cms"
+      "url": "https://www.prokerala.com/news/articles/a1844095.html"
     },
     {
       "actors": [
-        "Germany"
+        "Yemen"
       ],
-      "domain": "fnp.de",
-      "id": "evt_7ae4196e8b363f1e",
-      "language": "German",
+      "domain": "khabaragency.net",
+      "id": "evt_cac63f1dea14a952",
+      "language": "English",
+      "matched_regions": [
+        "houthi"
+      ],
+      "matched_themes": [
+        "drone",
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T033000Z",
+      "source_country": "Yemen",
+      "tier": "medium",
+      "title": "Houthi Drone Strike Kills Four Children from Displaced Family in Lahj",
+      "tone": null,
+      "url": "https://www.khabaragency.net/news256596.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "investmentwatchblog.com",
+      "id": "evt_f10947eceb483995",
+      "language": "English",
       "matched_regions": [
         "nato"
       ],
@@ -186,100 +194,98 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Germany",
+      "seen_date": "20261203T023000Z",
+      "source_country": "United States",
       "tier": "medium",
-      "title": "NATO probt im Untergrund – Experte warnt vor „ Todesfallen  Russlands",
+      "title": "NATO warns united kingdom to prepare for war by 2030 . Civil servants told 7 days of supplies , public told 3 .",
       "tone": null,
-      "url": "http://www.fnp.de/politik/angesichts-der-bedrohung-durch-russland-zieht-sich-die-nato-unter-die-erde-zurueck-zr-94614104.html"
+      "url": "https://www.investmentwatchblog.com/nato-warns-uk-to-prepare-for-war-by-2030-civil-servants-told-7-days-of-supplies-public-told-3/"
     },
     {
       "actors": [
-        "Canada"
+        "Australia"
       ],
-      "domain": "winnipegfreepress.com",
-      "id": "evt_aee038d345a473f1",
+      "domain": "gleninnesexaminer.com.au",
+      "id": "evt_2806241a4f0dc7b3",
       "language": "English",
       "matched_regions": [
-        "sudan"
+        "afghan"
       ],
       "matched_themes": [
         "war"
       ],
-      "region": "Cuerno de África",
-      "score": 4.5,
+      "region": "Asia del Sur",
+      "score": 4.0,
       "score_breakdown": {
-        "region": 1.5,
+        "region": 1.0,
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Canada",
+      "seen_date": "20261203T033000Z",
+      "source_country": "Australia",
       "tier": "medium",
-      "title": "Tide shifts in Sudan war as commanders defect from a notorious militia – Winnipeg Free Press",
+      "title": "Very best : Victoria Cross awarded to Afghanistan vet",
       "tone": null,
-      "url": "https://www.winnipegfreepress.com/world/2026/11/30/tide-shifts-in-sudans-war-as-commanders-defect-from-a-notorious-militia"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "braunschweiger-zeitung.de",
-      "id": "evt_c35bdde29db42b73",
-      "language": "German",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [
-        "terror"
-      ],
-      "region": "MENA",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "Germany",
-      "tier": "medium",
-      "title": "Israel : Jüdische „ Terroristen  greifen Sanitäter an – mit dramatischen Folgen",
-      "tone": null,
-      "url": "https://www.braunschweiger-zeitung.de/politik/article413779937/israel-juedische-terroristen-greifen-sanitaeter-an-mit-dramatischen-folgen.html"
-    },
-    {
-      "actors": [
-        "Sierra Leone"
-      ],
-      "domain": "sierraleonetimes.com",
-      "id": "evt_4bc221b1d2adab52",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Europa del Este",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "Sierra Leone",
-      "tier": "medium",
-      "title": "Libya recalls ambassador to Ukraine over port attacks",
-      "tone": null,
-      "url": "http://www.sierraleonetimes.com/news/279474614/libya-recalls-ambassador-to-ukraine-over-port-attacks"
+      "url": "https://www.gleninnesexaminer.com.au/story/9402452/very-best-victoria-cross-awarded-to-afghanistan-vet/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "wsbradio.com",
-      "id": "evt_15139f9ced043127",
+      "domain": "econotimes.com",
+      "id": "evt_e88473f23a5d3c81",
+      "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian",
+        "nato"
+      ],
+      "matched_themes": [],
+      "region": "Eurasia",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T033000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Estonia Closes Russian Border as Security Fears Grow on NATO Eastern Flank",
+      "tone": null,
+      "url": "https://econotimes.com/Estonia-Closes-Russian-Border-as-Security-Fears-Grow-on-NATO-s-Eastern-Flank-1782786"
+    },
+    {
+      "actors": [],
+      "domain": "newcastleherald.com.au",
+      "id": "evt_dd8e6d257acb97f4",
+      "language": "English",
+      "matched_regions": [
+        "afghan"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Asia del Sur",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T033000Z",
+      "source_country": "",
+      "tier": "medium",
+      "title": "Very best : Victoria Cross awarded to Afghanistan vet",
+      "tone": null,
+      "url": "https://www.newcastleherald.com.au/story/9402452/very-best-victoria-cross-awarded-to-afghanistan-vet/"
+    },
+    {
+      "actors": [
+        "Singapore"
+      ],
+      "domain": "asiaone.com",
+      "id": "evt_3bbdae42a59429bd",
       "language": "English",
       "matched_regions": [
         "china",
@@ -293,147 +299,72 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
-      "source_country": "United States",
+      "seen_date": "20261203T033000Z",
+      "source_country": "Singapore",
       "tier": "medium",
-      "title": "China Xi to host North Korea Kim Jong Un in state visit",
+      "title": "China and North Korea draw closer as Xi and Kim agree to deepen co - operation",
       "tone": null,
-      "url": "https://www.wsbradio.com/news/world/north-korea-says/IR3DVBU6FM6PJJKGDINB46EPBM/"
+      "url": "https://www.asiaone.com/china/china-and-north-korea-draw-closer-xi-and-kim-agree-deepen-co-operation"
     },
     {
       "actors": [
-        "United States"
+        "Denmark"
       ],
-      "domain": "hawaiitribune-herald.com",
-      "id": "evt_02034df7b96b074a",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "GOP faces  civil war  over MAGA movement future after midterm wipeout",
-      "tone": null,
-      "url": "https://www.hawaiitribune-herald.com/2026/11/30/nation-world-news/gop-faces-civil-war-over-maga-movements-future-after-midterm-wipeout/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "marinecorpstimes.com",
-      "id": "evt_63877b9b3db58251",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "An honor to fight : 95 - year - old WWII veteran reflects decades after war",
-      "tone": null,
-      "url": "https://www.marinecorpstimes.com/military-honor/2019/11/19/an-honor-to-fight-95-year-old-wwii-veteran-reflects-decades-after-war/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "westhawaiitoday.com",
-      "id": "evt_3c43f73b92458f60",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "GOP faces  civil war  over MAGA movement future after midterm wipeout",
-      "tone": null,
-      "url": "https://www.westhawaiitoday.com/2026/11/30/nation-world-news/gop-faces-civil-war-over-maga-movements-future-after-midterm-wipeout/"
-    },
-    {
-      "actors": [
-        "Poland"
-      ],
-      "domain": "wiadomosci.gazeta.pl",
-      "id": "evt_7cd06287924599bd",
-      "language": "Polish",
+      "domain": "tidende.dk",
+      "id": "evt_d306094b61e4ff07",
+      "language": "Danish",
       "matched_regions": [
-        "iran",
-        "united states"
+        "kyiv"
       ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 3.0,
+      "matched_themes": [
+        "drone"
+      ],
+      "region": "Europa del Este",
+      "score": 3.5,
       "score_breakdown": {
-        "region": 3.0,
-        "themes": 0.0,
+        "region": 1.5,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
-      "source_country": "Poland",
-      "tier": "monitor",
-      "title": "Iran grozi united states kryzysem gospodarczym stulecia .  Rynek czeka potężne załamanie",
+      "seen_date": "20261203T023000Z",
+      "source_country": "Denmark",
+      "tier": "medium",
+      "title": "Droneangreb rammer operahus i Kyiv og dræber kontrabassist",
       "tone": null,
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198075,33156754,iran-grozi-trumpowi-kryzysem-stulecia-mozemy-jesc-piach-ale.html"
+      "url": "https://tidende.dk/ind-og-udland/udland/droneangreb-rammer-operahus-i-kyiv-og-draeber-kontrabassist/410438"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "theyeshivaworld.com",
-      "id": "evt_4af9b57e892759b2",
+      "domain": "politico.eu",
+      "id": "evt_527107aae2f502e6",
       "language": "English",
-      "matched_regions": [
-        "israel",
-        "colombia"
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "MENA",
+      "region": "Global",
       "score": 3.0,
       "score_breakdown": {
-        "region": 3.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
+      "seen_date": "20261203T033000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "BACK IN BOGOTA : Israeli And Colombian Defense Ministries Meet For First Time In Three Years",
+      "title": "Putin hybrid war has already turned kinetic in this corner of Europe – POLITICO",
       "tone": null,
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2629833/back-in-bogota-israeli-and-colombian-defense-ministries-meet-for-first-time-in-three-years.html"
+      "url": "https://www.politico.eu/article/russia-hybrid-war-europe-bulgaria-romania-ukraine-black-sea/"
     },
     {
       "actors": [
-        "Germany"
+        "Singapore"
       ],
-      "domain": "kreiszeitung.de",
-      "id": "evt_e5a33abc6cc5f814",
-      "language": "German",
+      "domain": "straitstimes.com",
+      "id": "evt_276bc44558e4d9ea",
+      "language": "English",
       "matched_regions": [],
       "matched_themes": [
         "war"
@@ -445,20 +376,20 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Germany",
+      "seen_date": "20261203T033000Z",
+      "source_country": "Singapore",
       "tier": "monitor",
-      "title": "Mieten , Energie , Lebensmittel : Soziologin warnt vor Folgen sozialer Unsicherheit",
+      "title": "What happens to Berkshire Hathaway after Warren Buffett death ?",
       "tone": null,
-      "url": "https://www.kreiszeitung.de/wirtschaft/mieten-energie-lebensmittel-soziologin-erklaert-folgen-sozialer-unsicherheit-zr-94614098.html"
+      "url": "https://www.straitstimes.com/world/united-states/warren-buffetts-death-isnt-expected-to-lead-to-big-changes-at-berkshire-hathaway-right-away"
     },
     {
       "actors": [
-        "Germany"
+        "United States"
       ],
-      "domain": "come-on.de",
-      "id": "evt_4e1e702d64e2de7c",
-      "language": "German",
+      "domain": "chronline.com",
+      "id": "evt_a90303fe52c6b867",
+      "language": "English",
       "matched_regions": [],
       "matched_themes": [
         "war"
@@ -470,20 +401,70 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Germany",
+      "seen_date": "20261203T023000Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Mieten , Energie , Lebensmittel : Soziologin warnt vor Folgen sozialer Unsicherheit",
+      "title": "Braun Northwest in Chehalis wins Washington Workforce Award as AWB honors employers",
       "tone": null,
-      "url": "http://www.come-on.de/wirtschaft/mieten-energie-lebensmittel-soziologin-erklaert-folgen-sozialer-unsicherheit-zr-94614098.html"
+      "url": "http://www.chronline.com/stories/braun-northwest-in-chehalis-wins-washington-workforce-award-as-awb-honors-employers,412662"
     },
     {
       "actors": [
-        "France"
+        "Indonesia"
       ],
-      "domain": "republicain-lorrain.fr",
-      "id": "evt_6a849507e952ab18",
-      "language": "French",
+      "domain": "viva.co.id",
+      "id": "evt_ff7b48f07961c5cd",
+      "language": "Indonesian",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "Indonesia",
+      "tier": "monitor",
+      "title": "Tokoh Masyarakat Aceh Serukan Warga Jaga Perdamaian dan Waspadai Provokasi",
+      "tone": null,
+      "url": "https://www.viva.co.id/berita/nasional/1948134-tokoh-masyarakat-aceh-serukan-warga-jaga-perdamaian-dan-waspadai-provokasi"
+    },
+    {
+      "actors": [
+        "Pakistan"
+      ],
+      "domain": "dailytimes.com.pk",
+      "id": "evt_5281d6b1d3d70063",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "Pakistan",
+      "tier": "monitor",
+      "title": "Violent Peace or Non - Violent Wars !",
+      "tone": null,
+      "url": "https://dailytimes.com.pk/1590419/violent-peace-or-non-violent-wars/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "whoradio.iheart.com",
+      "id": "evt_837a0efa39517144",
+      "language": "English",
       "matched_regions": [],
       "matched_themes": [
         "terror"
@@ -495,144 +476,94 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
-      "source_country": "France",
+      "seen_date": "20261203T033000Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Paris . Apologie du terrorisme  : Rima Hassan condamnée à six mois de prison avec sursis , sans peine dinéligibilité",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
       "tone": null,
-      "url": "https://www.republicain-lorrain.fr/faits-divers-justice/2026/11/30/apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-sans-peine-d-ineligibilite"
-    },
-    {
-      "actors": [
-        "France"
-      ],
-      "domain": "petitbleu.fr",
-      "id": "evt_6ac35757d2cc4bf1",
-      "language": "French",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "France",
-      "tier": "monitor",
-      "title": "La qualité de notre jeu offensif a fait la différence ... Le regard de Sylvain Mirande sur le large succès du SU Agen , à Armandie , contre lAS Béziers Hérault en Pro D2",
-      "tone": null,
-      "url": "https://www.petitbleu.fr/2026/11/30/la-qualite-de-notre-jeu-offensif-a-fait-la-difference-le-regard-de-sylvain-mirande-sur-le-large-succes-du-su-agen-a-armandie-contre-las-beziers-13677386.php"
+      "url": "https://whoradio.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "hawaiitribune-herald.com",
-      "id": "evt_8da1dbd81c9b4124",
+      "domain": "twincitiesnewstalk.iheart.com",
+      "id": "evt_13f697ff5912c063",
       "language": "English",
-      "matched_regions": [
-        "israel"
+      "matched_regions": [],
+      "matched_themes": [
+        "terror"
       ],
-      "matched_themes": [],
-      "region": "MENA",
+      "region": "Global",
       "score": 2.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
+      "seen_date": "20261203T033000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "No sign of unity deal in Israel as Netanyahu - Eisenkot talks end",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
       "tone": null,
-      "url": "https://www.hawaiitribune-herald.com/2026/11/30/nation-world-news/no-sign-of-unity-deal-in-israel-as-netanyahu-eisenkot-talks-end/"
+      "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/"
     },
     {
       "actors": [
-        "India"
+        "United States"
       ],
-      "domain": "navbharattimes.indiatimes.com",
-      "id": "evt_9d7198d91d61159b",
-      "language": "Hindi",
-      "matched_regions": [
-        "china"
+      "domain": "wham1180.iheart.com",
+      "id": "evt_b0c13a8dcef7f6f7",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "terror"
       ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "Global",
       "score": 2.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
-      "source_country": "India",
+      "seen_date": "20261203T033000Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Airshow China 2026 : स्टील्थ लड़ाकू विमान से युद्धपोत तक , झुहाई एयर शो में दुनिया को ताकत दिखाने को तैयार चीन",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
       "tone": null,
-      "url": "https://navbharattimes.indiatimes.com/world/china/zhuhai-airshow-2026-china-international-aviation-aerospace-exhibition-from-stealth-jets-to-warship/articleshow/136292377.cms"
+      "url": "https://wham1180.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/"
     },
     {
       "actors": [
-        "Japan"
+        "Mexico"
       ],
-      "domain": "ipc.digital",
-      "id": "evt_2587b4e8ca0d8754",
-      "language": "Portuguese",
-      "matched_regions": [
-        "china"
+      "domain": "gda.com",
+      "id": "evt_f33a662dd2bf20a3",
+      "language": "Spanish",
+      "matched_regions": [],
+      "matched_themes": [
+        "drone"
       ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "Global",
       "score": 2.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Japan",
+      "seen_date": "20261203T033000Z",
+      "source_country": "Mexico",
       "tier": "monitor",
-      "title": "O líder norte - coreano Kim Jong - un visitará a China em meio ao fortalecimento dos laços bilaterais , enquanto crescem as especulaes sobre Trump",
+      "title": "Drones con tecnología láser revelan las huellas ocultas de la historia del sur de Chile",
       "tone": null,
-      "url": "https://ipc.digital/Kim-Jong-Un-visitar%C3%A1-a-China-%C3%A0-medida-que-os-la%C3%A7os-se-fortalecem-e-as-especula%C3%A7%C3%B5es-sobre-Trump-se-intensificam./"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "wallstreet-online.de",
-      "id": "evt_f4e4f34ad62c592b",
-      "language": "German",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "US - Militär : Auslegen iranischer Seeminen verhindert | wallstreetONLINE",
-      "tone": null,
-      "url": "https://www.wallstreet-online.de/nachricht/21765209-us-militaer-auslegen-iranischer-seeminen-verhindert"
+      "url": "https://gda.com/detalle-de-la-noticia/?article=6246504"
     },
     {
       "actors": [
         "Albania"
       ],
-      "domain": "albeu.com",
-      "id": "evt_9ecae5f2414a6576",
+      "domain": "24-ore.com",
+      "id": "evt_2249477f4a52861f",
       "language": "Albanian",
       "matched_regions": [
         "iran"
@@ -645,145 +576,170 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
+      "seen_date": "20261203T023000Z",
       "source_country": "Albania",
       "tier": "monitor",
-      "title": "Irani i kërcënohet SHBA - së me kolapsin më të rëndë ekonomik që nga 1929 - a :  Asnjë familje amerikane nuk do të mbetet e paprekur",
+      "title": "Pse Moska reagoi sot ndaj Tiranës ?",
       "tone": null,
-      "url": "https://albeu.com/lajme/bota/irani-i-kercenohet-shba-se-me-kolapsin-me-te-rende-ekonomik-qe-nga-1929-a-asnje-familje-amerikane-nuk-do-te-mbetet-e-paprekur/1121599/"
+      "url": "https://24-ore.com/pse-moska-reagoi-sot-ndaj-tiranes/"
     },
     {
       "actors": [
-        "Germany"
+        "Canada"
       ],
-      "domain": "fnp.de",
-      "id": "evt_4ef00504d9b3f528",
-      "language": "German",
+      "domain": "nugget.ca",
+      "id": "evt_a2d3141341d49427",
+      "language": "English",
       "matched_regions": [
-        "china"
+        "ukraine"
       ],
       "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "Europa del Este",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Germany",
+      "seen_date": "20261203T023000Z",
+      "source_country": "Canada",
       "tier": "monitor",
-      "title": "Flugzeugträger Typ 004 : China plant wohl Atomantrieb für Neubau",
+      "title": "Readout - Prime Minister Carney speaks with President of Ukraine Volodymyr Zelenskyy",
       "tone": null,
-      "url": "http://www.fnp.de/politik/flugzeugtraeger-typ-004-china-plant-wohl-atomantrieb-fuer-neubau-zr-94614158.html"
+      "url": "https://www.nugget.ca/press-releases/pr-newswire/readout-prime-minister-carney-speaks-with-president-of-ukraine-volodymyr-zelenskyy-2/"
     },
     {
       "actors": [
-        "Germany"
+        "United States"
       ],
-      "domain": "come-on.de",
-      "id": "evt_397601a9aeb4ed36",
-      "language": "German",
-      "matched_regions": [
-        "china"
+      "domain": "ktok.iheart.com",
+      "id": "evt_658fc5d446033160",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "terror"
       ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Flugzeugträger Typ 004 : China plant wohl Atomantrieb für Neubau",
-      "tone": null,
-      "url": "http://www.come-on.de/politik/flugzeugtraeger-typ-004-china-plant-wohl-atomantrieb-fuer-neubau-zr-94614158.html"
-    },
-    {
-      "actors": [
-        "Mexico"
-      ],
-      "domain": "elimparcial.com",
-      "id": "evt_d33d7358f5a7a1ab",
-      "language": "Spanish",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T064500Z",
-      "source_country": "Mexico",
-      "tier": "monitor",
-      "title": "No tiene excusas : Francesca Albanese exige a México suspender sus relaciones comerciales , económicas y militares con Israel",
-      "tone": null,
-      "url": "https://www.elimparcial.com/mexico/2026/11/29/no-tiene-excusas-francesca-albanese-exige-a-mexico-suspender-sus-relaciones-comerciales-economicas-y-militares-con-israel/"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "soester-anzeiger.de",
-      "id": "evt_93b5bea26e6cc72d",
-      "language": "German",
-      "matched_regions": [
-        "nato"
-      ],
-      "matched_themes": [],
       "region": "Global",
-      "score": 1.5,
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T113000Z",
-      "source_country": "Germany",
+      "seen_date": "20261203T023000Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Brandbrief an Trump : 14 Senatoren stellen sich gegen Kurs",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
       "tone": null,
-      "url": "http://www.soester-anzeiger.de/politik/brandbrief-an-trump-14-senatoren-stellen-sich-gegen-kurs-zr-94614471.html"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "kreisbote.de",
-      "id": "evt_c95e6acc7df9898b",
-      "language": "German",
-      "matched_regions": [
-        "nato"
-      ],
-      "matched_themes": [],
-      "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261130T113000Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Brandbrief an Trump : 14 Senatoren stellen sich gegen Kurs",
-      "tone": null,
-      "url": "http://www.kreisbote.de/politik/brandbrief-an-trump-14-senatoren-stellen-sich-gegen-kurs-zr-94614471.html"
+      "url": "https://ktok.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/"
     },
     {
       "actors": [
         "India"
       ],
-      "domain": "khaskhabar.com",
-      "id": "evt_65c35213f6cb82ab",
-      "language": "Hindi",
+      "domain": "economictimes.indiatimes.com",
+      "id": "evt_df6567d7a1c815fd",
+      "language": "English",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "Nvidia lawyer contradicts Jensen Huang on China chip controls , lawmakers say",
+      "tone": null,
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/nvidia-lawyer-contradicts-jensen-huang-on-china-chip-controls-lawmakers-say/articleshow/136397129.cms"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "patriotla.iheart.com",
+      "id": "evt_0a0f0f6de0ec33da",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "terror"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+      "tone": null,
+      "url": "https://patriotla.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wgiram.iheart.com",
+      "id": "evt_706251532c5991dd",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "terror"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+      "tone": null,
+      "url": "https://wgiram.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "khvhradio.iheart.com",
+      "id": "evt_81fff5a88835a3e2",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "terror"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+      "tone": null,
+      "url": "https://khvhradio.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution/"
+    },
+    {
+      "actors": [
+        "Pakistan"
+      ],
+      "domain": "dunyanews.tv",
+      "id": "evt_b3fa8c0fa764103a",
+      "language": "English",
       "matched_regions": [
         "pakistan"
       ],
@@ -795,12 +751,112 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261130T064500Z",
-      "source_country": "India",
+      "seen_date": "20261203T033000Z",
+      "source_country": "Pakistan",
       "tier": "monitor",
-      "title": "Bangladesh : Demand for an apology from Pakistan over 1971 atrocities ; Minister says there must be remorse",
+      "title": "Pakistan committed to security of Two Holy Mosques : minister",
       "tone": null,
-      "url": "https://www.khaskhabar.com/news/world-news/news-bangladesh-demand-for-an-apology-from-pakistan-over-1971-atrocities-minister-says%E2%80%94there-must-be-remorse-news-hindi-1-864227-KKN.html"
+      "url": "https://dunyanews.tv/en/Pakistan/986179-pakistan-committed-to-security-of-two-holy-mosques-minister-"
+    },
+    {
+      "actors": [
+        "Singapore"
+      ],
+      "domain": "asiaone.com",
+      "id": "evt_9fa696cce6588977",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T033000Z",
+      "source_country": "Singapore",
+      "tier": "monitor",
+      "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+      "tone": null,
+      "url": "https://www.asiaone.com/money/oil-extends-rally-mounting-attacks-gulf-shipping-raise-supply-concerns"
+    },
+    {
+      "actors": [
+        "Pakistan"
+      ],
+      "domain": "dunyanews.tv",
+      "id": "evt_e96a179e85d8d483",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "assault"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T033000Z",
+      "source_country": "Pakistan",
+      "tier": "monitor",
+      "title": "US Supreme Court conservatives skeptical of bans on assault rifles",
+      "tone": null,
+      "url": "https://dunyanews.tv/en/World/986189-us-supreme-court-conservatives-skeptical-of-bans-on-assault-rifles"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "lagazzettadelmezzogiorno.it",
+      "id": "evt_a90780884343d222",
+      "language": "Italian",
+      "matched_regions": [
+        "venezuela"
+      ],
+      "matched_themes": [],
+      "region": "América Latina",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T033000Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Venezuela , Edmundo González rientra dopo oltre due anni di esilio",
+      "tone": null,
+      "url": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2235033/venezuela-edmundo-gonzalez-rientra-dopo-oltre-due-anni-di-esilio.html"
+    },
+    {
+      "actors": [
+        "Spain"
+      ],
+      "domain": "diariosigloxxi.com",
+      "id": "evt_df0cf1cdc271ab1e",
+      "language": "Spanish",
+      "matched_regions": [
+        "mali"
+      ],
+      "matched_themes": [],
+      "region": "Sahel",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261203T023000Z",
+      "source_country": "Spain",
+      "tier": "monitor",
+      "title": "EEUU declara a Siria capacitada para recibir su ayuda militar en el último paso para normalizar relaciones",
+      "tone": null,
+      "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261202234646/eeuu-declara-siria-capacitada-recibir-ayuda-militar-ultimo-paso-normalizar-relaciones"
     }
   ],
   "filters": {
@@ -814,13 +870,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-11-30T19:09:55Z",
+  "generated_at": "2026-12-03T07:15:36Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 1,
-    "medium": 10,
-    "monitor": 20
+    "high": 3,
+    "medium": 9,
+    "monitor": 21
   },
-  "total_events": 31
+  "total_events": 33
 }
