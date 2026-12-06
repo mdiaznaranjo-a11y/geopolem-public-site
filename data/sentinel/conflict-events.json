@@ -2,316 +2,506 @@
   "events": [
     {
       "actors": [
-        "United States"
+        "Israel"
       ],
-      "domain": "krvs.org",
-      "id": "evt_4dc2a7b91c6ee550",
+      "domain": "jpost.com",
+      "id": "evt_da8a6cb91a80c074",
       "language": "English",
       "matched_regions": [
-        "russia",
-        "iraq"
+        "gaza",
+        "hamas"
       ],
       "matched_themes": [
-        "war",
-        "front line"
+        "strike",
+        "terror"
       ],
-      "region": "Eurasia",
-      "score": 8.0,
-      "score_breakdown": {
-        "region": 3.0,
-        "themes": 5.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "United States",
-      "tier": "high",
-      "title": "They left Iraq for a better life . They died on the front lines of Russia war",
-      "tone": null,
-      "url": "https://www.krvs.org/npr-news/2026-12-04/they-left-iraq-for-a-better-life-they-died-on-the-front-lines-of-russias-war"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "ktvz.com",
-      "id": "evt_cb2919cee67a7573",
-      "language": "English",
-      "matched_regions": [
-        "russia",
-        "russian"
-      ],
-      "matched_themes": [
-        "killed",
-        "nuclear"
-      ],
-      "region": "Eurasia",
-      "score": 7.5,
+      "region": "MENA",
+      "score": 7.0,
       "score_breakdown": {
         "region": 3.5,
-        "themes": 4.0,
+        "themes": 3.5,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "United States",
+      "seen_date": "20261206T073000Z",
+      "source_country": "Israel",
       "tier": "high",
-      "title": "Five killed in incident at Russian nuclear research facility , authorities say",
+      "title": "IDF , Shin Bet announce strike on senior Hamas terrorist in Gaza",
       "tone": null,
-      "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/04/five-killed-in-incident-at-russian-nuclear-research-facility-authorities-say/"
+      "url": "http://www.jpost.com/israel-news/defense-news/article-917222"
     },
     {
-      "actors": [
-        "Iraq"
-      ],
-      "domain": "iraqsun.com",
-      "id": "evt_13fed224f5866999",
-      "language": "English",
-      "matched_regions": [
-        "israel",
-        "iran"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "MENA",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Iraq",
-      "tier": "medium",
-      "title": "Trump says resuming Israeli strikes on Iran after new govt forms",
-      "tone": null,
-      "url": "http://www.iraqsun.com/news/279483064/trump-says-resuming-israeli-strikes-on-iran-after-new-govt-forms-would-certainly-make-sense"
-    },
-    {
-      "actors": [
-        "China"
-      ],
-      "domain": "chinanationalnews.com",
-      "id": "evt_bdee5f26bbc66258",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "China",
-      "tier": "medium",
-      "title": "Warren presses Huang on chips to China in first public hearing",
-      "tone": null,
-      "url": "http://www.chinanationalnews.com/news/279482053/warren-presses-huang-on-chips-to-china-in-first-public-hearing"
-    },
-    {
-      "actors": [
-        "Australia"
-      ],
-      "domain": "sydneysun.com",
-      "id": "evt_3076067005625dea",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Australia",
-      "tier": "medium",
-      "title": "Warren presses Huang on chips to China in first public hearing",
-      "tone": null,
-      "url": "http://www.sydneysun.com/news/279482053/warren-presses-huang-on-chips-to-china-in-first-public-hearing"
-    },
-    {
-      "actors": [
-        "Turkey"
-      ],
-      "domain": "aa.com.tr",
-      "id": "evt_5df689d5634eb360",
-      "language": "English",
-      "matched_regions": [
-        "syria",
-        "saudi"
-      ],
-      "matched_themes": [
-        "killed"
-      ],
-      "region": "MENA",
-      "score": 4.5,
-      "score_breakdown": {
-        "region": 2.5,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Turkey",
-      "tier": "medium",
-      "title": "Syrian officials , Turkish ambassador receive bodies of 4 officers killed in Saudi training accident",
-      "tone": null,
-      "url": "https://aa.com.tr/en/middle-east/syrian-officials-turkish-ambassador-receive-bodies-of-4-officers-killed-in-saudi-training-accident/4147575"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "euronews.com",
-      "id": "evt_1c035023301da221",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [
-        "nuclear"
-      ],
-      "region": "Eurasia",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Fire kills five at Russia main nuclear weapons research centre",
-      "tone": null,
-      "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
-    },
-    {
-      "actors": [
-        "Romania"
-      ],
-      "domain": "dailybusiness.ro",
-      "id": "evt_6e772e86c97d1ea1",
-      "language": "Romanian",
-      "matched_regions": [
-        "iran",
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Romania",
-      "tier": "medium",
-      "title": "Rusia ar sprijini Iranul în dezvoltarea tehnologiei pentru rachete intercontinentale , în timp ce China testează arme antisatelit",
-      "tone": null,
-      "url": "https://www.dailybusiness.ro/actualitate/rusia-ar-sprijini-iranul-in-dezvoltarea-tehnologiei-pentru-rachete-intercontinentale-in-timp-ce-china-testeaza-arme-antisatelit-557374/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wtae.com",
-      "id": "evt_c46ee15cfced35f0",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [
-        "nuclear"
-      ],
-      "region": "Eurasia",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Emergency at Russia main nuclear research center leaves 5 dead",
-      "tone": null,
-      "url": "https://www.wtae.com/article/russia-sarov-nuclear-research-center-fire/74609497"
-    },
-    {
-      "actors": [
-        "Italy"
-      ],
-      "domain": "secoloditalia.it",
-      "id": "evt_195074146f7664e8",
-      "language": "Italian",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [
-        "nuclear"
-      ],
-      "region": "Eurasia",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Italy",
-      "tier": "medium",
-      "title": "Russia , incidente nel centro nucleare di Sarov : cinque morti . Cosa è successo nella città segreta dellatomica russa",
-      "tone": null,
-      "url": "https://www.secoloditalia.it/2026/12/incidente-nel-centro-nucleare-di-sarov-cinque-morti-cosa-e-successo-nella-citta-segreta-dellatomica-russa/"
-    },
-    {
-      "actors": [
-        "Malaysia"
-      ],
-      "domain": "malaysiasun.com",
-      "id": "evt_f11fd3a257e069e3",
+      "actors": [],
+      "domain": "english.news.cn",
+      "id": "evt_f088b8189bb58d58",
       "language": "English",
       "matched_regions": [
         "pakistan"
       ],
       "matched_themes": [
-        "terror"
+        "killed",
+        "terror",
+        "attack"
       ],
       "region": "Asia del Sur",
-      "score": 3.5,
+      "score": 7.0,
       "score_breakdown": {
         "region": 1.5,
-        "themes": 2.0,
+        "themes": 5.5,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Malaysia",
-      "tier": "medium",
-      "title": "JKNIA chairman accuses Pakistan of state - sponsored terrorism , raises alarm over oppression",
+      "seen_date": "20261206T073000Z",
+      "source_country": "",
+      "tier": "high",
+      "title": "8 killed in terrorist attack on Pakistan mining camp - Xinhua",
       "tone": null,
-      "url": "http://www.malaysiasun.com/news/279483259/jknia-chairman-accuses-pakistan-of-state-sponsored-terrorism-raises-alarm-over-oppression"
+      "url": "https://english.news.cn/20261206/d877a6b6fccc4574a1758ff0cc776c72/c.html"
     },
     {
       "actors": [
-        "Turkey"
+        "Australia"
       ],
-      "domain": "aa.com.tr",
-      "id": "evt_112ea405ea27b96c",
+      "domain": "centralwesterndaily.com.au",
+      "id": "evt_00b6081ad77d602c",
       "language": "English",
       "matched_regions": [
+        "ukraine",
+        "russia"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "Australia",
+      "tier": "high",
+      "title": "Russia unlikely to end Ukraine war until spring , CIA",
+      "tone": null,
+      "url": "https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "bozemandailychronicle.com",
+      "id": "evt_2ddcf2275d3292c0",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "russia",
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "CIA chief says Russia wont end Ukraine war this winter , touts Trump  strategic patience  on Iran",
+      "tone": null,
+      "url": "http://www.bozemandailychronicle.com/wire/news/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_d9498c9e-e313-5dda-81a5-a7cc4d8189eb.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "cecildaily.com",
+      "id": "evt_7200240d0d726e68",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "russia",
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "CIA chief says Russia wont end Ukraine war this winter , touts Trump  strategic patience  on Iran | Nation",
+      "tone": null,
+      "url": "http://www.cecildaily.com/ap/nation/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_884ce61b-9033-57d2-8ce3-d3340fa68af5.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "union-bulletin.com",
+      "id": "evt_5b5e331565e19a22",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "russia",
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "CIA chief says Russia wont end Ukraine war this winter , touts Trump  strategic patience  on Iran | National",
+      "tone": null,
+      "url": "https://www.union-bulletin.com/news/national/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_95ccf562-e7a9-5708-a98f-0968078687c9.html"
+    },
+    {
+      "actors": [
+        "Australia"
+      ],
+      "domain": "standard.net.au",
+      "id": "evt_b26a7e60f302d3a5",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "russia"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "Australia",
+      "tier": "high",
+      "title": "Russia unlikely to end Ukraine war until spring , CIA",
+      "tone": null,
+      "url": "https://www.standard.net.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/"
+    },
+    {
+      "actors": [],
+      "domain": "presstv.co.uk",
+      "id": "evt_4f32fc120e227bc7",
+      "language": "English",
+      "matched_regions": [
+        "iran",
+        "nato"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 6.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "",
+      "tier": "high",
+      "title": "Democrats will use majority to end  Trump illegal war in Iran : US senator",
+      "tone": null,
+      "url": "https://www.presstv.co.uk/Detail/2026/12/06/782439/us-senator-says-democrats-will-use-majority-to-end-trumps-illegal-war-in-iran"
+    },
+    {
+      "actors": [
+        "Uganda"
+      ],
+      "domain": "chimpreports.com",
+      "id": "evt_ba34f12468e54404",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war",
+        "rebel",
+        "strike"
+      ],
+      "region": "Global",
+      "score": 6.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 6.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "Uganda",
+      "tier": "high",
+      "title": "DRC Warplanes Strike Rebel - Held Kamanyola Near Rwanda Border as Battle for Uvira Intensifies",
+      "tone": null,
+      "url": "https://chimpreports.com/drc-warplanes-strike-rebel-held-kamanyola-near-rwanda-border-as-battle-for-uvira-intensifies/"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "thehindu.com",
+      "id": "evt_b47b55385051eced",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war",
+        "conflict"
+      ],
+      "region": "Global",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 5.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T073000Z",
+      "source_country": "India",
+      "tier": "medium",
+      "title": "Much of conflict now taking place in gray zone beyond threshold of open war : Air Chief Marshal",
+      "tone": null,
+      "url": "https://www.thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece"
+    },
+    {
+      "actors": [
+        "Australia"
+      ],
+      "domain": "nynganobserver.com.au",
+      "id": "evt_f2060b34fb3c3d2d",
+      "language": "English",
+      "matched_regions": [
+        "pakistan"
+      ],
+      "matched_themes": [
+        "killed",
+        "attack"
+      ],
+      "region": "Asia del Sur",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T073000Z",
+      "source_country": "Australia",
+      "tier": "medium",
+      "title": "Devastating : Aussie killed in attack on Pakistan mine",
+      "tone": null,
+      "url": "https://www.nynganobserver.com.au/story/9403756/devastating-aussie-killed-in-attack-on-pakistan-mine/"
+    },
+    {
+      "actors": [],
+      "domain": "kathmandupost.com",
+      "id": "evt_8d484cb5f5c69a7f",
+      "language": "English",
+      "matched_regions": [
+        "pakistan"
+      ],
+      "matched_themes": [
+        "killed",
+        "attack"
+      ],
+      "region": "Asia del Sur",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "",
+      "tier": "medium",
+      "title": "Australian , South African nationals among eight killed in Pakistan Barrick gold mine attack",
+      "tone": null,
+      "url": "https://kathmandupost.com/world/2026/12/06/australian-south-african-nationals-among-eight-killed-in-pakistan-s-barrick-s-gold-mine-attack"
+    },
+    {
+      "actors": [
+        "South Korea"
+      ],
+      "domain": "koreatimes.co.kr",
+      "id": "evt_2ca276993ba76dd3",
+      "language": "English",
+      "matched_regions": [
+        "pakistan"
+      ],
+      "matched_themes": [
+        "killed",
+        "attack"
+      ],
+      "region": "Asia del Sur",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "South Korea",
+      "tier": "medium",
+      "title": "Pakistan says all attackers dead following mining camp attack that killed 8 hostages",
+      "tone": null,
+      "url": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-dead-following-mining-camp-attack-that-killed-8-hostages"
+    },
+    {
+      "actors": [
+        "Uganda"
+      ],
+      "domain": "chimpreports.com",
+      "id": "evt_cab617bb60807953",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "offensive",
+        "rebel"
+      ],
+      "region": "Global",
+      "score": 4.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 4.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "Uganda",
+      "tier": "medium",
+      "title": "US , France , EU Demand Halt to Kabila - led Rebel Offensive on Uvira , Rwandan Troop Withdrawal",
+      "tone": null,
+      "url": "https://chimpreports.com/us-france-eu-demand-halt-to-kabila-led-rebel-offensive-on-uvira-rwandan-troop-withdrawal/"
+    },
+    {
+      "actors": [],
+      "domain": "presstv.co.uk",
+      "id": "evt_4efad84694e9d994",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "lebanon",
+        "syria"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T073000Z",
+      "source_country": "",
+      "tier": "medium",
+      "title": "Israeli forces shell southern Syria , Lebanon amid incursions into both countries",
+      "tone": null,
+      "url": "https://www.presstv.co.uk/Detail/2026/12/06/782444/israeli-forces-shell-southern-syria-lebanon-as-regime-continues-incursions-into-both-countries"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "ilmattino.it",
+      "id": "evt_4710b36e602f4104",
+      "language": "Italian",
+      "matched_regions": [
+        "israel",
         "gaza",
-        "palestin"
+        "hamas"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T073000Z",
+      "source_country": "Italy",
+      "tier": "medium",
+      "title": "Israele : « Ucciso Nafez Sabih , il capo militare di Hamas a Gaza », lannuncio di Netanyahu e del ministro della Difesa",
+      "tone": null,
+      "url": "https://www.ilmattino.it/primopiano/esteri/israele_capo_militare_hamas_ucciso_nafez_sabih_chi_era-9934974.html"
+    },
+    {
+      "actors": [
+        "Austria"
+      ],
+      "domain": "orf.at",
+      "id": "evt_3797762b5fa88af0",
+      "language": "German",
+      "matched_regions": [
+        "israel",
+        "gaza",
+        "hamas"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T073000Z",
+      "source_country": "Austria",
+      "tier": "medium",
+      "title": "Israel : Militärchef der Hamas in Gaza getötet",
+      "tone": null,
+      "url": "https://orf.at/stories/3450235/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "peakoil.com",
+      "id": "evt_14c992321aa9a8e4",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "blockade"
+      ],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Trump says US  waiting  on Iran , claims blockade cost Tehran more than $30 billion in oil revenue",
+      "tone": null,
+      "url": "https://peakoil.com/publicpolicy/trump-says-us-waiting-on-iran-claims-blockade-cost-tehran-more-than-30-billion-in-oil-revenue"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "peakoil.com",
+      "id": "evt_40f2f9ad11b5147d",
+      "language": "English",
+      "matched_regions": [
+        "iran",
+        "hormuz"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -321,20 +511,20 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Turkey",
+      "seen_date": "20261206T041500Z",
+      "source_country": "United States",
       "tier": "medium",
-      "title": "Palestinian woman dies from charcoal fumes used for heating in Gaza",
+      "title": "Five oil tankers catch fire in Strait of Hormuz , Iran says  | Peak Oil News and Message Boards",
       "tone": null,
-      "url": "https://aa.com.tr/en/middle-east/palestinian-woman-dies-from-charcoal-fumes-used-for-heating-in-gaza/4147745"
+      "url": "https://peakoil.com/publicpolicy/five-oil-tankers-catch-fire-in-strait-of-hormuz-iran-says"
     },
     {
       "actors": [
-        "Germany"
+        "India"
       ],
-      "domain": "noz.de",
-      "id": "evt_256f75da036c1f5e",
-      "language": "German",
+      "domain": "lokmat.com",
+      "id": "evt_38d11fd778ac79da",
+      "language": "Marathi",
       "matched_regions": [],
       "matched_themes": [
         "war"
@@ -346,19 +536,19 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Germany",
+      "seen_date": "20261206T041500Z",
+      "source_country": "India",
       "tier": "monitor",
-      "title": "OECD erwartet nur verhaltenes Wachstum in Deutschland",
+      "title": "पाठीत खंजीर कोणी खुपसला हेच  भावना  ला कळेना ... - Marathi News | Articles on Sharad Pawar politics , NCP support for the Delimitation Bill and the dispute between Rohit Pawar and Supriya Sule",
       "tone": null,
-      "url": "https://www.noz.de/deutschland-welt/wirtschaft/artikel/oecd-erwartet-nur-verhaltenes-wachstum-in-deutschland-51848320"
+      "url": "https://www.lokmat.com/editorial/articles-on-sharad-pawar-politics-ncp-support-for-the-delimitation-bill-and-the-dispute-between-rohit-pawar-and-supriya-sule-a283-c629/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "tvnewscheck.com",
-      "id": "evt_ca1611df93bf5ead",
+      "domain": "eurasiareview.com",
+      "id": "evt_e39242fa08fcbc35",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
@@ -371,75 +561,50 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
+      "seen_date": "20261206T041500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Sean Hannity To Host FOX Nation Annual Patriot Awards On Dec . 10",
+      "title": "The NSA Quantum Warning Should Change What The World Buys - OpEd",
       "tone": null,
-      "url": "https://tvnewscheck.com/programming/article/sean-hannity-to-host-fox-nations-annual-patriot-awards-on-dec-10/"
+      "url": "https://www.eurasiareview.com/06122026-the-nsas-quantum-warning-should-change-what-the-world-buys-oped/"
     },
     {
       "actors": [
-        "India"
+        "United Kingdom"
       ],
-      "domain": "mensxp.com",
-      "id": "evt_b476b83e9813b1a5",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "India",
-      "tier": "monitor",
-      "title": "Maatrubhumi Review : Salman Khan War Drama Fails to Deliver Even in Its Strongest Moments",
-      "tone": null,
-      "url": "https://www.mensxp.com/entertainment/movie-reviews/187102-maatrubhumi-review-salman-khan-apoorva-lakhia-chitrangada-singh.html"
-    },
-    {
-      "actors": [
-        "India"
-      ],
-      "domain": "ianslive.in",
-      "id": "evt_37a74e5417edd1e0",
+      "domain": "theguardian.com",
+      "id": "evt_cc69d0d5710330f1",
       "language": "English",
       "matched_regions": [
         "india"
       ],
       "matched_themes": [
-        "attack"
+        "drone"
       ],
       "region": "Asia del Sur",
-      "score": 2.5,
+      "score": 3.0,
       "score_breakdown": {
         "region": 1.0,
-        "themes": 1.5,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "India",
+      "seen_date": "20261206T041500Z",
+      "source_country": "United Kingdom",
       "tier": "monitor",
-      "title": "Concerned India condemns attacks on commercial shipping , guarantees safety to its seafaring community",
+      "title": "Tiger zoo escape in India prompts search using drones , commandos … and goats | India",
       "tone": null,
-      "url": "https://ianslive.in/concerned-india-condemns-attacks-on-commercial-shipping-guarantees-safety-to-its-seafaring-community--20261204155253"
+      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna"
     },
     {
       "actors": [
-        "Spain"
+        "United States"
       ],
-      "domain": "andaluciainformacion.es",
-      "id": "evt_dcdabe9b54c4db91",
-      "language": "Spanish",
+      "domain": "joxfm.com",
+      "id": "evt_38661ae80ac54365",
+      "language": "English",
       "matched_regions": [],
       "matched_themes": [
-        "conflict"
+        "offensive"
       ],
       "region": "Global",
       "score": 2.5,
@@ -448,317 +613,44 @@
         "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Spain",
+      "seen_date": "20261206T041500Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "El PSOE exige a Carmen Álvarez el cese inmediato de Carmen Pozo por un posible conflicto de intereses en Urbanismo",
+      "title": "Revamped Suns face offensive juggernaut in Rockets",
       "tone": null,
-      "url": "https://www.andaluciainformacion.es/sanlucar/psoe-exige-carmen-alvarez-cese-inmediato-carmen-pozo-posible-conflicto-intereses-urbanismo/202612041126053557855.html"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "hna.de",
-      "id": "evt_463c1229be0e04be",
-      "language": "German",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Ukraine - Krieg : Russlands Verbündete wehren sich gegen Rekrutierung",
-      "tone": null,
-      "url": "https://www.hna.de/politik/ukraine-krieg-russlands-verbuendete-wehren-sich-gegen-rekrutierung-zr-94622710.html"
-    },
-    {
-      "actors": [
-        "Greece"
-      ],
-      "domain": "bankingnews.gr",
-      "id": "evt_03c5dce3f5db19b6",
-      "language": "Greek",
-      "matched_regions": [],
-      "matched_themes": [
-        "drone"
-      ],
-      "region": "Global",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Greece",
-      "tier": "monitor",
-      "title": "Αμερικανοί στρατιώτες « καίνε » το Πεντάγωνο – Ανοχύρωτοι απέναντι στα ιρανικά drones , χάος στη διάσωση των τραυματιών",
-      "tone": null,
-      "url": "https://www.bankingnews.gr/diethni/articles/914928/amerikanoi-stratiotes-kaine-to-pentagono-anoxyrotoi-apenanti-sta-iranika-drones-xaos-sti-diasosi-ton-travmation%20title="
-    },
-    {
-      "actors": [
-        "Brazil"
-      ],
-      "domain": "folha.uol.com.br",
-      "id": "evt_5dd99b3f2cfccdf1",
-      "language": "Portuguese",
-      "matched_regions": [],
-      "matched_themes": [
-        "nuclear"
-      ],
-      "region": "Global",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Brazil",
-      "tier": "monitor",
-      "title": "Incêndio mata cinco em centro de pesquisa nuclear russo - 04 / 12 / 2026 - Mundo",
-      "tone": null,
-      "url": "https://www1.folha.uol.com.br/mundo/2026/12/incendio-mata-cinco-funcionarios-em-centro-de-pesquisa-nuclear-russo.shtml"
+      "url": "https://www.joxfm.com/2026/12/05/revamped-suns-face-offensive-juggernaut-in-rockets/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "miragenews.com",
-      "id": "evt_3f6002338bd111d0",
+      "domain": "921theticket.com",
+      "id": "evt_e74241bf2e580be2",
       "language": "English",
-      "matched_regions": [
-        "gaza"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "UN Urges Removal of Aid Barriers in Gaza Amid Floods",
-      "tone": null,
-      "url": "https://www.miragenews.com/un-urges-removal-of-aid-barriers-in-gaza-amid-1788762/"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "merkur.de",
-      "id": "evt_681473a6d8d0ab23",
-      "language": "German",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Regierungsbildung in Israel : Eisenkot verhandelt Koalition ohne Bennett",
-      "tone": null,
-      "url": "http://www.merkur.de/politik/regierungsbildung-in-israel-eisenkot-verhandelt-koalition-ohne-bennett-zr-94622375.html"
-    },
-    {
-      "actors": [
-        "Russia"
-      ],
-      "domain": "russiaherald.com",
-      "id": "evt_9d38393c6bf211dc",
-      "language": "English",
-      "matched_regions": [
-        "taiwan"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Russia",
-      "tier": "monitor",
-      "title": "Chinese hackers target Taiwan major political parties",
-      "tone": null,
-      "url": "http://www.russiaherald.com/news/279483291/chinese-hackers-target-taiwan-major-political-parties"
-    },
-    {
-      "actors": [],
-      "domain": "fashikulli.com",
-      "id": "evt_787922d3e8fad74f",
-      "language": "Albanian",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "",
-      "tier": "monitor",
-      "title": "Gjykata e Tiranës liron gazetarin Klevin Muka , arrestimi i paligjshëm",
-      "tone": null,
-      "url": "https://fashikulli.com/gjykata-e-tiranes-liron-gazetarin-klevin-muka-arrestimi-i-paligjshem/"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "merkur.de",
-      "id": "evt_396507e98b567f30",
-      "language": "German",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Ukraine - Krieg : Russlands Verbündete wehren sich gegen Rekrutierung",
-      "tone": null,
-      "url": "http://www.merkur.de/politik/ukraine-krieg-russlands-verbuendete-wehren-sich-gegen-rekrutierung-zr-94622710.html"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "wallstreet-online.de",
-      "id": "evt_0a700b2bfa858138",
-      "language": "German",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Huang im Kreuzverhör : Wie Nvidia - Chips einem Iran - Satelliten geholfen haben sollen | wallstreetONLINE",
-      "tone": null,
-      "url": "https://www.wallstreet-online.de/nachricht/21791189-huang-kreuzverhoer-nvidia-chips-iran-satelliten-geholfen"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "merkur.de",
-      "id": "evt_ffb90814f19a9bf8",
-      "language": "German",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Ukraine - Krieg : Rubio widerspricht Trump bei Friedenshoffnung",
-      "tone": null,
-      "url": "http://www.merkur.de/politik/ukraine-krieg-rubio-widerspricht-trump-bei-friedenshoffnung-zr-94622366.html"
-    },
-    {
-      "actors": [
-        "Italy"
-      ],
-      "domain": "quotidiano.net",
-      "id": "evt_66a9bc96921a206c",
-      "language": "Italian",
       "matched_regions": [],
       "matched_themes": [
-        "nuclear"
+        "offensive"
       ],
       "region": "Global",
-      "score": 2.0,
+      "score": 2.5,
       "score_breakdown": {
         "region": 0.0,
-        "themes": 2.0,
+        "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Italy",
+      "seen_date": "20261206T041500Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Sarov , la Los Alamos russa : lincidente nella città invisibile che custodisce i segreti nucleari . Qui nacque la Bomba Zar · Quotidiano Nazionale",
+      "title": "Revamped Suns face offensive juggernaut in Rockets",
       "tone": null,
-      "url": "https://www.quotidiano.net/esteri/sarov-la-incidente-nucleare-bomba-z-centro-laboratorio-16499897"
+      "url": "https://www.921theticket.com/2026/12/05/revamped-suns-face-offensive-juggernaut-in-rockets/"
     },
     {
       "actors": [
-        "Serbia"
+        "France"
       ],
-      "domain": "blic.rs",
-      "id": "evt_1fc1442a3ba14b7c",
-      "language": "Serbian",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Serbia",
-      "tier": "monitor",
-      "title": "Drecun : Razgovori Tirane i Prištine o integraciji vojnog obrazovanja suprotni Rezoluciji 1244",
-      "tone": null,
-      "url": "https://www.blic.rs/vesti/politika/drecun-razgovori-tirane-i-pristine-o-integraciji-vojnog-obrazovanja-suprotni/bfgdrw0"
-    },
-    {
-      "actors": [
-        "Canada"
-      ],
-      "domain": "tolerance.ca",
-      "id": "evt_ceb30135b32457c3",
+      "domain": "laprovence.com",
+      "id": "evt_a62e3ae23d27deb9",
       "language": "French",
       "matched_regions": [],
       "matched_themes": [
@@ -771,22 +663,122 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Canada",
+      "seen_date": "20261206T073000Z",
+      "source_country": "France",
       "tier": "monitor",
-      "title": "Tolerance . ca® - Soudan : une attaque de drone vise une résidence accueillant du personnel humanitaire",
+      "title": "Drones , navires autonomes , surveillance maritime … dans le Var , les entreprises préparent les conflits de demain",
       "tone": null,
-      "url": "https://www.tolerance.ca/ArticleExt.aspx?ID=616658&L=fr"
+      "url": "https://www.laprovence.com/article/region/2610945982957315/drones-navires-autonomes-surveillance-maritime-dans-le-var-les-entreprises-preparent-les-conflits-de-demain"
     },
     {
       "actors": [
-        "Turkey"
+        "Uganda"
       ],
-      "domain": "aa.com.tr",
-      "id": "evt_667a50a9b70525c7",
+      "domain": "chimpreports.com",
+      "id": "evt_8f7e2799c1b75957",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "rebel"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "Uganda",
+      "tier": "monitor",
+      "title": "DRC : Lubanga Rebels Condemn Tshisekedi Appointment of Ex Ituri Governor , Gen . Luboya",
+      "tone": null,
+      "url": "https://chimpreports.com/drc-lubanga-rebels-condemn-tshisekedis-appointment-of-ex-ituri-governor-gen-luboya/"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "sangbadpratidin.in",
+      "id": "evt_51f77e8fbc0446dd",
+      "language": "Bengali",
+      "matched_regions": [],
+      "matched_themes": [
+        "killed"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "Ex - US Major Nidal Hasan , Who Killed 13 Soldiers , Executed",
+      "tone": null,
+      "url": "https://www.sangbadpratidin.in/world/ex-us-major-nidal-hasan-who-killed-13-soldiers-executed/pid/1460821/"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "hindustantimes.com",
+      "id": "evt_cfc2702d29045c65",
       "language": "English",
       "matched_regions": [
-        "gaza"
+        "china"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "China  brazen  employment of  weapon in space  surprises top US admiral",
+      "tone": null,
+      "url": "https://www.hindustantimes.com/world-news/us-news/chinas-brazen-employment-of-weapon-in-space-surprises-top-us-admiral-101796519482278.html"
+    },
+    {
+      "actors": [
+        "South Korea"
+      ],
+      "domain": "koreatimes.co.kr",
+      "id": "evt_4376d6c24f5267e8",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "killed"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "South Korea",
+      "tier": "monitor",
+      "title": "Firing squad executes former Army Maj . Nidal Hasan at Fort Hood , where he killed 13 people",
+      "tone": null,
+      "url": "https://www.koreatimes.co.kr/world/20261206/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "hindustantimes.com",
+      "id": "evt_80b1ed7ad88aba98",
+      "language": "English",
+      "matched_regions": [
+        "iran"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -796,23 +788,23 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Turkey",
+      "seen_date": "20261206T041500Z",
+      "source_country": "India",
       "tier": "monitor",
-      "title": "Gaza winter emergency committee declares displacement sites  disaster zones",
+      "title": "Iran will crack down hard if protesters rise up again , foreign minister says",
       "tone": null,
-      "url": "https://aa.com.tr/en/middle-east/gaza-winter-emergency-committee-declares-displacement-sites-disaster-zones-/4147455"
+      "url": "https://www.hindustantimes.com/world-news/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-101796502065679.html"
     },
     {
       "actors": [
-        "Spain"
+        "United States"
       ],
-      "domain": "europapress.es",
-      "id": "evt_4942a0dc4009810d",
-      "language": "Spanish",
+      "domain": "nypost.com",
+      "id": "evt_a8b856dad9a25688",
+      "language": "English",
       "matched_regions": [],
       "matched_themes": [
-        "nuclear"
+        "terror"
       ],
       "region": "Global",
       "score": 2.0,
@@ -821,67 +813,119 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Spain",
+      "seen_date": "20261206T041500Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Mueren cinco personas por un  incidente  en un centro de investigación nuclear en Rusia",
+      "title": "Fort Hood terrorist Nidal Hasan refused last - minute accomodations before execution",
       "tone": null,
-      "url": "https://www.europapress.es/internacional/noticia-rusia-confirma-emergencia-centro-investigacion-nuclear-descarta-amenazas-poblacion-20261204091644.html"
+      "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-refused-last-minute-accomodations-before-execution/"
     },
     {
-      "actors": [],
-      "domain": "actualidad-rt.com",
-      "id": "evt_9ad22046e72d3157",
-      "language": "Spanish",
+      "actors": [
+        "Germany"
+      ],
+      "domain": "unternehmen-heute.de",
+      "id": "evt_98facd7a32c78b63",
+      "language": "German",
       "matched_regions": [
-        "crimea"
+        "israel"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Politik - Israel : Ultra - orthodoxe Partei berät über mögliche Regierung mit Eisenkot",
+      "tone": null,
+      "url": "https://unternehmen-heute.de/news.php?newsid=6720152"
+    },
+    {
+      "actors": [
+        "Albania"
+      ],
+      "domain": "24-ore.com",
+      "id": "evt_bcebb7b1892634ac",
+      "language": "Albanian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "Albania",
+      "tier": "monitor",
+      "title": "Drejtori i CIA - s : Irani do të mbetet pa asnjë të ardhur nga nafta deri në fund të vitit , për herë të parë në 47 vjet",
+      "tone": null,
+      "url": "https://24-ore.com/drejtori-i-cia-s-irani-do-te-mbetet-pa-asnje-te-ardhur-nga-nafta-deri-ne-fund-te-vitit-per-here-te-pare-ne-47-vjet/"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "israelnationalnews.com",
+      "id": "evt_6767f2e213fc61ed",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "Israel",
+      "tier": "monitor",
+      "title": "Iran Foreign Minister admits he has yet to meet Mojtaba Khamenei",
+      "tone": null,
+      "url": "https://www.israelnationalnews.com/news/437925"
+    },
+    {
+      "actors": [
+        "Turkey"
+      ],
+      "domain": "aksam.com.tr",
+      "id": "evt_162a63578ef3c5d4",
+      "language": "Turkish",
+      "matched_regions": [
+        "mali"
+      ],
+      "matched_themes": [],
+      "region": "Sahel",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "",
+      "seen_date": "20261206T073000Z",
+      "source_country": "Turkey",
       "tier": "monitor",
-      "title": "Rusia advierte que usará todos los medios necesarios para defender Crimea y Kaliningrado",
+      "title": "ABDnin den F - 16 bilmecesi büyyor ! Hürmüzde dost ateþi ihtimali",
       "tone": null,
-      "url": "https://actualidad-rt.com/actualidad/641108-rusia-advierte-usara-medios-necesarios"
+      "url": "https://www.aksam.com.tr/dunya/abdnin-dusen-f-16-bilmecesi-buyuyor-hurmuzde-dost-atesi-ihtimali/haber-1720034"
     },
     {
       "actors": [
-        "Lithuania"
+        "India"
       ],
-      "domain": "15min.lt",
-      "id": "evt_32ac0f247e561ca4",
-      "language": "Lithuanian",
-      "matched_regions": [
-        "nato"
-      ],
-      "matched_themes": [],
-      "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Lithuania",
-      "tier": "monitor",
-      "title": "Lenkijos kariuomenės vadas įspėjo , kad NATO trūksta oro erdvės gynybos sistemų",
-      "tone": null,
-      "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/lenkijos-kariuomenes-vadas-ispejo-kad-nato-truksta-oro-erdves-gynybos-sistemu-57-2821248"
-    },
-    {
-      "actors": [
-        "Mexico"
-      ],
-      "domain": "mexicostar.com",
-      "id": "evt_b58f27f3b735d3bd",
+      "domain": "aninews.in",
+      "id": "evt_5bc36666a46a28e2",
       "language": "English",
       "matched_regions": [
         "pakistan"
@@ -894,22 +938,47 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Mexico",
+      "seen_date": "20261206T041500Z",
+      "source_country": "India",
       "tier": "monitor",
-      "title": "Pakistani military accused of killing two Nushki residents in staged encounter",
+      "title": "Barrick Mining suspends ops at Reko Diq after 8 deaths , experts question Pakistan on security failures",
       "tone": null,
-      "url": "http://www.mexicostar.com/news/279483256/pakistani-military-accused-of-killing-two-nushki-residents-in-staged-encounter"
+      "url": "https://aninews.in/news/world/asia/barrick-mining-suspends-ops-at-reko-diq-after-8-deaths-experts-question-pakistan-on-security-failures20261206083821/"
     },
     {
       "actors": [
-        "Greece"
+        "India"
       ],
-      "domain": "bankingnews.gr",
-      "id": "evt_1926b654c1fba9b3",
-      "language": "Greek",
+      "domain": "punjabitribuneonline.com",
+      "id": "evt_9fc32e33f944cf0c",
+      "language": "Punjabi",
+      "matched_regions": [],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261206T041500Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "Fort Hood attack : ਫੌਜੀ ਅਧਿਕਾਰੀ ਨੂੰ 13 ਸੈਨਿਕਾਂ ਦੇ ਦਸਤੇ ਨੇ ਗੋਲੀ ਮਾਰ ਕੇ ਦਿੱਤੀ ਸਜ਼ਾ - ਏ - ਮੌਤ , 81 ਸਾਲਾਂ  ਚ ਪਹਿਲੀ ਅਜਿਹੀ ਸਜ਼ਾ",
+      "tone": null,
+      "url": "https://www.punjabitribuneonline.com/news/dont-miss/fort-hood-attack-army-officer-shot-dead-by-a-squad-of-13-soldiers-first-such-execution-in-81-years/"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "israelnationalnews.com",
+      "id": "evt_68130a112972a893",
+      "language": "English",
       "matched_regions": [
-        "hormuz"
+        "hezbollah"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -919,20 +988,20 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Greece",
+      "seen_date": "20261206T041500Z",
+      "source_country": "Israel",
       "tier": "monitor",
-      "title": "« Trump , παραδέξου την ήττα σου » - Σοκ IRGC στο Hormuz , κόλαση με 150 τάνκερ – Στα τρία οι ΗΠΑ για Ιράν και η « βόμβα » των 100 δολ",
+      "title": "Lebanese PM : Over 80 security personnel injured in violent Hezbollah protests",
       "tone": null,
-      "url": "https://www.bankingnews.gr/diethni/articles/914926/trump-paradeksou-tin-itta-sou-sok-irgc-sto-hormuz-kolasi-gia-150-tanker-sta-tria-oi-ipa-gia-to-iran-kai-i-vomva-ton-100-dol"
+      "url": "https://www.israelnationalnews.com/news/437924"
     },
     {
       "actors": [
-        "Russia"
+        "Panama"
       ],
-      "domain": "eurotopics.net",
-      "id": "evt_ccfc9417b5c21cd0",
-      "language": "German",
+      "domain": "rpctv.com",
+      "id": "evt_387f3701f5ee95b4",
+      "language": "English",
       "matched_regions": [
         "nato"
       ],
@@ -944,137 +1013,85 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Russia",
+      "seen_date": "20261206T041500Z",
+      "source_country": "Panama",
       "tier": "monitor",
-      "title": "Treffen der Nato - Mitgliedsstaaten in Brüssel",
+      "title": "David Benavidez vs Michal Cieslak : EN VIVO campeonatos del peso crucero",
       "tone": null,
-      "url": "https://www.eurotopics.net/de/368279/treffen-der-nato-mitgliedsstaaten-in-bruessel"
+      "url": "https://www.rpctv.com/boxeo/david-benavidez-vs-michal-cieslak-vivo-campeonatos-del-peso-crucero-n6100586"
     },
     {
       "actors": [
-        "Russia"
+        "Lebanon"
       ],
-      "domain": "eurotopics.net",
-      "id": "evt_bc6369b03c1aaeb0",
-      "language": "German",
+      "domain": "cedarnews.net",
+      "id": "evt_32a68888e9e6b8c8",
+      "language": "Polish",
       "matched_regions": [
-        "nato"
+        "hezbollah"
       ],
       "matched_themes": [],
-      "region": "Global",
+      "region": "MENA",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Russia",
+      "seen_date": "20261206T041500Z",
+      "source_country": "Lebanon",
       "tier": "monitor",
-      "title": "Treffen der Nato - Mitgliedsstaaten in Brüssel",
+      "title": "Krwawe starcia w Bejrucie . Zwolennicy Hezbollahu odcięli lotnisko",
       "tone": null,
-      "url": "https://www.eurotopics.net/de/368279/treffen-der-nato-mitgliedsstaaten-in-bruessel?zitat=368224"
+      "url": "https://cedarnews.net/polski/1242647/krwawe-starcia-bejrucie-zwolennicy-hezbollahu-odcieli-lotnisko/"
     },
     {
       "actors": [
-        "Germany"
+        "Poland"
       ],
-      "domain": "kreisbote.de",
-      "id": "evt_2a103806989ba7ce",
-      "language": "German",
+      "domain": "wiadomosci.wp.pl",
+      "id": "evt_0d0e79d583dfc01a",
+      "language": "Polish",
       "matched_regions": [
-        "nato"
+        "hezbollah"
       ],
       "matched_themes": [],
-      "region": "Global",
+      "region": "MENA",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Germany",
+      "seen_date": "20261206T041500Z",
+      "source_country": "Poland",
       "tier": "monitor",
-      "title": "Nvidia - Affäre : US - Senatoren zweifeln an Huangs Glaubwürdigkeit",
+      "title": "Krwawe starcia w Bejrucie . Zwolennicy Hezbollahu odcięli lotnisko",
       "tone": null,
-      "url": "http://www.kreisbote.de/politik/nvidia-affaere-us-senatoren-zweifeln-an-huangs-glaubwuerdigkeit-zr-94622487.html"
+      "url": "https://wiadomosci.wp.pl/krwawe-starcia-w-bejrucie-zwolennicy-hezbollahu-odcieli-lotnisko-7358572013853056a"
     },
     {
-      "actors": [
-        "Russia"
-      ],
-      "domain": "eurotopics.net",
-      "id": "evt_dc949b300fc0c01e",
-      "language": "German",
+      "actors": [],
+      "domain": "presstv.co.uk",
+      "id": "evt_11b6641384165e21",
+      "language": "English",
       "matched_regions": [
-        "nato"
+        "mali"
       ],
       "matched_themes": [],
-      "region": "Global",
+      "region": "Sahel",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Russia",
+      "seen_date": "20261206T041500Z",
+      "source_country": "",
       "tier": "monitor",
-      "title": "Treffen der Nato - Mitgliedsstaaten in Brüssel",
+      "title": "US executes former Army major Nidal Malik Hasan ; Hegseth plan to livestream firing squad sparks outrage",
       "tone": null,
-      "url": "https://www.eurotopics.net/de/368279/treffen-der-nato-mitgliedsstaaten-in-bruessel?zitat=368239"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "merkur.de",
-      "id": "evt_a739d672ad0fdf6e",
-      "language": "German",
-      "matched_regions": [
-        "nato"
-      ],
-      "matched_themes": [],
-      "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Nvidia - Affäre : US - Senatoren zweifeln an Huangs Glaubwürdigkeit",
-      "tone": null,
-      "url": "http://www.merkur.de/politik/nvidia-affaere-us-senatoren-zweifeln-an-huangs-glaubwuerdigkeit-zr-94622487.html"
-    },
-    {
-      "actors": [
-        "Spain"
-      ],
-      "domain": "ultimahora.es",
-      "id": "evt_93b7b60e955164e4",
-      "language": "Spanish",
-      "matched_regions": [
-        "venezuela"
-      ],
-      "matched_themes": [],
-      "region": "América Latina",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261204T110000Z",
-      "source_country": "Spain",
-      "tier": "monitor",
-      "title": "Cooperación militar entre EEUU y Venezuela : Reforma de doctrina y desplazamiento de Rusia",
-      "tone": null,
-      "url": "https://www.ultimahora.es/noticias/internacional/2026/12/04/2763637/cooperacion-militar-entre-eeuu-venezuela-reforma-doctrina-desplazamiento-rusia.html"
+      "url": "https://www.presstv.co.uk/Detail/2026/12/05/782435/us-executes-former-army-major-hegseths-plan-to-livestream-firing-squad-sparks-outrage"
     }
   ],
   "filters": {
@@ -1088,13 +1105,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-04T14:49:15Z",
+  "generated_at": "2026-12-06T15:39:50Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 2,
+    "high": 9,
     "medium": 10,
-    "monitor": 30
+    "monitor": 23
   },
   "total_events": 42
 }
