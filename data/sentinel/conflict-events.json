@@ -2,222 +2,492 @@
   "events": [
     {
       "actors": [
-        "United Arab Emirates"
+        "India"
       ],
-      "domain": "gulfnews.com",
-      "id": "evt_1874afa769be2324",
+      "domain": "openthemagazine.com",
+      "id": "evt_026300eb7c7280ef",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "gaza"
+      ],
+      "matched_themes": [
+        "war",
+        "warfare"
+      ],
+      "region": "MENA",
+      "score": 10.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 6.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "India",
+      "tier": "high",
+      "title": "Inside NAZA : Israeli Officials Reveal Guilt Over AI - Driven Gaza Warfare",
+      "tone": null,
+      "url": "https://openthemagazine.com/columns/where-israeli-military-intel-officials-are-shown-talking-of-guilt-shame"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "aljazeera.com",
+      "id": "evt_660d8ce967b2d2b1",
+      "language": "English",
+      "matched_regions": [
+        "houthi",
+        "saudi"
+      ],
+      "matched_themes": [
+        "missile",
+        "attack"
+      ],
+      "region": "MENA",
+      "score": 6.5,
+      "score_breakdown": {
+        "region": 2.5,
+        "themes": 4.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "Houthi missile attack on Riyadh Kingdom Tower in Saudi Arabia injures 13 | Houthis News",
+      "tone": null,
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "deshbandhu.co.in",
+      "id": "evt_4a153fb97106ff8f",
+      "language": "Hindi",
+      "matched_regions": [
+        "houthi",
+        "saudi"
+      ],
+      "matched_themes": [
+        "missile",
+        "attack"
+      ],
+      "region": "MENA",
+      "score": 6.5,
+      "score_breakdown": {
+        "region": 2.5,
+        "themes": 4.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "India",
+      "tier": "high",
+      "title": "सऊदी अरब के मशहूर किंगडम टावर पर हूतियों का मिसाइल से हमला , भारतीयों के लिए अलर्ट जारी | saudi - arabia - riyadh - kingdom - tower - houthi - missile - attack",
+      "tone": null,
+      "url": "https://www.deshbandhu.co.in/world/saudi-arabia-riyadh-kingdom-tower-houthi-missile-attack-335307"
+    },
+    {
+      "actors": [
+        "Nigeria"
+      ],
+      "domain": "blueprint.ng",
+      "id": "evt_4df795e554440b59",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "air strike",
+        "strike",
+        "attack",
+        "troops"
+      ],
+      "region": "Global",
+      "score": 6.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 6.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Nigeria",
+      "tier": "high",
+      "title": "OPHK troops crush ISWAP attack on Fob Wulgo in precision air strike - Blueprint Newspapers Limited",
+      "tone": null,
+      "url": "https://blueprint.ng/ophk-troops-crush-iswap-attack-on-fob-wulgo-in-precision-air-strike/"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "timesofindia.indiatimes.com",
+      "id": "evt_89ddce2a85e41ab4",
       "language": "English",
       "matched_regions": [
         "iran"
       ],
       "matched_themes": [
-        "conflict",
-        "attack"
-      ],
-      "region": "MENA",
-      "score": 6.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 4.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United Arab Emirates",
-      "tier": "high",
-      "title": "Iran Escalating Attacks on Gulf Tankers : A New Phase in Regional Conflict ?",
-      "tone": null,
-      "url": "https://gulfnews.com/world/gulf/qatar/could-iran-s-tanker-attacks-draw-gulf-states-into-the-conflict-1.500775396"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "huffingtonpost.co.uk",
-      "id": "evt_ec6b31870fe7d332",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [
         "war"
       ],
-      "region": "Europa del Este",
+      "region": "MENA",
       "score": 5.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United Kingdom",
-      "tier": "medium",
-      "title": "Trump Says Putin Started Ukraine War – Then Corrects Himself",
-      "tone": null,
-      "url": "https://www.huffingtonpost.co.uk/entry/donald-trump-vladimir-putin-ukraine-war_uk_6b18208de4b0e476b2345c4c"
-    },
-    {
-      "actors": [
-        "India"
-      ],
-      "domain": "thehindu.com",
-      "id": "evt_c56759ad0eccb283",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war",
-        "fighting"
-      ],
-      "region": "Global",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 5.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
+      "seen_date": "20261209T151500Z",
       "source_country": "India",
       "tier": "medium",
-      "title": "WHO warns of Ebola flare - up in parts of eastern Congo after fighting",
+      "title": "2028 ambitions , Iran war , Nvidia row : Marco Rubio faces grilling at year - end briefing",
       "tone": null,
-      "url": "https://www.thehindu.com/news/international/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting/article71792837.ece"
-    },
-    {
-      "actors": [
-        "Saudi Arabia"
-      ],
-      "domain": "arabnews.com",
-      "id": "evt_eb4c067c5f2af649",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war",
-        "fighting"
-      ],
-      "region": "Global",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 5.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Saudi Arabia",
-      "tier": "medium",
-      "title": "Arab News | WHO warns of Ebola flare - up in parts of eastern Congo after fighting",
-      "tone": null,
-      "url": "https://www.arabnews.com/world/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting-3015692"
+      "url": "https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "breitbart.com",
-      "id": "evt_78bc247ace4c6f03",
+      "domain": "news4jax.com",
+      "id": "evt_7bd5591ab49e77bc",
       "language": "English",
       "matched_regions": [
-        "russia",
         "iran",
-        "syria"
+        "iranian"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
+      "tone": null,
+      "url": "https://www.news4jax.com/news/world/2026/12/09/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/"
+    },
+    {
+      "actors": [
+        "Armenia"
+      ],
+      "domain": "mirrorspectator.com",
+      "id": "evt_e603c1322c8c04ee",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Armenia",
+      "tier": "medium",
+      "title": "Iran Warns of Border  Action  Despite Yerevan Assurances - The Armenian Mirror - Spectator",
+      "tone": null,
+      "url": "https://mirrorspectator.com/2026/12/08/iran-warns-of-border-action-despite-yerevans-assurances/"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "kreiszeitung.de",
+      "id": "evt_07695254f8bbf75d",
+      "language": "German",
+      "matched_regions": [
+        "nato"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 4.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Germany",
+      "tier": "medium",
+      "title": "Kasparow warnt vor Krieg zwischen Russland und NATO bis 2027",
+      "tone": null,
+      "url": "https://www.kreiszeitung.de/politik/kasparow-warnt-vor-krieg-zwischen-russland-und-nato-bis-2027-zr-94628864.html"
+    },
+    {
+      "actors": [
+        "United Kingdom"
+      ],
+      "domain": "wandsworthguardian.co.uk",
+      "id": "evt_2b1c92db45507a1a",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "clash",
+        "clashes"
+      ],
+      "region": "Global",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 4.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "United Kingdom",
+      "tier": "medium",
+      "title": "Taoiseach clashes with opposition ahead of Dáil passage of triple lock bill",
+      "tone": null,
+      "url": "https://www.wandsworthguardian.co.uk/news/national/26803555.taoiseach-clashes-opposition-ahead-dail-passage-triple-lock-bill/"
+    },
+    {
+      "actors": [
+        "Mexico"
+      ],
+      "domain": "elfinanciero.com.mx",
+      "id": "evt_7936118db05d0a94",
+      "language": "Spanish",
+      "matched_regions": [
+        "israel",
+        "gaza"
       ],
       "matched_themes": [],
-      "region": "Eurasia",
+      "region": "MENA",
       "score": 4.0,
       "score_breakdown": {
         "region": 4.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
+      "seen_date": "20261209T063000Z",
+      "source_country": "Mexico",
       "tier": "medium",
-      "title": "Syria Fights to Avoid Payment of Assad - Era  Odious Debt to Iran and Russia",
+      "title": "Israel bloquea acceso de viviendas móviles a Gaza :  Está prohibido porque son bienes de reconstrucción  – El Financiero",
       "tone": null,
-      "url": "https://www.breitbart.com/middle-east/2026/12/08/syria-fights-to-avoid-payment-of-assad-era-odious-debts-to-iran-and-russia/"
+      "url": "https://www.elfinanciero.com.mx/mundo/2026/12/08/israel-bloquea-acceso-de-viviendas-moviles-a-gaza-esta-prohibido-porque-son-bienes-de-reconstruccion/"
     },
     {
       "actors": [
-        "Saudi Arabia"
+        "Denmark"
       ],
-      "domain": "en.shafaqna.com",
-      "id": "evt_5042077c30fbbb74",
+      "domain": "cphpost.dk",
+      "id": "evt_a62d51373a3823ba",
+      "language": "English",
+      "matched_regions": [
+        "houthi",
+        "saudi"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 2.5,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Denmark",
+      "tier": "medium",
+      "title": "Houthis claim attack on Riyadh skyscraper as Saudi authorities report 13 injured",
+      "tone": null,
+      "url": "https://cphpost.dk/2026-12-09/global/houthis-claim-attack-on-riyadh-skyscraper-as-saudi-authorities-report-13-injured/"
+    },
+    {
+      "actors": [
+        "Ghana"
+      ],
+      "domain": "ghanamma.com",
+      "id": "evt_1be5978f6e1ff140",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
-        "missile",
-        "attack"
+        "sanction",
+        "sanctions"
       ],
       "region": "Global",
-      "score": 4.0,
+      "score": 3.0,
       "score_breakdown": {
         "region": 0.0,
-        "themes": 4.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Saudi Arabia",
-      "tier": "medium",
-      "title": "[ Photos ] Site of US missile attack in Lamerd - Shafaqna English | International Shia News & Fatwas",
+      "seen_date": "20261209T063000Z",
+      "source_country": "Ghana",
+      "tier": "monitor",
+      "title": "Obuasi SHTS scandal : Sanctions not enough , victim lawyers insist on justice – Ghanamma . com",
       "tone": null,
-      "url": "https://en.shafaqna.com/498070/photos-site-of-us-missile-attack-on-lamerd/"
+      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-scandal-sanctions-not-enough-victims-lawyers-insist-on-justice/"
     },
     {
       "actors": [
-        "Venezuela"
+        "Australia"
       ],
-      "domain": "finanzasdigital.com",
-      "id": "evt_d3349250e9718c9a",
-      "language": "Spanish",
-      "matched_regions": [
-        "china",
-        "venezuela"
+      "domain": "greatlakesadvocate.com.au",
+      "id": "evt_62df6c13d2beb1ae",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 3.5,
+      "region": "Global",
+      "score": 3.0,
       "score_breakdown": {
-        "region": 3.5,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Venezuela",
-      "tier": "medium",
-      "title": "China importa petróleo de Venezuela por primera vez desde enero",
+      "seen_date": "20261209T063000Z",
+      "source_country": "Australia",
+      "tier": "monitor",
+      "title": "Bad habit : Liberal culture wars risk voter remorse",
       "tone": null,
-      "url": "https://finanzasdigital.com/china-importa-petroleo-venezuela-primera-vez-desde-enero/"
+      "url": "https://www.greatlakesadvocate.com.au/story/9405832/bad-habits-liberal-culture-wars-risk-voter-remorse/"
+    },
+    {
+      "actors": [
+        "Australia"
+      ],
+      "domain": "mandurahmail.com.au",
+      "id": "evt_9a9e3d6d71046448",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Australia",
+      "tier": "monitor",
+      "title": "Bad habit : Liberal culture wars risk voter remorse",
+      "tone": null,
+      "url": "https://www.mandurahmail.com.au/story/9405832/bad-habits-liberal-culture-wars-risk-voter-remorse/"
     },
     {
       "actors": [
         "India"
       ],
-      "domain": "thehindubusinessline.com",
-      "id": "evt_cd7c6fca754cbeea",
+      "domain": "openthemagazine.com",
+      "id": "evt_73f0cb162f175a28",
       "language": "English",
-      "matched_regions": [
-        "india",
-        "china"
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "Global",
       "score": 3.0,
       "score_breakdown": {
-        "region": 3.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
+      "seen_date": "20261209T063000Z",
       "source_country": "India",
       "tier": "monitor",
-      "title": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
+      "title": "Mathrubhumi Review : Salman Khan  May War Rest in Peace  Fails to Deliver Comedy or Joy",
       "tone": null,
-      "url": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece"
+      "url": "https://openthemagazine.com/entertainment/mathrubhumi-may-war-rest-in-peace-offers-plenty-of-comedy-but-little-joy-even-for-salman-khans-biggest-fans"
     },
     {
       "actors": [
-        "United States"
+        "Ghana"
       ],
-      "domain": "crooksandliars.com",
-      "id": "evt_ee8578379df6a31c",
+      "domain": "ghanamma.com",
+      "id": "evt_acc6c02593da12a2",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "sanction",
+        "sanctions"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Ghana",
+      "tier": "monitor",
+      "title": "Obuasi SHTS scandal : GES sanctions strengthen victim court case – Legal team – Ghanamma . com",
+      "tone": null,
+      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-scandal-ges-sanctions-strengthen-victims-court-case-legal-team/"
+    },
+    {
+      "actors": [
+        "Ghana"
+      ],
+      "domain": "ghanamma.com",
+      "id": "evt_dc51ce213be66b9d",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "sanction",
+        "sanctions"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Ghana",
+      "tier": "monitor",
+      "title": "Obuasi SHTS victims to press ahead with legal battle despite sanctions – Ghanamma . com",
+      "tone": null,
+      "url": "https://www.ghanamma.com/2026/12/09/obuasi-shts-victims-to-press-ahead-with-legal-battle-despite-sanctions/"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "deshbandhu.co.in",
+      "id": "evt_516f563168abeda2",
+      "language": "Hindi",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "बालासोर शराब त्रासदी के विरोध में बीजद का  ओडिशा बंद , समर्थकों ने भुवनेश्वर में रोकी ट्रेन , सड़कों पर भी प्रदर्शन | bjd - observes - odisha - bandh - against - balasore - hooch - tragedy - supporters - stop - train - in - bhubaneswar - protest - on...",
+      "tone": null,
+      "url": "https://www.deshbandhu.co.in/national/bjd-observes-odisha-bandh-against-balasore-hooch-tragedy-supporters-stop-train-in-bhubaneswar-protest-on-roads-335320"
+    },
+    {
+      "actors": [
+        "Brazil"
+      ],
+      "domain": "riotimesonline.com",
+      "id": "evt_2f4134bba79ba774",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
@@ -230,196 +500,146 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
+      "seen_date": "20261209T063000Z",
+      "source_country": "Brazil",
       "tier": "monitor",
-      "title": "Confused  Admiral Begins Using War Planners To  Anticipate  Trump : Report",
+      "title": "Sheinbaum Warns Meddling Fuels Violence",
       "tone": null,
-      "url": "https://crooksandliars.com/2026/12/confused-admiral-begins-using-war-planners"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "jambase.com",
-      "id": "evt_b217aa18d1193222",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Cage The Elephant , The War On Drugs & Garbage Lead Back Channel Festival Debut",
-      "tone": null,
-      "url": "https://www.jambase.com/article/back-channel-music-festival-2027-lineup"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "rockytopinsider.com",
-      "id": "evt_e4f2ae03eef18aa6",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "ESPN Suggests Tennessee Could Be In A Fourth Quarter War With Notre Dame in the Cotton Bowl",
-      "tone": null,
-      "url": "https://www.rockytopinsider.com/2026/12/08/espn-suggests-tennessee-could-be-in-a-fourth-quarter-war-with-notre-dame-in-the-cotton-bowl/"
-    },
-    {
-      "actors": [],
-      "domain": "canal26.com",
-      "id": "evt_e9295ba4de9af858",
-      "language": "Spanish",
-      "matched_regions": [],
-      "matched_themes": [
-        "invasion"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "",
-      "tier": "monitor",
-      "title": "Lo señalaron como hijo de un rey británico , sobrevivió a las Invasiones Inglesas y en 1828 armó el primer arbolito de Navidad de Buenos Aires",
-      "tone": null,
-      "url": "https://www.canal26.com/historia/2026/12/08/lo-senalaron-como-hijo-de-un-rey-britanico-sobrevivio-a-las-invasiones-inglesas-y-en-1828-armo-el-primer-arbolito-de-navidad-de-buenos-aires/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "breitbart.com",
-      "id": "evt_1f93f43b1cc7ef86",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "GOP Rep . Burchett :  War Pimp Profit Off of Young Men Dying  We Need to Stop It",
-      "tone": null,
-      "url": "https://www.breitbart.com/clips/2026/12/08/gop-rep-burchett-war-pimps-profit-off-of-young-men-dying-we-need-to-stop-it/"
-    },
-    {
-      "actors": [
-        "Austria"
-      ],
-      "domain": "krone.at",
-      "id": "evt_7763fed9040dd996",
-      "language": "German",
-      "matched_regions": [],
-      "matched_themes": [
-        "coup"
-      ],
-      "region": "Global",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Austria",
-      "tier": "monitor",
-      "title": "132 Länderspiele - Transfercoup ! Team - Ass wechselt in die Steiermark",
-      "tone": null,
-      "url": "https://www.krone.at/4406278"
+      "url": "https://www.riotimesonline.com/sheinbaum-foreign-interference-sinaloa-trump/"
     },
     {
       "actors": [
         "Romania"
       ],
-      "domain": "incomemagazine.ro",
-      "id": "evt_352e459962ea9ad2",
+      "domain": "hotnews.ro",
+      "id": "evt_31caa18357f4ae03",
       "language": "Romanian",
-      "matched_regions": [],
-      "matched_themes": [
-        "conflict"
-      ],
-      "region": "Global",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Romania",
-      "tier": "monitor",
-      "title": "Luca Niculescu : Conflictul dintre puteri nu întărește niciuna dintre ele , le slăbește pe toate – Income Magazine",
-      "tone": null,
-      "url": "https://incomemagazine.ro/luca-niculescu-conflictul-dintre-puteri-nu-intareste-niciuna-dintre-ele-le-slabeste-pe-toate/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "nvdaily.com",
-      "id": "evt_fb7b30200ba6f159",
-      "language": "English",
       "matched_regions": [
-        "china"
+        "israel"
       ],
       "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "MENA",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
+      "seen_date": "20261209T151500Z",
+      "source_country": "Romania",
       "tier": "monitor",
-      "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+      "title": "Gadi Eisenkot a făcut un pas important către formarea guvernului și înlăturarea lui Netanyahu . Suspans până la votul crucial de joi din Israel",
       "tone": null,
-      "url": "https://www.nvdaily.com/associated_press_national/the-latest-us-indictment-alleges-megaspeed-facilitated-the-smuggling-of-nvidia-ai-chips-to-china/article_1d7364f0-e002-5966-a4e9-335ddd107294.html"
+      "url": "https://hotnews.ro/gadi-eisenkot-a-facut-un-pas-important-catre-formarea-guvernului-si-inlaturarea-lui-netanyahu-suspans-pana-la-votul-crucial-de-joi-din-israel-2426905"
     },
     {
       "actors": [
-        "Spain"
+        "India"
       ],
-      "domain": "elmundo.es",
-      "id": "evt_cb84060e3971a2e9",
-      "language": "Spanish",
+      "domain": "prokerala.com",
+      "id": "evt_b42b0b7dd6d657a6",
+      "language": "English",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "Israel Eisenkot secures coalition deal with ultra - Orthodox party ahead of confidence vote",
+      "tone": null,
+      "url": "https://www.prokerala.com/news/articles/a1846857.html"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "oneindia.com",
+      "id": "evt_353818a1fb28c79c",
+      "language": "English",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "Gadi Eisenkot Gets UTJ Support , Moves Closer To Removing Benjamin Netanyahu As Israel PM",
+      "tone": null,
+      "url": "https://www.oneindia.com/international/gadi-eisenkot-gets-utj-support-moves-closer-to-removing-benjamin-netanyahu-as-israel-pm-8284293.html"
+    },
+    {
+      "actors": [],
+      "domain": "tf1info.fr",
+      "id": "evt_ba89d0709fde579a",
+      "language": "French",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "VÉRIF  - Un accord de paix  quasiment signé  entre lUkraine et la Russie a - t - il capoté en 2022 sous la pression des Britanniques ?",
+      "tone": null,
+      "url": "https://www.tf1info.fr/international/verif-un-accord-de-paix-quasiment-signe-entre-l-ukraine-et-la-russie-a-t-il-capote-en-2022-sous-la-pression-des-britanniques-2480867.html"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "huffingtonpost.it",
+      "id": "evt_2b2b869b5fe04f3e",
+      "language": "Italian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Un giorno di festa , bisogna consumare meno . LIran soffocato dalla crisi energetica",
+      "tone": null,
+      "url": "https://www.huffingtonpost.it/esteri/2026/12/09/news/iran_crisi_energetica_guerra_trump_usa-23630479/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wdtimes.com",
+      "id": "evt_c933770aa5aec4d7",
+      "language": "English",
       "matched_regions": [],
       "matched_themes": [
-        "nuclear"
+        "killed"
       ],
       "region": "Global",
       "score": 2.0,
@@ -428,22 +648,197 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
+      "seen_date": "20261209T151500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Global press freedom falls in 2026 even as fewer journalists killed",
+      "tone": null,
+      "url": "http://www.wdtimes.com/news/world/global-press-freedom-falls-in-2026-even-as-fewer-journalists-killed/article_3e56f73c-63cd-58da-bf24-b846d5925b80.html"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "ilpost.it",
+      "id": "evt_28fc6d7302edf8fd",
+      "language": "Italian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "In Iran la situazione economica peggiora velocemente",
+      "tone": null,
+      "url": "https://www.ilpost.it/2026/10/05/iran-economia-crisi/?homepagePosition=12.1&referrerPost=3752794"
+    },
+    {
+      "actors": [
+        "France"
+      ],
+      "domain": "ladepeche.fr",
+      "id": "evt_4c414a5ca152a029",
+      "language": "French",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "France",
+      "tier": "monitor",
+      "title": "Guerre en Ukraine : provocations , sabotages , bases , aérodrome , routes ... la Russie prépare - t - elle une attaque ? Ces signaux qui inquiètent aux portes de lEurope",
+      "tone": null,
+      "url": "https://www.ladepeche.fr/2026/12/09/guerre-en-ukraine-provocations-sabotages-bases-aerodrome-routes-la-russie-prepare-t-elle-une-attaque-ces-signaux-qui-inquietent-aux-portes-de-leurope-13686152.php"
+    },
+    {
+      "actors": [
+        "Bosnia-Herzegovina"
+      ],
+      "domain": "faktor.ba",
+      "id": "evt_555be29dd8bf446e",
+      "language": "Bosnian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Bosnia-Herzegovina",
+      "tier": "monitor",
+      "title": "Lokmić ignorisao pitanja o finansiranju boračkih saveza : Kome i koliko novca je dato iz budžeta ?",
+      "tone": null,
+      "url": "https://faktor.ba/bosna-i-hercegovina/aktuelno/lokmic-ignorisao-pitanja-o-finansiranju-borackih-saveza-kome-i-koliko-novca-je-dato-iz-budzeta/270888"
+    },
+    {
+      "actors": [
+        "Spain"
+      ],
+      "domain": "elconfidencialdigital.com",
+      "id": "evt_2a2477a5ed305a05",
+      "language": "Spanish",
+      "matched_regions": [],
+      "matched_themes": [
+        "drone"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
       "source_country": "Spain",
       "tier": "monitor",
-      "title": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía",
+      "title": "El servicio de seguridad de la Armada incorpora drones para vigilar cuarteles y eventos",
       "tone": null,
-      "url": "https://www.elmundo.es/economia/2026/12/08/6b182d71fdddff1e488b459f.html"
+      "url": "https://www.elconfidencialdigital.com/defensa/servicio-seguridad-armada-incorpora-drones-vigilar-cuarteles-eventos/202612032309121508364.html"
+    },
+    {
+      "actors": [
+        "Romania"
+      ],
+      "domain": "hotnews.ro",
+      "id": "evt_8b219541cba9fb98",
+      "language": "Romanian",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Romania",
+      "tier": "monitor",
+      "title": "România devine dependentă de echipamentele energetice chinezești , care pot fi oprite de la distanță . Avertisment din industria românească : „ Pentru China nu e suficient ca o companie să câștige",
+      "tone": null,
+      "url": "https://hotnews.ro/romania-devine-dependenta-de-echipamentele-energetice-chinezesti-care-pot-fi-oprite-de-la-distanta-avertisment-din-industria-romaneasca-pentru-china-nu-e-suficient-ca-o-companie-sa-castige-2425944"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "openthemagazine.com",
+      "id": "evt_3266515517f5f33a",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "Iran Gas Crisis : Why Offices Closed to Save Fuel Amid Flu Outbreak",
+      "tone": null,
+      "url": "https://openthemagazine.com/world/iran-shutdown-why-close-offices-when-you-have-the-worlds-second-largest-gas-reserves"
+    },
+    {
+      "actors": [
+        "Azerbaijan"
+      ],
+      "domain": "en.apa.az",
+      "id": "evt_9997e643d16456d5",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Azerbaijan",
+      "tier": "monitor",
+      "title": "US Congress extends intelligence sharing with Ukraine",
+      "tone": null,
+      "url": "https://en.apa.az/america/us-congress-extends-intelligence-sharing-with-ukraine-541030"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "breitbart.com",
-      "id": "evt_20a7e192c1690358",
+      "domain": "editorials.voa.gov",
+      "id": "evt_e2d06489499d8dbb",
       "language": "English",
       "matched_regions": [
-        "israel"
+        "iran"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -453,367 +848,44 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
+      "seen_date": "20261209T063000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Eisenkot Announcement Pushes Israel Closer to End of Netanyahu Era",
+      "title": "U . S . Continues to Tighten Financial Noose Around Iran",
       "tone": null,
-      "url": "https://www.breitbart.com/national-security/2026/12/07/eisenkot-announces-new-government-for-israel-potentially-ending-netanyahu-era/"
-    },
-    {
-      "actors": [
-        "Saudi Arabia"
-      ],
-      "domain": "arabnews.com",
-      "id": "evt_29afde43588518cb",
-      "language": "English",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Saudi Arabia",
-      "tier": "monitor",
-      "title": "Arab News | Israel Eisenkot nears deal with ultra - Orthodox to oust Netanyahu",
-      "tone": null,
-      "url": "https://www.arabnews.com/middle-east/israels-eisenkot-nears-deal-with-ultra-orthodox-to-oust-netanyahu-3015693"
+      "url": "https://editorials.voa.gov/a/u-s-continues-to-tighten-financial-noose-around-iran/8232811.html"
     },
     {
       "actors": [
         "Germany"
       ],
-      "domain": "tagesschau.de",
-      "id": "evt_d3a9c2fb3a681801",
+      "domain": "kreiszeitung.de",
+      "id": "evt_71d583979f65c325",
       "language": "German",
       "matched_regions": [
-        "china"
+        "ukraine"
       ],
       "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "Europa del Este",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
+      "seen_date": "20261209T063000Z",
       "source_country": "Germany",
       "tier": "monitor",
-      "title": "KI - Boom treibt Chinas Handelsüberschuss",
+      "title": "Ukraine - Umfrage : Durchhaltewille sinkt zu Winterbeginn",
       "tone": null,
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html"
+      "url": "https://www.kreiszeitung.de/welt/ukraine-umfrage-durchhaltewille-sinkt-zu-winterbeginn-krieg-zr-94628405.html"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "weartv.com",
-      "id": "evt_47c1ef5c8e025c14",
-      "language": "English",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Iran economy is  in a depression : Bessent marks 100 days of Operation Economic Outcast",
-      "tone": null,
-      "url": "https://weartv.com/news/nation-world/iran-economy-in-a-depression-bessent-marks-100-days-operation-economic-outcast-war-strait-of-hormuz-oil-terrorism-nuclear-weapon-treasury-national-intelligence-jay-clayton-worde-trade-economy"
-    },
-    {
-      "actors": [
-        "Italy"
-      ],
-      "domain": "ilfattonisseno.it",
-      "id": "evt_881c05cefb763739",
-      "language": "Italian",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [],
-      "region": "Eurasia",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Italy",
-      "tier": "monitor",
-      "title": "Russia , lavvertimento della Duma :  Attacco da Francia e Gb ? Sarebbe lultimo della loro storia  - il Fatto Nisseno",
-      "tone": null,
-      "url": "https://www.ilfattonisseno.it/2026/12/russia-lavvertimento-della-duma-attacco-da-francia-e-gb-sarebbe-lultimo-della-loro-storia/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "kste.iheart.com",
-      "id": "evt_57de9086ce88c59f",
-      "language": "English",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Bessent Updates Operation Outcast Against Iran",
-      "tone": null,
-      "url": "https://kste.iheart.com/content/2026-12-08-bessent-updates-operation-outcast-against-iran/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "news4jax.com",
-      "id": "evt_24a20073f50ea1fa",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
-      "tone": null,
-      "url": "https://www.news4jax.com/news/politics/2026/12/08/the-latest-rep-alexandria-ocasio-cortez-announces-2028-campaign-to-replace-sen-schumer/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wtag.iheart.com",
-      "id": "evt_135368344235569d",
-      "language": "English",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Bessent Updates Operation Outcast Against Iran",
-      "tone": null,
-      "url": "https://wtag.iheart.com/content/2026-12-08-bessent-updates-operation-outcast-against-iran/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "cbsnews.com",
-      "id": "evt_a55ec0276f728f91",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [],
-      "region": "Eurasia",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Russia is targeting London global finance hub , experts say , and it could impact  ordinary American citizens",
-      "tone": null,
-      "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/"
-    },
-    {
-      "actors": [],
-      "domain": "elnacional.com",
-      "id": "evt_b6df574a44c9638e",
-      "language": "Spanish",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "",
-      "tier": "monitor",
-      "title": "China volverá a recibir petróleo venezolano tras casi un año de suspensión de envíos",
-      "tone": null,
-      "url": "https://www.elnacional.com/2026/12/china-volvera-a-recibir-petroleo-venezolano-tras-casi-un-ano-de-suspension-de-envios/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "breitbart.com",
-      "id": "evt_b7304e915456d8ab",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "U . S . Charges Chinese Executive with Helping Megaspeed Divert Nvidia Chips to China",
-      "tone": null,
-      "url": "https://www.breitbart.com/economy/2026/12/08/ap-chinese-executive-accused-of-helping-megaspeed-divert-nvidia-chips-to-china/"
-    },
-    {
-      "actors": [
-        "Italy"
-      ],
-      "domain": "sassarinotizie.com",
-      "id": "evt_27746ffe62a1a92d",
-      "language": "Italian",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [],
-      "region": "Eurasia",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Italy",
-      "tier": "monitor",
-      "title": "Russia , lavvertimento della Duma :  Attacco da Francia e Gb ? Sarebbe lultimo della loro storia",
-      "tone": null,
-      "url": "https://www.sassarinotizie.com/2026/12/08/russia-lavvertimento-della-duma-attacco-da-francia-e-gb-sarebbe-lultimo-della-loro-storia/"
-    },
-    {
-      "actors": [
-        "Albania"
-      ],
-      "domain": "albeu.com",
-      "id": "evt_79d21f7f15b7e0c6",
-      "language": "English",
-      "matched_regions": [
-        "gaza"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Albania",
-      "tier": "monitor",
-      "title": "Mladenov : Kosovo soldiers in Gaza will be engaged in mine clearance",
-      "tone": null,
-      "url": "https://albeu.com/english/mladenov-kosovos-soldiers-in-gaza-will-be-engaged-in-mine-clearance/1132958/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "conservativehq.com",
-      "id": "evt_3f8700eaceaad106",
-      "language": "English",
-      "matched_regions": [
-        "taiwan"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Is Xi Ready to Go for It in Taiwan ?",
-      "tone": null,
-      "url": "https://conservativehq.com/post/is-xi-ready-to-go-for-it-in-taiwan"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "breitbart.com",
-      "id": "evt_b853c79a66703e20",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Bravery Medal For Child Who Shielded Others From Mass Knife Attack",
-      "tone": null,
-      "url": "https://www.breitbart.com/europe/2026/12/08/bravery-medal-for-child-who-shielded-others-from-mass-knife-attack/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "stardem.com",
-      "id": "evt_e962ba876052e119",
+      "domain": "wuft.org",
+      "id": "evt_4bd1b2843ba01422",
       "language": "English",
       "matched_regions": [
         "syria"
@@ -826,20 +898,45 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
+      "seen_date": "20261209T151500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "In Syria , joyful crowds mark 2 years since Assad fall amid a stubborn economic reality",
+      "title": "Syrians celebrate the anniversary of the fall of a dictator",
       "tone": null,
-      "url": "http://www.stardem.com/ap/world/in-syria-joyful-crowds-mark-2-years-since-assads-fall-amid-a-stubborn-economic-reality/article_30d58e51-bad1-5c76-aec9-8d4b3ca1250a.html"
+      "url": "https://www.wuft.org/2026-12-09/syrians-celebrate-the-anniversary-of-the-fall-of-a-dictator"
     },
     {
       "actors": [
-        "Italy"
+        "United States"
       ],
-      "domain": "ilfattonisseno.it",
-      "id": "evt_18b0b227b624638c",
-      "language": "Italian",
+      "domain": "rttnews.com",
+      "id": "evt_3957c877eb6c95dc",
+      "language": "English",
+      "matched_regions": [
+        "syria"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "4 Million Syrians Return Home With Security Improving , UN Says",
+      "tone": null,
+      "url": "https://www.rttnews.com/story.aspx?Id=3721755"
+    },
+    {
+      "actors": [
+        "Croatia"
+      ],
+      "domain": "index.hr",
+      "id": "evt_a90edb34712ad28a",
+      "language": "Bosnian",
       "matched_regions": [
         "nato"
       ],
@@ -851,23 +948,73 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Italy",
+      "seen_date": "20261209T151500Z",
+      "source_country": "Croatia",
       "tier": "monitor",
-      "title": "Da  uomo più pericoloso  di Germania a primo governatore Afd , chi è Ulrich Siegmund - il Fatto Nisseno - Caltanissetta notizie , cronaca , attualità",
+      "title": "NATO umanjuje važnost sastanka o Ukrajini koji je najavio Trumpov zet",
       "tone": null,
-      "url": "https://www.ilfattonisseno.it/2026/12/da-uomo-piu-pericoloso-di-germania-a-primo-governatore-afd-chi-e-ulrich-siegmund/"
+      "url": "https://www.index.hr/vijesti/clanak/nato-umanjuje-vaznost-sastanka-o-ukrajini-koji-je-najavio-trumpov-zet/2866597.aspx?index_tid=1251002&index_ref=naslovnica_vijesti_ostalo_d_1"
     },
     {
       "actors": [
-        "United States"
+        "Sweden"
       ],
-      "domain": "rockpapershotgun.com",
-      "id": "evt_18fd66c257431c43",
+      "domain": "gp.se",
+      "id": "evt_0d082415ac88548c",
+      "language": "Swedish",
+      "matched_regions": [
+        "palestin"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "Sweden",
+      "tier": "monitor",
+      "title": "Känd palestinsk akademiker gripen – igen",
+      "tone": null,
+      "url": "https://www.gp.se/nyheter/varlden/kand-palestinsk-akademiker-gripen-igen.1fd6cfee-0075-57ce-aaf3-0a852ca9dc5f"
+    },
+    {
+      "actors": [
+        "Nigeria"
+      ],
+      "domain": "allafrica.com",
+      "id": "evt_00956824b059aef5",
+      "language": "English",
+      "matched_regions": [
+        "niger"
+      ],
+      "matched_themes": [],
+      "region": "Sahel",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T151500Z",
+      "source_country": "Nigeria",
+      "tier": "monitor",
+      "title": "Nigeria : Fixing the Economics Before Enforcing the Rules",
+      "tone": null,
+      "url": "https://allafrica.com/stories/202612090468.html"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "al-monitor.com",
+      "id": "evt_ef8e23abe8bcb50d",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
-        "assault"
+        "attack"
       ],
       "region": "Global",
       "score": 1.5,
@@ -876,20 +1023,95 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "United States",
+      "seen_date": "20261209T063000Z",
+      "source_country": "Israel",
       "tier": "monitor",
-      "title": "Helldivers 2 Wings of Annihilation major update launches an Automaton armada assault with new missions , enemies and embiggened megacities",
+      "title": "Deadly attacks on journalists fall worldwide although protest - related violence surges in France",
       "tone": null,
-      "url": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities"
+      "url": "https://www.al-monitor.com/originals/2026/12/deadly-attacks-journalists-fall-worldwide-although-protest-related-violence"
     },
     {
       "actors": [
-        "Azerbaijan"
+        "Germany"
       ],
-      "domain": "anspress.com",
-      "id": "evt_9457997c499cc9d2",
-      "language": "Azerbaijani",
+      "domain": "tagesspiegel.de",
+      "id": "evt_d93289e6846044c7",
+      "language": "German",
+      "matched_regions": [],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Wieder Attacken der Miliz : 13 Verletzte bei Huthi - Angriff auf bekannten Wolkenkratzer in Riad",
+      "tone": null,
+      "url": "https://www.tagesspiegel.de/internationales/dpa-saudi-arabien-13-verletzte-bei-huthi-angriff-auf-wolkenkratzer-in-riad-16384004.html"
+    },
+    {
+      "actors": [
+        "Canada"
+      ],
+      "domain": "winnipegfreepress.com",
+      "id": "evt_bf5bae5ce2cb8b90",
+      "language": "English",
+      "matched_regions": [
+        "nato"
+      ],
+      "matched_themes": [],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Canada",
+      "tier": "monitor",
+      "title": "For NATO new data sharing system the biggest hurdle is politics , not tech – Winnipeg Free Press",
+      "tone": null,
+      "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/09/for-natos-new-data-sharing-system-the-biggest-hurdle-is-politics-not-tech"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "zazoom.it",
+      "id": "evt_909965ee78e10846",
+      "language": "Italian",
+      "matched_regions": [
+        "houthi"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Gli Houthi hanno colpito un noto grattacielo di Riyad",
+      "tone": null,
+      "url": "https://www.zazoom.it/2026-12-09/gli-houthi-hanno-colpito-un-noto-grattacielo-di-riyad/20032000/"
+    },
+    {
+      "actors": [
+        "Turkey"
+      ],
+      "domain": "haberler.com",
+      "id": "evt_948f2f531f44aef1",
+      "language": "Turkish",
       "matched_regions": [
         "pakistan"
       ],
@@ -901,12 +1123,87 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261208T171500Z",
-      "source_country": "Azerbaijan",
+      "seen_date": "20261209T063000Z",
+      "source_country": "Turkey",
       "tier": "monitor",
-      "title": "Pakistan Əfqanıstana zərbə endirib : 36 yaraqlı öldürülüb",
+      "title": "Taliban Pakistan  ın istihbarat tesisini vurdu ! 24 kişi hayatını kaybetti",
       "tone": null,
-      "url": "https://anspress.com/pakistan-efqanistana-zerbe-endirib-36-yaraqli-oldurulub"
+      "url": "https://www.haberler.com/haberler/taliban-pakistanin-istihbarat-tesisini-vurdu-24-20506495-haberi/"
+    },
+    {
+      "actors": [
+        "Slovak Republic"
+      ],
+      "domain": "topky.sk",
+      "id": "evt_e5f541700b8dea16",
+      "language": "Slovak",
+      "matched_regions": [
+        "pakistan"
+      ],
+      "matched_themes": [],
+      "region": "Asia del Sur",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Slovak Republic",
+      "tier": "monitor",
+      "title": "Afganistan letecky udrel na Pakistan : Tvrdí , že pri odvete zabil alebo zranil 24 vojakov a agentov",
+      "tone": null,
+      "url": "https://www.topky.sk/cl/11/9575455/Afganistan-letecky-udrel-na-Pakistan--Tvrdi--ze-pri-odvete-zabil-alebo-zranil-24-vojakov-a-agentov"
+    },
+    {
+      "actors": [
+        "France"
+      ],
+      "domain": "bienpublic.com",
+      "id": "evt_8d857cd8ae4455f1",
+      "language": "French",
+      "matched_regions": [
+        "houthi"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "France",
+      "tier": "monitor",
+      "title": "Guerre au Moyen - Orient . Riyad  : 13 blessés dans lattaque par les Houthis de la tour emblématique Kingdom Center",
+      "tone": null,
+      "url": "https://www.bienpublic.com/defense-guerre-conflit/2026/12/09/riyad-13-blesses-dans-l-attaque-par-les-houthis-de-la-tour-emblematique-kingdom-center"
+    },
+    {
+      "actors": [
+        "Nigeria"
+      ],
+      "domain": "blueprint.ng",
+      "id": "evt_96b066c78dbca336",
+      "language": "English",
+      "matched_regions": [
+        "niger"
+      ],
+      "matched_themes": [],
+      "region": "Sahel",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261209T063000Z",
+      "source_country": "Nigeria",
+      "tier": "monitor",
+      "title": "Tinubu pledges River Niger dredging , more federal projects for Kogi - Blueprint Newspapers Limited",
+      "tone": null,
+      "url": "https://blueprint.ng/tinubu-pledges-river-niger-dredging-more-federal-projects-for-kogi/"
     }
   ],
   "filters": {
@@ -920,13 +1217,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-08T18:21:03Z",
+  "generated_at": "2026-12-09T20:55:12Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 1,
-    "medium": 6,
-    "monitor": 29
+    "high": 4,
+    "medium": 7,
+    "monitor": 36
   },
-  "total_events": 36
+  "total_events": 47
 }
