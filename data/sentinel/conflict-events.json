@@ -1,5 +1,908 @@
 {
-  "events": [],
+  "events": [
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "prabhanews.com",
+      "id": "evt_244cc11952cd0ada",
+      "language": "Telugu",
+      "matched_regions": [
+        "ukraine",
+        "russia"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "India",
+      "tier": "high",
+      "title": "Russia Ukraine War : కీలక పరిణామం .. ట్రంప్‌తో 50 నిమిషాలకుపైగా ఫోన్‌ సంభాషణ - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP and Telangana",
+      "tone": null,
+      "url": "https://prabhanews.com/zelenskyy-backs-trump-holiday-ceasefire-russia-ukraine-war/"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "t-online.de",
+      "id": "evt_1e5334731f6e5098",
+      "language": "German",
+      "matched_regions": [
+        "ukraine",
+        "saudi"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 6.0,
+      "score_breakdown": {
+        "region": 3.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T083000Z",
+      "source_country": "Germany",
+      "tier": "high",
+      "title": "Ukraine warnt : Saudi - Arabien kauft Markt für Artillerie - Granaten leer",
+      "tone": null,
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101573724/ukraine-warnt-saudi-arabien-kauft-markt-fuer-artillerie-granaten-leer.html"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "israelherald.com",
+      "id": "evt_c414d5acbf3a0fad",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "russia",
+        "russian"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Europa del Este",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T083000Z",
+      "source_country": "Israel",
+      "tier": "medium",
+      "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
+      "tone": null,
+      "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wvgazettemail.com",
+      "id": "evt_1a1c79a493e1eb88",
+      "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian",
+        "kyiv"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Eurasia",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+      "tone": null,
+      "url": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "ktvh.com",
+      "id": "evt_ff97239eed02950b",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Distractions from war in Iran contributed to mid - air collision at Idaho air show",
+      "tone": null,
+      "url": "https://www.ktvh.com/scripps-news-investigates/aftermath/military-report-finds-distractions-from-war-in-iran-contributed-to-mid-air-collision-at-idaho-air-show"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "koaa.com",
+      "id": "evt_a2b71b1d2a0b5e2e",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Distractions from war in Iran contributed to mid - air collision at Idaho air show",
+      "tone": null,
+      "url": "https://www.koaa.com/scripps-news-investigates/aftermath/military-report-finds-distractions-from-war-in-iran-contributed-to-mid-air-collision-at-idaho-air-show"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "foxnews.com",
+      "id": "evt_41ed040567ff218c",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Zelenskyy invites Trump to visit Ukraine during 50 - minute call on war",
+      "tone": null,
+      "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "bamahammer.com",
+      "id": "evt_54d07b019a0b0523",
+      "language": "English",
+      "matched_regions": [
+        "nato"
+      ],
+      "matched_themes": [
+        "offensive"
+      ],
+      "region": "Global",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "What Alabama is getting in new Offensive Coordinator , Charlie Weis Jr .",
+      "tone": null,
+      "url": "https://bamahammer.com/what-alabama-is-getting-in-new-offensive-coordinator-charlie-weis-jr-01m9kk6kd3d7"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "t-online.de",
+      "id": "evt_8adb15f8514e71e5",
+      "language": "German",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Europa del Este",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T083000Z",
+      "source_country": "Germany",
+      "tier": "medium",
+      "title": "Ukraine - Krieg : Selenskyj schafft neues Kommando für Attacken auf Russland",
+      "tone": null,
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101564854/ukraine-krieg-selenskyj-schafft-neues-kommando-fuer-attacken-auf-russland.html"
+    },
+    {
+      "actors": [
+        "China"
+      ],
+      "domain": "russian.news.cn",
+      "id": "evt_4867a2d693556bc8",
+      "language": "Russian",
+      "matched_regions": [
+        "russia",
+        "russian"
+      ],
+      "matched_themes": [],
+      "region": "Eurasia",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "China",
+      "tier": "medium",
+      "title": "Нанкинская резня -- неоспоримый факт , подкрепленный неопровержимыми доказательствами -- МИД КНР _ Russian . news . cn",
+      "tone": null,
+      "url": "http://russian.news.cn/20261212/db50f5172cfd4371b976448eac3e7a58/c.html"
+    },
+    {
+      "actors": [
+        "Qatar"
+      ],
+      "domain": "qatar-tribune.com",
+      "id": "evt_a7147fcf341cc6e7",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "syria"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Qatar",
+      "tier": "medium",
+      "title": "Qatar strongly condemns Israeli incursion into Syria Quneitra and Daraa countryside",
+      "tone": null,
+      "url": "https://www.qatar-tribune.com/article/269311/latest-news/qatar-strongly-condemns-israeli-incursion-into-syrias-quneitra-and-daraa-countryside"
+    },
+    {
+      "actors": [
+        "China"
+      ],
+      "domain": "russian.news.cn",
+      "id": "evt_2d62c2c56aef3eaf",
+      "language": "Russian",
+      "matched_regions": [
+        "russia",
+        "russian"
+      ],
+      "matched_themes": [],
+      "region": "Eurasia",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "China",
+      "tier": "medium",
+      "title": "Китай осудил развертывание Японией ракет большой дальности на Хоккайдо _ Russian . news . cn",
+      "tone": null,
+      "url": "http://russian.news.cn/20261211/5cfd4a4184db434bb156bc3354ec1487/c.html"
+    },
+    {
+      "actors": [
+        "China"
+      ],
+      "domain": "russian.news.cn",
+      "id": "evt_743418415d394caa",
+      "language": "Russian",
+      "matched_regions": [
+        "russia",
+        "russian"
+      ],
+      "matched_themes": [],
+      "region": "Eurasia",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "China",
+      "tier": "medium",
+      "title": "Председатель ВК НПКСК подчеркнул важность патриотизма и сплоченности на симпозиуме по случаю 90 - летия Сианьского инцидента _ Russian . news . cn",
+      "tone": null,
+      "url": "http://russian.news.cn/20261212/8f9d4b2993ac453f8ed8d19ad1838237/c.html"
+    },
+    {
+      "actors": [
+        "China"
+      ],
+      "domain": "russian.news.cn",
+      "id": "evt_96eab0deb88569c6",
+      "language": "Russian",
+      "matched_regions": [
+        "russia",
+        "russian"
+      ],
+      "matched_themes": [],
+      "region": "Eurasia",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "China",
+      "tier": "medium",
+      "title": "Инициатива глобальной безопасности предлагает подход Китая к устранению коренных причин международных конфликтов и противодействию глобальным вызовам -- посол КНР в РФ Чжан Ханьхуэй _ Russian . news . cn",
+      "tone": null,
+      "url": "http://russian.news.cn/20261212/293b4c8e7f4d499680f73f20de101e0d/c.html"
+    },
+    {
+      "actors": [
+        "Malaysia"
+      ],
+      "domain": "thestar.com.my",
+      "id": "evt_c3a0a0f401fad337",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T083000Z",
+      "source_country": "Malaysia",
+      "tier": "monitor",
+      "title": "Strong global ties vital to protect Malaysia interests , says PM Anwar",
+      "tone": null,
+      "url": "https://www.thestar.com.my/news/nation/2026/12/12/strong-global-ties-vital-to-protect-malaysias-interests-says-pm-anwar"
+    },
+    {
+      "actors": [
+        "Argentina"
+      ],
+      "domain": "clarin.com",
+      "id": "evt_f93c7f1707e69e2e",
+      "language": "Spanish",
+      "matched_regions": [],
+      "matched_themes": [
+        "bombard"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Argentina",
+      "tier": "monitor",
+      "title": "Jornada sangrienta en Ucrania : un atentado contra militares y una ola de bombardeos causaron más de 25 muertos",
+      "tone": null,
+      "url": "https://www.clarin.com/mundo/jornada-sangrienta-ucrania-atentado-militares-ola-bombardeos-causaron-25-muertos_0_eur80wXyGC.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wknofm.org",
+      "id": "evt_ad930e189553a1ef",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "What went down at the 2026 Game Awards : winners , nominees and biggest reveals",
+      "tone": null,
+      "url": "https://www.wknofm.org/culture-npr/2026-12-10/what-went-down-at-the-2026-game-awards-winners-nominees-and-biggest-reveals"
+    },
+    {
+      "actors": [
+        "Canada"
+      ],
+      "domain": "gx94radio.com",
+      "id": "evt_13462a69125ac582",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "offensive"
+      ],
+      "region": "Global",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Canada",
+      "tier": "monitor",
+      "title": "Saskatchewan Roughriders keep key offensive lineman Jacob Brammer in Saskatchewan",
+      "tone": null,
+      "url": "https://www.gx94radio.com/2026/12/11/saskatchewan-roughriders-keep-key-offensive-lineman-jacob-brammer-in-saskatchewan/"
+    },
+    {
+      "actors": [],
+      "domain": "dnews.gr",
+      "id": "evt_d9f4f31975c1f2d5",
+      "language": "Greek",
+      "matched_regions": [],
+      "matched_themes": [
+        "drone"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T083000Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "Σαουδική Αραβία : Αναχαίτιση βαλλιστικών πυραύλων και drones των Χούθι με στόχο το Ριάντ",
+      "tone": null,
+      "url": "https://www.dnews.gr/eidhseis/kosmos/627983/saoudiki-aravia-anaxaitisi-vallistikon-pyraylon-kai-drones-ton-xoythi-me-stoxo-to-riant"
+    },
+    {
+      "actors": [
+        "Switzerland"
+      ],
+      "domain": "gmx.ch",
+      "id": "evt_33eae0524add99ef",
+      "language": "German",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T083000Z",
+      "source_country": "Switzerland",
+      "tier": "monitor",
+      "title": "Selenskyj lädt Trump in die Ukraine ein – und hat eine Idee",
+      "tone": null,
+      "url": "https://www.gmx.ch/magazine/politik/russland-krieg-ukraine/selenskyj-laedt-trump-ukraine-idee-43044312"
+    },
+    {
+      "actors": [
+        "Vietnam"
+      ],
+      "domain": "thanhnien.vn",
+      "id": "evt_df54f3878c5758e1",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Vietnam",
+      "tier": "monitor",
+      "title": "Nga và Ukraine đồng ý ngừng bắn 2 đợt và trao đổi hàng ngàn tù binh",
+      "tone": null,
+      "url": "https://thanhnien.vn/nga-va-ukraine-dong-y-ngung-ban-2-dot-va-trao-doi-hang-ngan-tu-binh-185261212063421443.htm"
+    },
+    {
+      "actors": [
+        "Vietnam"
+      ],
+      "domain": "baomoi.com",
+      "id": "evt_69732c3d946e0145",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Vietnam",
+      "tier": "monitor",
+      "title": "Tổng thống Mỹ thông báo thỏa thuận ngừng bắn giữa Nga và Ukraine dịp lễ",
+      "tone": null,
+      "url": "https://baomoi.com/tong-thong-my-thong-bao-thoa-thuan-ngung-ban-giua-nga-va-ukraine-dip-le-c56736275.epi"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "kpic.com",
+      "id": "evt_0478c81c33705dab",
+      "language": "English",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Israel new prime minister faces test of repairing ties with Washington",
+      "tone": null,
+      "url": "https://kpic.com/news/nation-world/israels-new-prime-minister-faces-test-of-repairing-ties-with-washington-president-donald-trump"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "lr-online.de",
+      "id": "evt_93320104af38b684",
+      "language": "German",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Krieg in der Ukraine : Auch Selenskyj unterstützt Waffenruhen über die Feiertage",
+      "tone": null,
+      "url": "https://www.lr-online.de/nachrichten/politik/waffenruhen-ueber-die-feiertage-nach-gespraech-mit-trump-selenskyj-unterstuetzt-drei-waffenruhen-79848765.html"
+    },
+    {
+      "actors": [
+        "Canada"
+      ],
+      "domain": "clearwatertimes.com",
+      "id": "evt_24cbf2babdfe18a3",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Canada",
+      "tier": "monitor",
+      "title": "12 Days of Christmas in Williams Lake for Ukraine",
+      "tone": null,
+      "url": "https://clearwatertimes.com/2026/12/11/12-days-of-christmas-in-williams-lake-for-ukraine/"
+    },
+    {
+      "actors": [
+        "New Zealand"
+      ],
+      "domain": "nzherald.co.nz",
+      "id": "evt_6394a225cc808e05",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "clash"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "New Zealand",
+      "tier": "monitor",
+      "title": "Tyson Fury v Anthony Joshua : Live updates from heavyweight clash in Wales",
+      "tone": null,
+      "url": "https://www.nzherald.co.nz/sport/boxing/tyson-fury-v-anthony-joshua-live-updates-from-heavyweight-clash-in-wales/GFEXJ57JSZAQRKYQANT3CEO4NQ/"
+    },
+    {
+      "actors": [
+        "Tunisia"
+      ],
+      "domain": "africanmanager.com",
+      "id": "evt_0feca12c0f55e1e1",
+      "language": "French",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Tunisia",
+      "tier": "monitor",
+      "title": "Ukraine : 25 morts dans des frappes russes à Zaporijjia",
+      "tone": null,
+      "url": "https://africanmanager.com/ukraine-25-morts-dans-des-frappes-russes-a-zaporijjia/"
+    },
+    {
+      "actors": [
+        "China"
+      ],
+      "domain": "spanish.xinhuanet.com",
+      "id": "evt_4f8243af64a327b3",
+      "language": "Spanish",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "China",
+      "tier": "monitor",
+      "title": "China condena despliegue de misiles de largo alcance de Japón | Spanish . xinhuanet . com",
+      "tone": null,
+      "url": "http://spanish.xinhuanet.com/20261211/a57073e927a7438f886aabc968f9acb0/c.html"
+    },
+    {
+      "actors": [
+        "Canada"
+      ],
+      "domain": "missioncityrecord.com",
+      "id": "evt_5ddfd41f9a797328",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "drone"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Canada",
+      "tier": "monitor",
+      "title": "Drones could help B . C . avalanche control , but face key limits against howitzers",
+      "tone": null,
+      "url": "https://missioncityrecord.com/2026/12/11/drones-could-help-b-c-s-avalanche-control-but-face-key-limits-against-howitzers/"
+    },
+    {
+      "actors": [
+        "Argentina"
+      ],
+      "domain": "rosario3.com",
+      "id": "evt_861c779616cef81d",
+      "language": "Spanish",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Argentina",
+      "tier": "monitor",
+      "title": "Bajó el precio del petróleo tras el cambio de gobierno en Israel",
+      "tone": null,
+      "url": "https://www.rosario3.com/-economia-negocios-agro-/bajo-el-precio-del-petroleo-tras-el-cambio-de-gobierno-en-israel-20261211-0058.html"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "dire.it",
+      "id": "evt_90cb2561dcfadf8d",
+      "language": "Italian",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Israele , Trump ha invitato Eisenkot alla Casa Bianca",
+      "tone": null,
+      "url": "https://www.dire.it/11-12-2026/1298849-israele-trump-ha-invitato-eisenkot-alla-casa-bianca/"
+    },
+    {
+      "actors": [
+        "Finland"
+      ],
+      "domain": "sss.fi",
+      "id": "evt_220880255abb45c8",
+      "language": "Finnish",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Finland",
+      "tier": "monitor",
+      "title": "Eisenkotin Israel voi olla Euroopalle helpompi kumppani diplomatiassa",
+      "tone": null,
+      "url": "https://www.sss.fi/2026/12/eisenkotin-israel-voi-olla-euroopalle-helpompi-kumppani-diplomatiassa/"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "suedtirolnews.it",
+      "id": "evt_2ae16d9c89f6b729",
+      "language": "German",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Weihnachtliche Feuerpause im Ukraine - Krieg vereinbart",
+      "tone": null,
+      "url": "https://www.suedtirolnews.it/politik/weihnachtliche-feuerpause-im-ukraine-krieg-vereinbart"
+    },
+    {
+      "actors": [
+        "Brazil"
+      ],
+      "domain": "folha.uol.com.br",
+      "id": "evt_1161eda7958e30d9",
+      "language": "Portuguese",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Brazil",
+      "tier": "monitor",
+      "title": "Novo premiê é promessa frágil de mudança em Israel - 11 / 12 / 2026 - Opinião",
+      "tone": null,
+      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/novo-premie-e-promessa-fragil-de-mudanca-em-israel.shtml"
+    },
+    {
+      "actors": [
+        "Canada"
+      ],
+      "domain": "thefreepress.ca",
+      "id": "evt_fb56b94b8da7f99b",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "drone"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261212T013000Z",
+      "source_country": "Canada",
+      "tier": "monitor",
+      "title": "Drones could help B . C . avalanche control , but face key limits against howitzers",
+      "tone": null,
+      "url": "https://thefreepress.ca/2026/12/11/drones-could-help-b-c-s-avalanche-control-but-face-key-limits-against-howitzers/"
+    }
+  ],
   "filters": {
     "max_records": 250,
     "query": "(conflict OR war OR military OR offensive OR airstrike OR shelling OR clashes OR insurgency OR ceasefire OR missile OR sanctions OR coup OR escalation)",
@@ -11,13 +914,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-11T23:30:26Z",
+  "generated_at": "2026-12-12T22:07:19Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 0,
-    "medium": 0,
-    "monitor": 0
+    "high": 2,
+    "medium": 12,
+    "monitor": 21
   },
-  "total_events": 0
+  "total_events": 35
 }
