@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'cuba-lo-que-no-se-ve',
+    title: 'Cuba: lo que no se ve detrás de los titulares',
+    category: 'hemisferio', language: 'ES', subtitles: ['ES'], duration: '9:54',
+    description: 'Ofertas de exilio, apagones y una élite bajo presión. Cinco raíces de la crisis y una pregunta ante cada titular: ¿quién lo dice, y para qué?',
+    poster: './cuba-lo-que-no-se-ve/miniatura.jpg',
+    webUrl: './cuba-lo-que-no-se-ve/',
+    episodeLabel: 'Ver el análisis completo',
+    youtubeUrl: 'https://www.youtube.com/watch?v=t-QVzUPkm74',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'por-que-ahora-venezuela-renace',
     title: '¿Por qué ahora? Venezuela Renace leído con lápiz rojo',
     category: 'energia', language: 'ES', subtitles: ['ES'], duration: '12:07',
