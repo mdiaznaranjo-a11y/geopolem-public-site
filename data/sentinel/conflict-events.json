@@ -2,422 +2,254 @@
   "events": [
     {
       "actors": [
-        "Syria"
+        "United States"
       ],
-      "domain": "islamicinvitationturkey.com",
-      "id": "evt_45e1a74b9159f9fb",
+      "domain": "nvdaily.com",
+      "id": "evt_9536fd5f7c35ee26",
       "language": "English",
       "matched_regions": [
-        "israel",
+        "houthi",
+        "saudi"
+      ],
+      "matched_themes": [
+        "missile",
+        "drone"
+      ],
+      "region": "MENA",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 2.5,
+        "themes": 4.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T153000Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
+      "tone": null,
+      "url": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html"
+    },
+    {
+      "actors": [],
+      "domain": "presstv.co.uk",
+      "id": "evt_fbfe562cd4d60ae5",
+      "language": "English",
+      "matched_regions": [
         "iran"
       ],
       "matched_themes": [
-        "war"
+        "sanction",
+        "sanctions",
+        "blockade"
       ],
       "region": "MENA",
       "score": 7.0,
       "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Syria",
-      "tier": "high",
-      "title": "Iran Replaces All Air Defense Systems Lost in US - israeli War , Top Commander Says",
-      "tone": null,
-      "url": "https://www.islamicinvitationturkey.com/iran-replaces-all-air-defense-systems-lost-in-us-israeli-war-top-commander-says/"
-    },
-    {
-      "actors": [
-        "Singapore"
-      ],
-      "domain": "straitstimes.com",
-      "id": "evt_3db064607c5bb9cc",
-      "language": "English",
-      "matched_regions": [
-        "israel",
-        "gaza",
-        "palestin"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "MENA",
-      "score": 7.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Singapore",
-      "tier": "high",
-      "title": "Israel rules out Palestinian statehood in Gaza war policy speech",
-      "tone": null,
-      "url": "https://www.straitstimes.com/world/europe/israels-new-foreign-minister-says-relations-with-the-palestinians-not-a-zero-sum-game"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wgal.com",
-      "id": "evt_dbb646f78f54df6b",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Eurasia",
-      "score": 5.0,
-      "score_breakdown": {
         "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal",
-      "tone": null,
-      "url": "https://www.wgal.com/article/zelenskyy-warns-welcoming-russia-trump-presses-deal/74686831"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "whec.com",
-      "id": "evt_78c427064240fb24",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Eurasia",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal",
-      "tone": null,
-      "url": "https://www.whec.com/ap-top-news/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "eveshamjournal.co.uk",
-      "id": "evt_b65fbf09d350b5d8",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war",
-        "killed"
-      ],
-      "region": "Global",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 0.0,
         "themes": 5.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United Kingdom",
-      "tier": "medium",
-      "title": "SAS soldier John Warburton killed in 1964 Radfan ambush",
+      "seen_date": "20261215T043000Z",
+      "source_country": "",
+      "tier": "high",
+      "title": "Iran UN envoy : Economic blockades and unilateral sanctions are  crimes against humanity",
       "tone": null,
-      "url": "https://www.eveshamjournal.co.uk/news/26813997.sas-soldier-john-warburton-killed-1964-radfan-ambush/"
+      "url": "https://www.presstv.co.uk/Detail/2026/12/15/783206/iran-slams-economic-blockades-unilateral-sanctions-as-crimes-against-humanity"
     },
     {
       "actors": [
-        "Pakistan"
+        "India"
       ],
-      "domain": "thenews.com.pk",
-      "id": "evt_08fefbc44d40bb24",
+      "domain": "hindustantimes.com",
+      "id": "evt_83a04b047ed5a4e3",
       "language": "English",
       "matched_regions": [
-        "china"
+        "houthi",
+        "saudi"
       ],
       "matched_themes": [
-        "war"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Pakistan",
-      "tier": "medium",
-      "title": "China space weapon test raises concerns of future space war",
-      "tone": null,
-      "url": "https://www.thenews.com.pk/latest/1427536-chinas-space-weapon-test-raises-concerns-of-future-space-war"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "heraldseries.co.uk",
-      "id": "evt_6a98a64b4f1ddc5d",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Eurasia",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United Kingdom",
-      "tier": "medium",
-      "title": "Zelensky warns partners against welcoming Russia back as Trump pushes for  deal",
-      "tone": null,
-      "url": "https://www.heraldseries.co.uk/news/national/26813950.zelensky-warns-partners-welcoming-russia-back-trump-pushes-deal/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "eveshamjournal.co.uk",
-      "id": "evt_f46e525c472d7eb4",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Eurasia",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United Kingdom",
-      "tier": "medium",
-      "title": "Zelensky warns partners against welcoming Russia back as Trump pushes for  deal",
-      "tone": null,
-      "url": "https://www.eveshamjournal.co.uk/news/national/26813950.zelensky-warns-partners-welcoming-russia-back-trump-pushes-deal/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "newsandstar.co.uk",
-      "id": "evt_add4da9c655927d1",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Eurasia",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United Kingdom",
-      "tier": "medium",
-      "title": "Zelensky warns partners against welcoming Russia back as Trump pushes for  deal",
-      "tone": null,
-      "url": "https://www.newsandstar.co.uk/news/national/26813950.zelensky-warns-partners-welcoming-russia-back-trump-pushes-deal/"
-    },
-    {
-      "actors": [
-        "Australia"
-      ],
-      "domain": "canberratimes.com.au",
-      "id": "evt_7f09141a6a5d4825",
-      "language": "English",
-      "matched_regions": [
-        "israel",
-        "hamas"
-      ],
-      "matched_themes": [
+        "missile",
         "attack"
       ],
       "region": "MENA",
-      "score": 5.0,
+      "score": 6.5,
       "score_breakdown": {
-        "region": 3.5,
-        "themes": 1.5,
+        "region": 2.5,
+        "themes": 4.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Australia",
-      "tier": "medium",
-      "title": "Eisenkot says Israeli inquiry will probe Hamas attack",
+      "seen_date": "20261215T043000Z",
+      "source_country": "India",
+      "tier": "high",
+      "title": "Saudi - led coalition down Houthi ballistic missile aimed at Riyadh as attacks on capital mount",
       "tone": null,
-      "url": "https://www.canberratimes.com.au/story/9408294/eisenkot-says-israeli-inquiry-will-probe-hamas-attack/"
+      "url": "https://www.hindustantimes.com/world-news/saudiled-coalition-down-houthi-ballistic-missile-aimed-at-riyadh-as-attacks-on-capital-mount-101797303109688.html"
     },
     {
-      "actors": [
-        "Pakistan"
-      ],
-      "domain": "thenews.com.pk",
-      "id": "evt_68a707ca1112eef3",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Pakistan",
-      "tier": "medium",
-      "title": "Elon Musk  T  country warning in China sparks debate online",
-      "tone": null,
-      "url": "https://www.thenews.com.pk/latest/1427523-elon-musks-t-country-warning-in-china-sparks-debate-online"
-    },
-    {
-      "actors": [
-        "Syria"
-      ],
-      "domain": "islamicinvitationturkey.com",
-      "id": "evt_d3d14de5f369aa34",
+      "actors": [],
+      "domain": "presstv.co.uk",
+      "id": "evt_8fbeba8a3319b893",
       "language": "English",
       "matched_regions": [
         "yemen",
         "saudi"
       ],
       "matched_themes": [
-        "drone"
+        "escalate",
+        "attack"
       ],
       "region": "MENA",
-      "score": 4.5,
+      "score": 6.0,
       "score_breakdown": {
         "region": 2.5,
-        "themes": 2.0,
+        "themes": 3.5,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Syria",
-      "tier": "medium",
-      "title": "Yemeni Military Source Says 17 Saudi Drones Shot Down Over Three Days",
+      "seen_date": "20261215T043000Z",
+      "source_country": "",
+      "tier": "high",
+      "title": "Yemen Armed Forces spokesman : Saudi Arabia launches 174 attacks in 24 hours as aggression escalates",
       "tone": null,
-      "url": "https://www.islamicinvitationturkey.com/yemeni-military-source-says-17-saudi-drones-shot-down-over-three-days/"
+      "url": "https://www.presstv.co.uk/Detail/2026/12/15/783205/yemen-saudi-arabia-launches-174-attacks-in-24-hours-as-aggression-escalates"
     },
     {
       "actors": [
-        "Brazil"
+        "Nigeria"
       ],
-      "domain": "petronoticias.com.br",
-      "id": "evt_ba836c404069aadd",
-      "language": "Portuguese",
+      "domain": "leadership.ng",
+      "id": "evt_5679156f3df4b659",
+      "language": "English",
       "matched_regions": [
-        "houthi",
-        "saudi"
+        "niger"
       ],
       "matched_themes": [
-        "terror"
+        "clash",
+        "clashes"
       ],
-      "region": "MENA",
-      "score": 4.5,
+      "region": "Sahel",
+      "score": 5.5,
       "score_breakdown": {
-        "region": 2.5,
-        "themes": 2.0,
+        "region": 1.5,
+        "themes": 4.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Brazil",
+      "seen_date": "20261215T043000Z",
+      "source_country": "Nigeria",
       "tier": "medium",
-      "title": "A ARÁBIA SAUDITA DESTRÓI PRISÃO NO IÊMEM . TERRORISTAS HOUTHIS REAGEM E DESTROEM PARTE DE UM OLEODUTO SAUDITA",
+      "title": "Niger Earmarks N1bn For Victims Of Banditry , Communal Clashes In Borgu",
       "tone": null,
-      "url": "https://petronoticias.com.br/a-arabia-saudita-destroi-prisao-no-iemem-terroristas-houthis-reagem-e-destroem-parte-de-um-oleoduto-saudita/"
+      "url": "https://leadership.ng/niger-earmarks-n1bn-for-victims-of-banditry-communal-clashes-in-borgu/"
+    },
+    {
+      "actors": [
+        "United Kingdom"
+      ],
+      "domain": "nme.com",
+      "id": "evt_860906117d467aa6",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Europa del Este",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T114500Z",
+      "source_country": "United Kingdom",
+      "tier": "medium",
+      "title": "Rod Stewart , The Darkness , The Lottery Winners added to line - up for  Songs Of Freedom  Ukraine benefit show",
+      "tone": null,
+      "url": "https://www.nme.com/news/music/rod-stewart-the-darkness-lottery-winners-songs-of-freedom-ukraine-benefit-show-3978911"
+    },
+    {
+      "actors": [
+        "Australia"
+      ],
+      "domain": "bendigoadvertiser.com.au",
+      "id": "evt_e8c4078340b39b6d",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "russia"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T114500Z",
+      "source_country": "Australia",
+      "tier": "medium",
+      "title": "Ukraine and Russia to hold largest - ever prisoner swap",
+      "tone": null,
+      "url": "https://www.bendigoadvertiser.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "dailygazette.com",
-      "id": "evt_df0e4528c9e0e12c",
+      "domain": "newrepublic.com",
+      "id": "evt_f6b02c01508ce187",
       "language": "English",
       "matched_regions": [
-        "colombia"
+        "israel",
+        "palestin"
       ],
-      "matched_themes": [
-        "drone",
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 4.5,
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 3.5,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.5,
+        "region": 3.5,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
+      "seen_date": "20261215T114500Z",
       "source_country": "United States",
       "tier": "medium",
-      "title": "Separate drone attacks in Colombia kill 6 soldiers and wound 9 others",
+      "title": "Sari Nusseibeh Lonely but Vital Plea to Palestinians and Israelis",
       "tone": null,
-      "url": "https://www.dailygazette.com/hv360/ap/national/separate-drone-attacks-in-colombia-kill-6-soldiers-and-wound-9-others/article_7ca2d825-7ac6-5663-91cd-664f40b1146a.html"
+      "url": "https://newrepublic.com/article/218848/sari-nusseibeh-lonely-vital-plea-palestinians-israelis"
     },
     {
       "actors": [
-        "Bangladesh"
+        "Australia"
       ],
-      "domain": "bangladeshsun.com",
-      "id": "evt_9ad94ad48781c0fc",
+      "domain": "dailyliberal.com.au",
+      "id": "evt_746886213c5fa903",
       "language": "English",
       "matched_regions": [
-        "houthi",
-        "saudi"
+        "north korea"
       ],
       "matched_themes": [
-        "strike"
+        "nuclear"
       ],
-      "region": "MENA",
-      "score": 4.0,
+      "region": "Asia-Pacífico",
+      "score": 3.5,
       "score_breakdown": {
-        "region": 2.5,
-        "themes": 1.5,
+        "region": 1.5,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Bangladesh",
+      "seen_date": "20261215T043000Z",
+      "source_country": "Australia",
       "tier": "medium",
-      "title": "Houthis blame Saudi forces for deadly prison strike",
+      "title": "North Korea to strengthen nuclear program plans",
       "tone": null,
-      "url": "http://www.bangladeshsun.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike"
+      "url": "https://www.dailyliberal.com.au/story/9409534/north-korea-to-strengthen-nuclear-program-plans/"
     },
     {
-      "actors": [
-        "Canada"
-      ],
-      "domain": "socialistproject.ca",
-      "id": "evt_70c340c6130eaa45",
+      "actors": [],
+      "domain": "presstv.co.uk",
+      "id": "evt_6b7ffcf0a83cbd79",
       "language": "English",
       "matched_regions": [
         "iran",
@@ -431,157 +263,25 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Canada",
+      "seen_date": "20261215T043000Z",
+      "source_country": "",
       "tier": "medium",
-      "title": "MIGA : The Emergence of a Proto - Fascist Current within Iranian Monarchism – Socialist Project",
+      "title": "Iranian Army spokesman : US era of domination in West Asia is over",
       "tone": null,
-      "url": "https://socialistproject.ca/2026/12/miga-emergence-of-proto-fascist-current-iran/"
+      "url": "https://www.presstv.co.uk/Detail/2026/12/15/783204/iranian-army-us-era-of-domination-in-west-asia-is-over"
     },
     {
       "actors": [
-        "Israel"
+        "Venezuela"
       ],
-      "domain": "english.wafa.ps",
-      "id": "evt_776b1df8f55ff96b",
-      "language": "English",
-      "matched_regions": [
-        "gaza"
-      ],
-      "matched_themes": [
-        "ceasefire"
-      ],
-      "region": "MENA",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Israel",
-      "tier": "medium",
-      "title": "Italian Parliamentarian says that ceasefire in Gaza must be genuine , not illusory",
-      "tone": null,
-      "url": "https://english.wafa.ps/Pages/Details/177792"
-    },
-    {
-      "actors": [
-        "Syria"
-      ],
-      "domain": "islamicinvitationturkey.com",
-      "id": "evt_c9fa6c1ff8e883e3",
-      "language": "English",
-      "matched_regions": [
-        "gaza"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "MENA",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Syria",
-      "tier": "medium",
-      "title": "Gazan Dies of Wounds , Others Injured in Fresh Attacks - Islamic Invitation Turkey",
-      "tone": null,
-      "url": "https://www.islamicinvitationturkey.com/gazan-dies-of-wounds-others-injured-in-fresh-attacks/"
-    },
-    {
-      "actors": [
-        "Israel"
-      ],
-      "domain": "jpost.com",
-      "id": "evt_8f6d180b5e5e2915",
-      "language": "English",
-      "matched_regions": [
-        "israel",
-        "syria"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Israel",
-      "tier": "medium",
-      "title": "Weapons smuggling exposes the flaws in Israel approach to Syria",
-      "tone": null,
-      "url": "https://www.jpost.com/middle-east/article-918032"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "spektrum.de",
-      "id": "evt_b1a9ddf5263d3fe3",
-      "language": "German",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Familienaufstellungen : Warum dabei so viele Tränen fließen - Spektrum der Wissenschaft",
-      "tone": null,
-      "url": "https://www.spektrum.de/news/familienaufstellungen-warum-dabei-so-viele-traenen-fliessen/2263942"
-    },
-    {
-      "actors": [
-        "Singapore"
-      ],
-      "domain": "straitstimes.com",
-      "id": "evt_0c516b20a894f692",
-      "language": "English",
-      "matched_regions": [
-        "hormuz"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "MENA",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Singapore",
-      "tier": "monitor",
-      "title": "Five tankers strike mines in Strait of Hormuz",
-      "tone": null,
-      "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
-    },
-    {
-      "actors": [
-        "Colombia"
-      ],
-      "domain": "lapatria.com",
-      "id": "evt_15980b28b0b7605f",
+      "domain": "entornointeligente.com",
+      "id": "evt_9dbd8e78c1f7a96b",
       "language": "Spanish",
       "matched_regions": [
         "colombia"
       ],
       "matched_themes": [
-        "drone"
+        "terror"
       ],
       "region": "América Latina",
       "score": 3.0,
@@ -590,20 +290,20 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Colombia",
+      "seen_date": "20261215T153000Z",
+      "source_country": "Venezuela",
       "tier": "monitor",
-      "title": "Mueren 6 militares por un ataque con drones en el noreste de Colombia",
+      "title": "Ataque terrorista en Colombia deja más de 50 heridos – EntornoInteligente . com",
       "tone": null,
-      "url": "https://www.lapatria.com/sucesos/mueren-6-militares-por-un-ataque-con-drones-en-el-noreste-de-colombia"
+      "url": "https://www.entornointeligente.com/ataque-terrorista-en-colombia-deja-mas-de-50-heridos/"
     },
     {
       "actors": [
-        "Italy"
+        "Malaysia"
       ],
-      "domain": "dagospia.com",
-      "id": "evt_a836fd23af7fc912",
-      "language": "Italian",
+      "domain": "freemalaysiatoday.com",
+      "id": "evt_8ddb42df369b434f",
+      "language": "English",
       "matched_regions": [],
       "matched_themes": [
         "war"
@@ -615,272 +315,245 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Italy",
+      "seen_date": "20261215T114500Z",
+      "source_country": "Malaysia",
       "tier": "monitor",
-      "title": "trump È peggio di nixon  - e se a dirlo È bob woodward , giornalista che , nel 1972 rivelÒ lo ...",
+      "title": "Anwar should defend PDA with same dedication shown to MA63 , says Zaid",
       "tone": null,
-      "url": "https://www.dagospia.com/politica/trump-e-nixon-se-dirlo-e-bob-woodward-giornalista-che-nel-1972-rivelo-497111"
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/15/anwar-should-defend-pda-with-same-dedication-shown-to-ma63-says-zaid"
     },
     {
       "actors": [
-        "Spain"
+        "United Kingdom"
       ],
-      "domain": "laverdad.es",
-      "id": "evt_71b969fda0203e37",
-      "language": "Spanish",
-      "matched_regions": [
-        "venezuela",
-        "united states"
+      "domain": "aol.co.uk",
+      "id": "evt_c6a9fb3243b8e519",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "América Latina",
-      "score": 2.5,
+      "region": "Global",
+      "score": 3.0,
       "score_breakdown": {
-        "region": 2.5,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Spain",
+      "seen_date": "20261215T043000Z",
+      "source_country": "United Kingdom",
       "tier": "monitor",
-      "title": "Trump united states la idea del « estado 51 » para negociar un pacto duradero con Venezuela",
+      "title": "David Warner reveals mental toll of sandpapergate as he accuses Cricket Australia of creating  narrative",
       "tone": null,
-      "url": "https://www.laverdad.es/internacional/eeuu/trump-usa-idea-estado-negociar-pacto-duradero-20261212164452-ntrc.html"
-    },
-    {
-      "actors": [
-        "Spain"
-      ],
-      "domain": "larioja.com",
-      "id": "evt_13fcad6cb2f2b1ff",
-      "language": "Spanish",
-      "matched_regions": [
-        "venezuela",
-        "united states"
-      ],
-      "matched_themes": [],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 2.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Spain",
-      "tier": "monitor",
-      "title": "Trump united states la idea del « estado 51 » para negociar un pacto duradero con Venezuela",
-      "tone": null,
-      "url": "https://www.larioja.com/internacional/eeuu/trump-usa-idea-estado-negociar-pacto-duradero-20261212164452-ntrc.html"
+      "url": "https://www.aol.co.uk/articles/david-warner-reveals-mental-toll-032316000.html"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "whec.com",
-      "id": "evt_1e191a8ffeb4c927",
+      "domain": "wjcl.com",
+      "id": "evt_61753c1b47544909",
       "language": "English",
-      "matched_regions": [
-        "israel"
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
+      "region": "Global",
+      "score": 3.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
+      "seen_date": "20261215T043000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
+      "title": "Fort Stewart lockdown : sergeant pleads guilty to gun threat",
       "tone": null,
-      "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/"
+      "url": "https://www.wjcl.com/article/georgia-fort-stewart-active-shooter-sentence/74702807"
     },
     {
       "actors": [
-        "United Kingdom"
+        "Mexico"
       ],
-      "domain": "herefordtimes.com",
-      "id": "evt_e5b6eeb7827956b7",
-      "language": "English",
-      "matched_regions": [
-        "israel"
+      "domain": "tvazteca.com",
+      "id": "evt_727d0986cc2436b6",
+      "language": "Spanish",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
+      "region": "Global",
+      "score": 3.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United Kingdom",
+      "seen_date": "20261215T043000Z",
+      "source_country": "Mexico",
       "tier": "monitor",
-      "title": "Israel wants to reopen Dublin embassy , country new foreign minister says",
+      "title": "Avengers Secret Wars y El Señor de los Anillos : La Cacería de Gollum , se estrenarán el MISMO día , ¿ tendremos nuevo Barbenheimer en el 2027 ?",
       "tone": null,
-      "url": "https://www.herefordtimes.com/news/national/26814014.israel-wants-reopen-dublin-embassy-countrys-new-foreign-minister-says/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "swindonadvertiser.co.uk",
-      "id": "evt_5eeb1bc60d3743e3",
-      "language": "English",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United Kingdom",
-      "tier": "monitor",
-      "title": "Israel wants to reopen Dublin embassy , country new foreign minister says",
-      "tone": null,
-      "url": "https://www.swindonadvertiser.co.uk/news/national/26814014.israel-wants-reopen-dublin-embassy-countrys-new-foreign-minister-says/"
+      "url": "https://www.tvazteca.com/azteca7/peliculas/avengers-secret-wars-y-el-senor-de-los-anillos-la-caceria-de-gollum-se-estrenaran-el-mismo-dia-tendremos-nuevo-barbenheimer-en-el-2027/"
     },
     {
       "actors": [
         "India"
       ],
-      "domain": "indiatimes.com",
-      "id": "evt_18d2f454b759c0ed",
+      "domain": "telecomlead.com",
+      "id": "evt_fd10877bddbffe50",
       "language": "English",
-      "matched_regions": [
-        "israel"
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
+      "region": "Global",
+      "score": 3.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
+      "seen_date": "20261215T043000Z",
       "source_country": "India",
       "tier": "monitor",
-      "title": "Why are Aston Martin F1 staff quitting ? Ondas deal triggers resignations over Israeli military ties as Fernando Alonso UNICEF role draws criticism",
+      "title": "Telecom news : Ekinops , Gilat DataPath , Verizon Loyalty Rewards",
       "tone": null,
-      "url": "https://www.indiatimes.com/trending/why-are-aston-martin-f1-staff-quitting-ondas-deal-triggers-resignations-over-israeli-military-ties-as-fernando-alonsos-unicef-role-draws-criticism/articleshow/136699232.html"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "fnp.de",
-      "id": "evt_79a0060306d32621",
-      "language": "German",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Neue Regierung in Israel verspricht Kurswechsel",
-      "tone": null,
-      "url": "http://www.fnp.de/politik/neue-regierung-in-israel-verspricht-kurswechsel-zr-94636322.html"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "taz.de",
-      "id": "evt_c608bcc1fd28a8be",
-      "language": "German",
-      "matched_regions": [
-        "gaza"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Pressefreiheit in Nahost : Journalistenvereinigung fordert Zugang zum Gazastreifen",
-      "tone": null,
-      "url": "https://taz.de/Pressefreiheit-in-Nahost/!6238283/"
+      "url": "https://telecomlead.com/news/telecom-news-ekinops-gilat-datapath-verizon-loyalty-rewards-129113"
     },
     {
       "actors": [
         "United Kingdom"
       ],
-      "domain": "newsandstar.co.uk",
-      "id": "evt_c697cd29bcc3d3e9",
+      "domain": "midweekherald.co.uk",
+      "id": "evt_d82153c432474e70",
       "language": "English",
-      "matched_regions": [
-        "israel"
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
+      "region": "Global",
+      "score": 3.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
+      "seen_date": "20261215T043000Z",
       "source_country": "United Kingdom",
       "tier": "monitor",
-      "title": "Israel wants to reopen Dublin embassy , country new foreign minister says",
+      "title": "Tiverton war memorial major renovations planned for spring 2027",
       "tone": null,
-      "url": "https://www.newsandstar.co.uk/news/national/26814014.israel-wants-reopen-dublin-embassy-countrys-new-foreign-minister-says/"
+      "url": "https://www.midweekherald.co.uk/news/26817225.tiverton-war-memorial-major-renovations-planned-spring-2027/"
     },
     {
       "actors": [
-        "Germany"
+        "United States"
       ],
-      "domain": "wallstreet-online.de",
-      "id": "evt_06a536736a5c8533",
-      "language": "German",
-      "matched_regions": [
-        "iran"
+      "domain": "aspenpublicradio.org",
+      "id": "evt_f8c16be1c5841416",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "coup"
       ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
+      "region": "Global",
+      "score": 2.5,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Germany",
+      "seen_date": "20261215T114500Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Irans geheime Ölmilliarden : Zum Tode verurteilt – jetzt könnte Teheran ausgerechnet diesen Mann brauchen | wallstreetONLINE",
+      "title": "A fake job offer led a couple into the world of Southeast Asia scam compounds",
       "tone": null,
-      "url": "https://www.wallstreet-online.de/nachricht/21825959-irans-geheime-oelmilliarden-tode-verurteilt-teheran-ausgerechnet"
+      "url": "https://www.aspenpublicradio.org/2026-12-15/a-fake-job-offer-led-a-couple-into-the-world-of-southeast-asias-scam-compounds"
+    },
+    {
+      "actors": [
+        "Argentina"
+      ],
+      "domain": "elintransigente.com",
+      "id": "evt_58f1d5d57a3c4cd6",
+      "language": "Spanish",
+      "matched_regions": [],
+      "matched_themes": [
+        "conflict"
+      ],
+      "region": "Global",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Argentina",
+      "tier": "monitor",
+      "title": "Diego Guelar criticó el conflicto entre Javier Milei y Lula :  Es una estupidez",
+      "tone": null,
+      "url": "https://elintransigente.com/2026/12/15/diego-guelar-critico-conflicto-javier-milei-lula-es-estupidez/"
+    },
+    {
+      "actors": [
+        "Panama"
+      ],
+      "domain": "critica.com.pa",
+      "id": "evt_fdf231f960892f2a",
+      "language": "Spanish",
+      "matched_regions": [],
+      "matched_themes": [
+        "conflict"
+      ],
+      "region": "Global",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Panama",
+      "tier": "monitor",
+      "title": "Delcy Rodríguez indulta a más de mil  vinculados al conflicto político",
+      "tone": null,
+      "url": "https://www.critica.com.pa/mundo/delcy-rodriguez-indulta-mas-de-mil-vinculados-al-conflicto-politico-521683"
     },
     {
       "actors": [
         "United Kingdom"
       ],
-      "domain": "heraldseries.co.uk",
-      "id": "evt_8f9587dfbdfe9fd3",
+      "domain": "bbc.co.uk",
+      "id": "evt_48b84bb2630054b5",
       "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "conflict"
+      ],
+      "region": "Global",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "United Kingdom",
+      "tier": "monitor",
+      "title": "Antonio Guterres laments global conflict in United Nations farewell speech",
+      "tone": null,
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "weser-kurier.de",
+      "id": "evt_9b5c676ff0f6a14a",
+      "language": "German",
       "matched_regions": [
         "israel"
       ],
@@ -892,22 +565,22 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United Kingdom",
+      "seen_date": "20261215T114500Z",
+      "source_country": "Germany",
       "tier": "monitor",
-      "title": "Israel wants to reopen Dublin embassy , country new foreign minister says",
+      "title": "Israels neue Regierung und EU hoffen auf einen Neuanfang",
       "tone": null,
-      "url": "https://www.heraldseries.co.uk/news/national/26814014.israel-wants-reopen-dublin-embassy-countrys-new-foreign-minister-says/"
+      "url": "https://www.weser-kurier.de/politik/ausland/israels-neue-regierung-und-eu-hoffen-auf-einen-neuanfang-doc88wrnxfvx4ikgnrxoo8"
     },
     {
       "actors": [
-        "Italy"
+        "China"
       ],
-      "domain": "ilpost.it",
-      "id": "evt_db1d33ba20bb350e",
-      "language": "Italian",
+      "domain": "spanish.peopledaily.com.cn",
+      "id": "evt_500be4792bf64b04",
+      "language": "Spanish",
       "matched_regions": [
-        "gaza"
+        "israel"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -917,44 +590,94 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Italy",
+      "seen_date": "20261215T114500Z",
+      "source_country": "China",
       "tier": "monitor",
-      "title": "La devastazione della Striscia di Gaza vista con le immagini satellitari",
+      "title": "Israel aprueba investigación independiente sobre ataque liderado por Hamás el 7 de octubre de 2023",
       "tone": null,
-      "url": "https://www.ilpost.it/flashes/striscia-di-gaza-immagini-satellitari-devastazione/?homepagePosition=6.1&referrerPost=3752693"
+      "url": "http://spanish.peopledaily.com.cn/n3/2026/1215/c31618-20529408.html"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "timesofindia.indiatimes.com",
+      "id": "evt_e53da76fdf1a16d2",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "frontline"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "IDP care puts extra strain on Manipur frontline workers | Guwahati News",
+      "tone": null,
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/idp-care-puts-extra-strain-on-manipurs-frontline-workers/articleshow/136738051.cms"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "orovillemr.com",
+      "id": "evt_4d39c45349796bdf",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "nuclear"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+      "tone": null,
+      "url": "https://www.orovillemr.com/2026/12/14/trump-media-merger/"
     },
     {
       "actors": [
         "Peru"
       ],
       "domain": "larepublica.pe",
-      "id": "evt_97e9dd4942d74793",
+      "id": "evt_5f433e939363ba75",
       "language": "Spanish",
       "matched_regions": [
-        "israel"
+        "china"
       ],
       "matched_themes": [],
-      "region": "MENA",
+      "region": "Asia-Pacífico",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
+      "seen_date": "20261215T043000Z",
       "source_country": "Peru",
       "tier": "monitor",
-      "title": "Seguidores de Netanyahu protestan contra el Gobierno de Eisenkot en Israel : hay al menos 35 detenidos",
+      "title": "China presenta su nuevo buque de guerra sin tripulación : pesa 420 toneladas y promete recorrer más de 4 . 600 km",
       "tone": null,
-      "url": "https://larepublica.pe/mundo/2026/12/13/seguidores-de-netanyahu-protestan-contra-el-gobierno-de-eisenkot-en-israel-hay-al-menos-35-detenidos-201357"
+      "url": "https://larepublica.pe:443/mundo/2026/12/14/china-presenta-su-nuevo-buque-de-guerra-sin-tripulacion-pesa-420-toneladas-y-promete-recorrer-mas-de-4600-km-665084"
     },
     {
       "actors": [
         "Vietnam"
       ],
-      "domain": "soha.vn",
-      "id": "evt_ee7d964bcbd4ee2b",
+      "domain": "anninhthudo.vn",
+      "id": "evt_d5fe3f6360eb7691",
       "language": "Vietnamese",
       "matched_regions": [
         "ukraine"
@@ -967,45 +690,445 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
+      "seen_date": "20261215T043000Z",
       "source_country": "Vietnam",
       "tier": "monitor",
-      "title": "Tên lửa Sarmat trực chiến ,  chảo lửa  mới tại Ukraine bắt đầu - Ông Putin tuyên bố về khả năng đối đầu quân sự với EU",
+      "title": "Nga và Ukraine nhất trí ngừng bắn 3 đợt dịp lễ cuối năm",
       "tone": null,
-      "url": "https://soha.vn/ten-lua-sarmat-truc-chien-chao-lua-moi-tai-ukraine-bat-dau-ong-putin-tuyen-bo-ve-kha-nang-doi-dau-quan-su-voi-eu-198261213210929362.htm"
+      "url": "https://anninhthudo.vn/nga-ukraine-nhat-tri-ngung-ban-3-dot-trong-dip-le-giang-sinh-va-nam-moi-post679369.antd"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "abcnews.com",
-      "id": "evt_6394b7034609c561",
+      "domain": "dailygazette.com",
+      "id": "evt_d5713b4dc51c82ea",
       "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "nuclear"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+      "tone": null,
+      "url": "https://www.dailygazette.com/the_recorder/ap/business/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_6a2fefaa-ef24-5b2c-ae82-d69660cdd1b4.html"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "welt.de",
+      "id": "evt_4ed50c3ff36adc35",
+      "language": "German",
       "matched_regions": [
-        "mali"
+        "israel"
       ],
       "matched_themes": [],
-      "region": "Sahel",
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Nahost : Israel meldet Angriff auf Hisbollah - Waffenanlage im Libanon",
+      "tone": null,
+      "url": "https://www.welt.de/politik/ausland/article6b20b565f68742fe093ef71e/nahost-israel-meldet-angriff-auf-hisbollah-waffenanlage-im-libanon.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "ktvo.com",
+      "id": "evt_d155d5898b9bc84f",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "nuclear"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+      "tone": null,
+      "url": "https://www.ktvo.com/news/nation-world/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_a9e4814a-2a11-5e9f-9dfa-1ee0ecb5e390.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wjcl.com",
+      "id": "evt_9c7cf1b22238e9c9",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "nuclear"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Trump media firm shifts focus to nuclear fusion after drop in stock",
+      "tone": null,
+      "url": "https://www.wjcl.com/article/trumps-media-focus-nuclear-fusion-stock-market/74702810"
+    },
+    {
+      "actors": [
+        "Vietnam"
+      ],
+      "domain": "cafebiz.vn",
+      "id": "evt_cdc3f4798ee8ef0d",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Vietnam",
+      "tier": "monitor",
+      "title": "Tổng thống Nga tuyên bố sẵn sàng cùng Ukraine , Mỹ và châu Âu tìm kiếm giải pháp hòa bình",
+      "tone": null,
+      "url": "https://cafebiz.vn/tong-thong-nga-tuyen-bo-san-sang-cung-ukraine-my-va-chau-au-tim-kiem-giai-phap-hoa-binh-176261215095427778.chn"
+    },
+    {
+      "actors": [
+        "Malaysia"
+      ],
+      "domain": "freemalaysiatoday.com",
+      "id": "evt_02048805cdf6cf6e",
+      "language": "English",
+      "matched_regions": [
+        "colombia",
+        "cuba"
+      ],
+      "matched_themes": [],
+      "region": "América Latina",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Malaysia",
+      "tier": "monitor",
+      "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+      "tone": null,
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua"
+    },
+    {
+      "actors": [
+        "South Africa"
+      ],
+      "domain": "timeslive.co.za",
+      "id": "evt_8050ecb247c6753d",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "drone"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "South Africa",
+      "tier": "monitor",
+      "title": "ANALYSIS | Autonomous drone race accelerates as year draws to a close",
+      "tone": null,
+      "url": "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "teletica.com",
+      "id": "evt_eccc97bc8ecc1b25",
+      "language": "Spanish",
+      "matched_regions": [
+        "colombia",
+        "cuba"
+      ],
+      "matched_themes": [],
+      "region": "América Latina",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua",
+      "tone": null,
+      "url": "https://www.teletica.com/internacional/colombia-rompe-relaciones-diplomaticas_423112"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wsbradio.com",
+      "id": "evt_b201815d10a2bbe4",
+      "language": "English",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Israel new government launches inquiry into Oct . 7 security failures",
+      "tone": null,
+      "url": "https://www.wsbradio.com/news/world/israels-new/VLETWOWOJM2ODMEDY3VPT6VTXY/"
+    },
+    {
+      "actors": [
+        "Cambodia"
+      ],
+      "domain": "cambodiantimes.com",
+      "id": "evt_cbfa3c44f7577b04",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "nuclear"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Cambodia",
+      "tier": "monitor",
+      "title": "AI - powered hackers targeted US nuclear and space facilities",
+      "tone": null,
+      "url": "http://www.cambodiantimes.com/news/279504410/ai-powered-hackers-targeted-us-nuclear-and-space-facilities-researchers"
+    },
+    {
+      "actors": [
+        "Belarus"
+      ],
+      "domain": "sb.by",
+      "id": "evt_c350c0141c5b3d39",
+      "language": "English",
+      "matched_regions": [
+        "north korea"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "United States",
+      "seen_date": "20261215T153000Z",
+      "source_country": "Belarus",
       "tier": "monitor",
-      "title": "Fighters loyal to former state president take control of the Somali city of Baidoa",
+      "title": "Lukashenko explains his choice of ex - military official as Belaru Ambassador to North Korea",
       "tone": null,
-      "url": "https://abcnews.com/International/wireStory/fighters-loyal-former-state-president-control-somali-city-138886133"
+      "url": "https://www.sb.by/en/lukashenko-explains-his-choice-of-ex-military-official-as-belarus-ambassador-to-north-korea.html"
     },
     {
       "actors": [
-        "Czech Republic"
+        "Spain"
       ],
-      "domain": "novinky.cz",
-      "id": "evt_28876b6f2cb35785",
-      "language": "Czech",
+      "domain": "diariopalentino.es",
+      "id": "evt_3605bd5b1df29a84",
+      "language": "Spanish",
+      "matched_regions": [
+        "venezuela"
+      ],
+      "matched_themes": [],
+      "region": "América Latina",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T114500Z",
+      "source_country": "Spain",
+      "tier": "monitor",
+      "title": "Venezuela indulta a más de un centenar de presos políticos | Todas las noticias de Palencia",
+      "tone": null,
+      "url": "https://www.diariopalentino.es/noticia/z597aea8f-ceff-456e-969e1e7676533943/202612/venezuela-indulta-a-mas-de-un-centenar-de-presos-politicos"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "traunsteiner-tagblatt.de",
+      "id": "evt_0932ed46e1d55ae2",
+      "language": "German",
+      "matched_regions": [],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Merz attackiert Russland - aber streckt auch die Hand aus",
+      "tone": null,
+      "url": "https://www.traunsteiner-tagblatt.de/nachrichten_artikel,-merz-attackiert-russland-aber-streckt-auch-die-hand-aus-_arid,1031808.html"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "bhaskar.com",
+      "id": "evt_c506d9bf5d3bfad3",
+      "language": "Hindi",
+      "matched_regions": [],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "पंजाब में आज शाम से थमेंगे सरकारी बसों के पहिए : दोपहर बाद हड़ताल शुरू करेंगे कर्मचारी , 16 दिसंबर से चक्का जाम का ऐलान - Punjab Roadways Strike",
+      "tone": null,
+      "url": "https://www.bhaskar.com/local/punjab/pathankot/news/punjab-roadways-panbus-prtc-strike-chakka-jam-protest-update-139990645.html"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "noz.de",
+      "id": "evt_edcdcb948e6c6560",
+      "language": "German",
+      "matched_regions": [],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Merz attackiert Russland - aber streckt auch die Hand aus",
+      "tone": null,
+      "url": "https://www.noz.de/deutschland-welt/politik/artikel/trump-staerkste-rede-bei-g20-gipfel-kam-von-merz-51898964"
+    },
+    {
+      "actors": [
+        "Switzerland"
+      ],
+      "domain": "tdg.ch",
+      "id": "evt_d6338266a3c0851e",
+      "language": "French",
+      "matched_regions": [
+        "venezuela"
+      ],
+      "matched_themes": [],
+      "region": "América Latina",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Switzerland",
+      "tier": "monitor",
+      "title": "Venezuela : 1200 personnes graciées dont des prisonniers politiques",
+      "tone": null,
+      "url": "https://www.tdg.ch/venezuela-1200-personnes-graciees-dont-des-prisonniers-politiques-850661034922"
+    },
+    {
+      "actors": [],
+      "domain": "mz.de",
+      "id": "evt_d40b5a7d02b13720",
+      "language": "German",
+      "matched_regions": [],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "Trumps G20 - Gipfel : Merz attackiert Russland - aber streckt auch die Hand aus",
+      "tone": null,
+      "url": "https://www.mz.de/deutschland-und-welt/politik/merz-attackiert-russland-aber-streckt-auch-die-hand-aus-4374098"
+    },
+    {
+      "actors": [
+        "Malaysia"
+      ],
+      "domain": "freemalaysiatoday.com",
+      "id": "evt_9f265f2db7926e6c",
+      "language": "English",
       "matched_regions": [
         "palestin"
       ],
@@ -1017,12 +1140,37 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261213T164500Z",
-      "source_country": "Czech Republic",
+      "seen_date": "20261215T043000Z",
+      "source_country": "Malaysia",
       "tier": "monitor",
-      "title": "Palestinský stát v příštích letech nevznikne , prohlásil nový šéf izraelské diplomacie",
+      "title": "Two - state solution only path to peace in Palestine , Prabowo tells G20 leaders",
       "tone": null,
-      "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-palestinsky-stat-v-pristich-letech-nevznikne-prohlasil-novy-sef-izraelske-diplomacie-40613606"
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/two-state-solution-only-path-to-peace-in-palestine-prabowo-tells-g20-leaders"
+    },
+    {
+      "actors": [
+        "Mexico"
+      ],
+      "domain": "plazadearmas.com.mx",
+      "id": "evt_69e18946309f45c1",
+      "language": "Spanish",
+      "matched_regions": [
+        "venezuela"
+      ],
+      "matched_themes": [],
+      "region": "América Latina",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261215T043000Z",
+      "source_country": "Mexico",
+      "tier": "monitor",
+      "title": "Comienzan las primeras liberaciones tras el anuncio de más de mil indultos en Venezuela",
+      "tone": null,
+      "url": "https://plazadearmas.com.mx/comienzan-las-primeras-liberaciones-tras-el-anuncio-de-mas-de-mil-indultos-en-venezuela/"
     }
   ],
   "filters": {
@@ -1036,13 +1184,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-13T21:31:42Z",
+  "generated_at": "2026-12-16T02:23:09Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 2,
-    "medium": 17,
-    "monitor": 20
+    "high": 4,
+    "medium": 6,
+    "monitor": 36
   },
-  "total_events": 39
+  "total_events": 46
 }
