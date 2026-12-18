@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'chat-control-lo-que-no-se-ve',
+    title: 'Expediente Chat Control: lo que no se ve en tus mensajes',
+    category: 'derechos', language: 'ES', subtitles: ['ES'], duration: '7:37',
+    description: 'Leímos al revés el expediente europeo de Chat Control: 10 pruebas sobre el escaneo de mensajes, el cifrado y quién tendrá la llave. Más que investigadores, detectives.',
+    poster: './chat-control-lo-que-no-se-ve/miniatura.jpg',
+    webUrl: './chat-control-lo-que-no-se-ve/',
+    episodeLabel: 'Ver el análisis completo',
+    youtubeUrl: 'https://www.youtube.com/watch?v=BaGXJiiIoPk',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'doral-lo-que-no-se-ve',
     title: 'Expediente Doral: lo que no se ve en el G20 de Miami',
     category: 'tripolar', language: 'ES', subtitles: ['ES'], duration: '9:58',

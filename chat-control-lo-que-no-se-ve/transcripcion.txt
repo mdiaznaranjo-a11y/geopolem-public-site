@@ -1,0 +1,59 @@
+Expediente Chat Control: lo que no se ve en tus mensajes
+GEOPÓLEM · Analista jefe · María del Carmen Díaz Naranjo
+Transcripción de la narración. Narración sintética en español.
+
+Dos mil trece. Un analista revela que los mensajes de millones de personas pasaban, en secreto, por las manos de los servicios de inteligencia. Su nombre: Edward Snowden.
+
+Hoy, Europa discute una ley que muchos llaman Chat Control. Para unos, protege a los niños. Para otros, es vigilancia masiva. Y todos repiten lo mismo: todavía no se aplica.
+
+Pero en Geopólem, más que investigadores, somos detectives. Leemos el expediente al revés, de abajo hacia arriba. Separando lo que se sabe, lo que se evalúa, y lo que todavía es hipótesis.
+
+Noviembre de dos mil veinticinco. El Consejo de la Unión Europea fija su posición. Evaluación de riesgos para las plataformas. Un Centro europeo contra el abuso infantil en internet. Y el escaneo voluntario de mensajes, que hoy es temporal, se vuelve permanente.
+
+Del otro lado, abogados, autoridades de datos y organizaciones digitales hablan de vigilancia masiva. Signal dice que, antes de construir una máquina de vigilancia, saldría del mercado europeo.
+
+Las dos versiones parten de la misma idea: que todo depende de una ley que todavía no existe. Ahí empieza la lectura al revés.
+
+Prueba uno. El Reglamento europeo dos mil veintiséis, mil ochocientos ochenta y uno, ya permite escanear mensajes y correos, de forma voluntaria, hasta el tres de abril de dos mil veintiocho. Quedan fuera los chats cifrados y el audio.
+
+«Todavía no se aplica» es verdad para la ley permanente. Pero el escaneo ya está aquí. Y es legal.
+
+Prueba dos. Voluntario significa que lo decide la empresa. No el usuario. El Estado no escanea: autoriza a las plataformas. Como en dos mil trece, la puerta son las empresas. Solo que ahora es público, y legal.
+
+Prueba tres. En abril de dos mil veintiséis, el Parlamento Europeo vota no prorrogar la excepción. Según la Electronic Frontier Foundation, tras tácticas procedimentales sin precedentes, hubo otra votación. Y el escaneo volvió, hasta dos mil veintiocho.
+
+No hace falta una gran votación. Basta con prorrogar. Lo temporal, prorrogado una y otra vez, se convierte en estructura.
+
+Prueba cuatro. Ocho de diciembre: la séptima negociación termina sin acuerdo. La última oferta permitía órdenes dirigidas a una parte de un servicio. Un foro. Un chat de grupo. Una carpeta compartida. Un servidor.
+
+Una investigación clásica busca a un sospechoso. Aquí se busca en un contenedor. El chat de tu familia. La carpeta de tu trabajo. Tu nube. Quien está dentro, queda incluido, aunque no sea sospechoso de nada. Ya no te miran por lo que haces, sino por dónde estás.
+
+Prueba cinco. Signal advierte: inspeccionar un mensaje antes de cifrarlo rompe igual la confidencialidad. El candado no se rompe. Se le da la vuelta. Alguien lee la carta antes de cerrar el sobre.
+
+Prueba seis. La prueba central. Junio de dos mil veinticinco: la Comisión presenta una hoja de ruta de acceso a los datos para la policía. Incluye una hoja de ruta sobre cifrado. Pide que el seis ge y el cifrado poscuántico no impidan ese acceso. Y apoya capacidades de descifrado para Europol a partir de dos mil treinta.
+
+Un grupo de quince expertos trabaja en ello desde diciembre de dos mil veinticinco. La hoja de ruta de la Comisión se espera en dos mil veintisiete. Y los documentos del Consejo hablan de proveedores no cooperativos, y de límites para operar en el mercado europeo.
+
+Chat Control es el escaparate. El almacén está aquí. El objetivo de fondo es el acceso legal por diseño. Aunque Chat Control fracase, el cifrado vuelve a la mesa por otra puerta: la de los estándares técnicos.
+
+Prueba siete. En dos mil veintitrés, varios medios europeos documentaron la cercanía entre el equipo de la comisaria responsable y Thorn, que también desarrolla tecnología de detección. Más de seiscientos mil euros en lobby en un año. La comisaria rechazó las acusaciones.
+
+Prueba ocho. El Centro europeo tendrá una base de datos de indicadores, y compartirá información con Europol. El poder real está en quién decide qué entra en esa lista. La ley puede cambiar. La infraestructura se queda.
+
+Prueba nueve. Países Bajos, Polonia, Alemania y Chequia rechazan el escaneo obligatorio. Luxemburgo se opuso en dos mil veinticinco. Pero en enero de dos mil veintiséis aceptó el compromiso revisado, sin órdenes obligatorias.
+
+Muchos gobiernos no rechazan el escaneo. Rechazan el escaneo obligatorio de lo cifrado. Y esa línea roja deja pasar, sin ruido, el escaneo voluntario de todo lo demás.
+
+Prueba diez. El reloj. En enero, el expediente pasa a Lituania. Pero la fecha decisiva es el tres de abril de dos mil veintiocho, cuando vence el régimen temporal.
+
+El veredicto. Leído de arriba hacia abajo, es una batalla estancada. Leído al revés, es un proyecto paciente. Normalizar el escaneo. Hacerlo permanente. Construir la institución y su lista. Y llevar el cifrado al terreno técnico, donde nadie mira.
+
+Snowden reveló lo que se hacía en secreto. Hoy casi todo es público, pero está repartido en siglas, expedientes y prórrogas. La pregunta no es si nos van a vigilar. Es quién tendrá la llave, y dónde vivirá el escáner.
+
+Pongamos los puntos sobre las íes. Sin alarmismo. Hasta ahora, la privacidad era la regla, y la vigilancia, la excepción, con un juez y una sospecha. Este modelo invierte el orden: primero se revisa, y después se pregunta. Quien se sabe observado escribe distinto, comparte distinto, se calla antes. La libertad no se pierde de golpe. Se estrecha por capas, cada una razonable por separado.
+
+Hipótesis. Una: la ley se cierra con escaneo voluntario permanente, sin tocar lo cifrado, y se vende como victoria de la privacidad. Dos: el cifrado vuelve por los estándares técnicos. Tres: si se impone escanear lo cifrado, Signal sale de Europa. Cuatro: vuelve la conservación de datos, y con ella los metadatos.
+
+Caso abierto. Qué vigilar: la presidencia lituana. La hoja de ruta sobre cifrado. La propuesta de conservación de datos. Y cualquier nueva prórroga más allá de abril de dos mil veintiocho.
+
+Más que investigadores, detectives. Leemos al revés, y te invitamos al tablero. Sala situacional Geopólem. Analista jefe, María del Carmen Díaz Naranjo. Geopólem. Bienvenidos al tablero.
