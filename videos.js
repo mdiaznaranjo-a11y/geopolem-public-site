@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'doral-lo-que-no-se-ve',
+    title: 'Expediente Doral: lo que no se ve en el G20 de Miami',
+    category: 'tripolar', language: 'ES', subtitles: ['ES'], duration: '9:58',
+    description: 'Leímos la Declaración de Doral al revés, de abajo hacia arriba: 17 pruebas, un veredicto y un caso abierto. Más que investigadores, detectives.',
+    poster: './doral-lo-que-no-se-ve/miniatura.jpg',
+    webUrl: './doral-lo-que-no-se-ve/',
+    episodeLabel: 'Ver el análisis completo',
+    youtubeUrl: 'https://www.youtube.com/watch?v=tOmCJUfXchs',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'sentinel-lo-que-viene-2026-12-14-20',
     src: './assets/videos/geopolem_sentinel_2026_12_14_20_revista.mp4',
     poster: './assets/videos/posters/geopolem_sentinel_2026_12_14_20_revista.jpg',
