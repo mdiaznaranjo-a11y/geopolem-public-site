@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'un-solo-tablero',
+    title: 'Cinco países, un solo tablero: lo que los une es el mar',
+    category: 'chokepoints', language: 'ES', subtitles: ['ES'], duration: '17:25',
+    description: 'Irán, Irak, Yemen, Somalia y Sudán leídos al revés: del precio del pan al barco que espera permiso. La pregunta no es quién cierra el mar, sino quién lo filtra.',
+    poster: './un-solo-tablero/miniatura.jpg',
+    webUrl: './un-solo-tablero/',
+    episodeLabel: 'Ver el análisis completo',
+    youtubeUrl: 'https://www.youtube.com/watch?v=y735-V3qOj8',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'chat-control-lo-que-no-se-ve',
     title: 'Expediente Chat Control: lo que no se ve en tus mensajes',
     category: 'derechos', language: 'ES', subtitles: ['ES'], duration: '7:37',
