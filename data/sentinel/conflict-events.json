@@ -1,340 +1,273 @@
 {
   "events": [
     {
-      "actors": [],
-      "domain": "thenationalnews.com",
-      "id": "evt_76e2bd8902abd48c",
+      "actors": [
+        "United States"
+      ],
+      "domain": "dailyadvance.com",
+      "id": "evt_e216166f32725801",
       "language": "English",
       "matched_regions": [
-        "israel",
-        "gaza",
-        "hamas"
+        "ukraine"
       ],
       "matched_themes": [
         "war",
-        "killed"
+        "warfare",
+        "drone"
       ],
-      "region": "MENA",
-      "score": 9.0,
+      "region": "Europa del Este",
+      "score": 8.0,
       "score_breakdown": {
-        "region": 4.0,
-        "themes": 5.0,
+        "region": 2.0,
+        "themes": 6.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "",
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
       "tier": "high",
-      "title": "Five killed in Gaza as Israel warns it will not let Hamas  buy time",
+      "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
       "tone": null,
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/22/five-killed-in-gaza-as-israel-warns-it-will-not-let-hamas-buy-time/"
+      "url": "http://www.dailyadvance.com/news/national/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article_0a98130b-5d3e-5ce7-a39c-f56d0796bd03.html"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "reflector.com",
-      "id": "evt_5a254d98bdaaecf7",
+      "domain": "wsbradio.com",
+      "id": "evt_8ed89d718f154f94",
       "language": "English",
       "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [
+        "war",
+        "warfare",
+        "drone"
+      ],
+      "region": "Europa del Este",
+      "score": 8.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 6.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "SpaceX says drone warfare use behind restrictions in Ukraine",
+      "tone": null,
+      "url": "https://www.wsbradio.com/news/politics/spacex-says/AHM7CPWYLY4FRPGPWREMTLRRGU/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "kfgo.com",
+      "id": "evt_d45d8886ac3e0d70",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
         "russia",
         "russian"
       ],
       "matched_themes": [
-        "missile",
-        "strike"
+        "drone"
       ],
-      "region": "Eurasia",
-      "score": 7.5,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 4.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "United States",
-      "tier": "high",
-      "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-      "tone": null,
-      "url": "http://www.reflector.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_82781c85-ceee-5260-b7c3-09fb0e595a93.html"
-    },
-    {
-      "actors": [],
-      "domain": "thenationalnews.com",
-      "id": "evt_f62b4f7398687952",
-      "language": "English",
-      "matched_regions": [
-        "iran",
-        "iranian"
-      ],
-      "matched_themes": [
-        "sanction",
-        "sanctions"
-      ],
-      "region": "MENA",
-      "score": 6.5,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "",
-      "tier": "high",
-      "title": "UK sanctions push second Iranian bank to brink of collapse",
-      "tone": null,
-      "url": "https://www.thenationalnews.com/news/uk/2026/12/22/uk-sanctions-push-second-iranian-bank-to-brink-of-collapse/"
-    },
-    {
-      "actors": [
-        "Suriname"
-      ],
-      "domain": "surinametimes.com",
-      "id": "evt_10040d3e05be3e24",
-      "language": "English",
-      "matched_regions": [
-        "china",
-        "cuba"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 6.0,
-      "score_breakdown": {
-        "region": 3.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Suriname",
-      "tier": "high",
-      "title": "China warns US .; it will take  all necessary measure to protect Cuba",
-      "tone": null,
-      "url": "https://www.surinametimes.com/artikel/china-warns-us.-it-will-take-all-necessary-measures-to-protect-cuba"
-    },
-    {
-      "actors": [
-        "India"
-      ],
-      "domain": "thehindu.com",
-      "id": "evt_5a932fe4933a01a1",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war",
-        "warfare"
-      ],
-      "region": "Global",
-      "score": 6.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 6.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "India",
-      "tier": "high",
-      "title": "Defence Ministry signs contract with BEL for two Shakti electronic warfare systems for Navy",
-      "tone": null,
-      "url": "https://www.thehindu.com/news/national/defence-ministry-signs-contract-with-bel-for-two-shakti-electronic-warfare-systems-for-navy/article71845923.ece"
-    },
-    {
-      "actors": [
-        "Israel"
-      ],
-      "domain": "middleeasteye.net",
-      "id": "evt_03fd621774a9119e",
-      "language": "English",
-      "matched_regions": [
-        "israel",
-        "gaza"
-      ],
-      "matched_themes": [
-        "blockade"
-      ],
-      "region": "MENA",
+      "region": "Europa del Este",
       "score": 6.0,
       "score_breakdown": {
         "region": 4.0,
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Israel",
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
       "tier": "high",
-      "title": "Gaza rejects France claim that Israeli blockade lifted",
+      "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
       "tone": null,
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-rejects-french-fms-claim-israeli-blockade-has-been-lifted"
+      "url": "https://kfgo.com/2026/12/23/ukraine-premieres-christmas-eve-ballet-at-theater-hit-by-russian-drone/"
     },
     {
       "actors": [
-        "United States"
+        "Philippines"
       ],
-      "domain": "dailykos.com",
-      "id": "evt_affea73aa4ea6291",
+      "domain": "philippinetimes.com",
+      "id": "evt_c6121604b923defa",
       "language": "English",
       "matched_regions": [
         "russia",
-        "russian"
+        "russian",
+        "kyiv"
       ],
       "matched_themes": [
-        "casualties"
+        "attack"
       ],
       "region": "Eurasia",
-      "score": 6.0,
+      "score": 5.5,
       "score_breakdown": {
-        "region": 3.5,
-        "themes": 2.5,
+        "region": 4.0,
+        "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "United States",
-      "tier": "high",
-      "title": "Russian stuff blowing up : Russia reaches 1 . 7 million casualties",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Philippines",
+      "tier": "medium",
+      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
       "tone": null,
-      "url": "https://www.dailykos.com/stories/2026/12/22/800145317/community/russian-stuff-blowing-up/"
+      "url": "http://www.philippinetimes.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "thewrap.com",
-      "id": "evt_d32650e92bf64ff3",
+      "domain": "albuquerqueexpress.com",
+      "id": "evt_c06386c579c46c28",
       "language": "English",
       "matched_regions": [
-        "israel"
+        "russia",
+        "russian",
+        "kyiv"
       ],
       "matched_themes": [
-        "war"
-      ],
-      "region": "MENA",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Netanyahu Warns Israel in  Mortal Peril  Ahead of Trump Meeting With Eisenkot",
-      "tone": null,
-      "url": "https://www.thewrap.com/media-platforms/politics/netanyahu-fox-news-trump-eisenkot-iran-warning-tel-aviv-protests/"
-    },
-    {
-      "actors": [
-        "Israel"
-      ],
-      "domain": "middleeasteye.net",
-      "id": "evt_1030c5fb0f1a08fd",
-      "language": "English",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "MENA",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Israel",
-      "tier": "medium",
-      "title": "US - Iran 2027 : Another round of war or a Trump deal ?",
-      "tone": null,
-      "url": "https://www.middleeasteye.net/opinion/us-iran-another-round-war-or-trump-deal"
-    },
-    {
-      "actors": [
-        "Turkey"
-      ],
-      "domain": "aa.com.tr",
-      "id": "evt_4b6ebc511247f318",
-      "language": "English",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "MENA",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Turkey",
-      "tier": "medium",
-      "title": "US defense chief Hegseth summoned to testify on Iran war",
-      "tone": null,
-      "url": "https://aa.com.tr/en/us-israel-iran-war/us-defense-chief-hegseth-summoned-to-testify-on-iran-war/4167616"
-    },
-    {
-      "actors": [
-        "Chile"
-      ],
-      "domain": "biobiochile.cl",
-      "id": "evt_9468a922fc4fda2d",
-      "language": "Spanish",
-      "matched_regions": [
-        "yemen"
-      ],
-      "matched_themes": [
-        "bombard"
-      ],
-      "region": "MENA",
-      "score": 4.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Chile",
-      "tier": "medium",
-      "title": "Yemen : Suben a 19 los muertos del bombardeo atribuido a Riad en un campamento al norte de Saná | Internacional",
-      "tone": null,
-      "url": "https://www.biobiochile.cl/noticias/internacional/mediooriente/2026/12/22/yemen-suben-a-19-los-muertos-del-bombardeo-atribuido-a-riad-en-un-campamento-al-norte-de-sana.shtml"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "nordkurier.de",
-      "id": "evt_7f68da604c2b646b",
-      "language": "German",
-      "matched_regions": [],
-      "matched_themes": [
-        "war",
         "attack"
       ],
-      "region": "Global",
-      "score": 4.5,
+      "region": "Eurasia",
+      "score": 5.5,
       "score_breakdown": {
-        "region": 0.0,
-        "themes": 4.5,
+        "region": 4.0,
+        "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Germany",
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
       "tier": "medium",
-      "title": "Warnung vor Putins Saboteuren mitten in Deutschland : „ Attacken werden zunehmen",
+      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
       "tone": null,
-      "url": "https://www.nordkurier.de/politik/warnung-vor-putins-saboteuren-mitten-in-deutschland-attacken-werden-zunehmen-5106074"
+      "url": "http://www.albuquerqueexpress.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
     },
     {
       "actors": [
-        "Israel"
+        "United States"
       ],
-      "domain": "middleeasteye.net",
-      "id": "evt_e9aaa8f4c1a68137",
+      "domain": "birminghamstar.com",
+      "id": "evt_1f160483b5a36e8a",
       "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian",
+        "kyiv"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Eurasia",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
+      "tone": null,
+      "url": "http://www.birminghamstar.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
+    },
+    {
+      "actors": [
+        "Sri Lanka"
+      ],
+      "domain": "srilankasource.com",
+      "id": "evt_845bf736eacb5b9c",
+      "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian",
+        "kyiv"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Eurasia",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Sri Lanka",
+      "tier": "medium",
+      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
+      "tone": null,
+      "url": "http://www.srilankasource.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "neworleanssun.com",
+      "id": "evt_27c34f184535c4ae",
+      "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian",
+        "kyiv"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Eurasia",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
+      "tone": null,
+      "url": "http://www.neworleanssun.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
+    },
+    {
+      "actors": [
+        "Mexico"
+      ],
+      "domain": "mexicostar.com",
+      "id": "evt_e87c3935b0e86552",
+      "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian",
+        "kyiv"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Eurasia",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Mexico",
+      "tier": "medium",
+      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
+      "tone": null,
+      "url": "http://www.mexicostar.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
+    },
+    {
+      "actors": [
+        "Austria"
+      ],
+      "domain": "news.at",
+      "id": "evt_fd08b12a861de3af",
+      "language": "German",
       "matched_regions": [
         "israel",
         "gaza"
@@ -347,96 +280,100 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Israel",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Austria",
       "tier": "medium",
-      "title": "UN housing rights experts urge world leaders to force Israel to let mobile homes into Gaza",
+      "title": "Fünf Tote bei neuen israelischen Angriffen im Gazastreifen",
       "tone": null,
-      "url": "https://www.middleeasteye.net/news/un-housing-experts-urge-world-leaders-force-israel-let-mobile-homes-gaza"
+      "url": "https://www.news.at/politik/funf-tote-bei-neuen-israelischen-angriffen-im-gazastreifen"
     },
     {
       "actors": [
-        "India"
+        "Colombia"
       ],
-      "domain": "indiagazette.com",
-      "id": "evt_2ba653c7de90e091",
-      "language": "English",
-      "matched_regions": [],
+      "domain": "elcolombiano.com",
+      "id": "evt_615eb3b4ac32c337",
+      "language": "Spanish",
+      "matched_regions": [
+        "iran"
+      ],
       "matched_themes": [
-        "clash",
-        "clashes"
+        "drone"
       ],
-      "region": "Global",
+      "region": "MENA",
       "score": 4.0,
       "score_breakdown": {
-        "region": 0.0,
-        "themes": 4.0,
+        "region": 2.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "India",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Colombia",
       "tier": "medium",
-      "title": "Three security personnel injured in clashes with Sheikh Hasina supporters in Bangladesh Gopalganj",
+      "title": "Retiran de su cargo en el Ejército al coronel Domínguez por polémicos contratos de drones militares",
       "tone": null,
-      "url": "http://www.indiagazette.com/news/279519243/three-security-personnel-injured-in-clashes-with-sheikh-hasina-supporters-in-bangladesh-gopalganj"
+      "url": "https://www.elcolombiano.com/inicio/por-que-retiraron-al-coronel-dominguez-por-contratos-de-drones-militares-NC45218335"
     },
     {
-      "actors": [],
-      "domain": "thenationalnews.com",
-      "id": "evt_b4419accd55e829c",
-      "language": "English",
+      "actors": [
+        "United States"
+      ],
+      "domain": "noticiassin.com",
+      "id": "evt_f3f3d457f72bdae3",
+      "language": "Spanish",
       "matched_regions": [
         "israel",
-        "lebanon"
+        "gaza"
       ],
       "matched_themes": [],
       "region": "MENA",
-      "score": 3.5,
+      "score": 4.0,
       "score_breakdown": {
-        "region": 3.5,
+        "region": 4.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "",
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
       "tier": "medium",
-      "title": "Macron calls for Israeli withdrawal from Lebanon and urges international support for army",
+      "title": "Trump recibe al primer ministro israelí con Irán y Gaza en la agenda",
       "tone": null,
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/22/macron-calls-for-israeli-withdrawal-from-lebanon-and-urges-international-support-for-army/"
+      "url": "https://noticiassin.com/mundo/2026/12/24/trump-recibe-al-primer-ministro-israeli-con-iran-y-gaza-en-la-agenda-2195273/"
     },
     {
       "actors": [
-        "Turkey"
+        "United States"
       ],
-      "domain": "aa.com.tr",
-      "id": "evt_afc468a4a52f0b39",
+      "domain": "wcvb.com",
+      "id": "evt_07e80500a72ac558",
       "language": "English",
       "matched_regions": [
-        "russia",
-        "yemen"
+        "china"
       ],
-      "matched_themes": [],
-      "region": "Eurasia",
+      "matched_themes": [
+        "truce"
+      ],
+      "region": "Asia-Pacífico",
       "score": 3.5,
       "score_breakdown": {
-        "region": 3.5,
-        "themes": 0.0,
+        "region": 2.0,
+        "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Turkey",
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
       "tier": "medium",
-      "title": "Russia calls for immediate halt to hostilities in Yemen",
+      "title": "Trump administration says the US , China have agreed to extend their trade truce",
       "tone": null,
-      "url": "https://aa.com.tr/en/middle-east/russia-calls-for-immediate-halt-to-hostilities-in-yemen/4167407"
+      "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538"
     },
     {
       "actors": [
-        "Turkey"
+        "Vietnam"
       ],
-      "domain": "aa.com.tr",
-      "id": "evt_6a4c235d1a968bb7",
-      "language": "English",
+      "domain": "baomoi.com",
+      "id": "evt_1238b14a5693ede4",
+      "language": "Vietnamese",
       "matched_regions": [
         "iran",
         "hormuz"
@@ -449,50 +386,158 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Turkey",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Vietnam",
       "tier": "medium",
-      "title": "Iran Revolutionary Guard reports explosions on 4 oil tankers near Strait of Hormuz",
+      "title": "Mỹ phong tỏa , Iran siết Hormuz : Ai đang kẹt trong cuộc đấu sức ở vùng Vịnh ?",
       "tone": null,
-      "url": "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-reports-explosions-on-4-oil-tankers-near-strait-of-hormuz/4167537"
+      "url": "https://baomoi.com/my-phong-toa-iran-siet-hormuz-ai-dang-ket-trong-cuoc-dau-suc-o-vung-vinh-c56833637.epi"
     },
     {
       "actors": [
-        "Azerbaijan"
+        "United States"
       ],
-      "domain": "news.az",
-      "id": "evt_0c976243ea611072",
+      "domain": "inquisitr.com",
+      "id": "evt_929a6187c76dba5e",
       "language": "English",
       "matched_regions": [
-        "yemen"
+        "china"
       ],
       "matched_themes": [
-        "fighting"
+        "truce"
       ],
-      "region": "MENA",
+      "region": "Asia-Pacífico",
       "score": 3.5,
       "score_breakdown": {
-        "region": 1.5,
-        "themes": 2.0,
+        "region": 2.0,
+        "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Azerbaijan",
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
       "tier": "medium",
-      "title": "Two hospitals damaged in Yemen as fighting disrupts medical care",
+      "title": "Trump extends China trade truce , holding down tariffs",
       "tone": null,
-      "url": "https://news.az/news/two-hospitals-damaged-in-yemen-as-fighting-disrupts-medical-care"
+      "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "polygon.com",
-      "id": "evt_ad3f6ddd3b8082bf",
+      "domain": "dailyadvance.com",
+      "id": "evt_c61971c09f22b309",
       "language": "English",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [
+        "truce"
+      ],
+      "region": "Asia-Pacífico",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+      "tone": null,
+      "url": "http://www.dailyadvance.com/news/national/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6/article_1b74bb4a-d729-5e52-a1aa-26051c962e0f.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wsbradio.com",
+      "id": "evt_b4b4bb357b433971",
+      "language": "English",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [
+        "truce"
+      ],
+      "region": "Asia-Pacífico",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "US and China agree to extend their trade truce for 6 months",
+      "tone": null,
+      "url": "https://www.wsbradio.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wdsu.com",
+      "id": "evt_ce3a1970d21aefd9",
+      "language": "English",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [
+        "truce"
+      ],
+      "region": "Asia-Pacífico",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Trump administration says the US , China have agreed to extend their trade truce",
+      "tone": null,
+      "url": "https://www.wdsu.com/article/us-china-tariff-truce-extended-until-2027/74785538"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "koat.com",
+      "id": "evt_482d877516f0e056",
+      "language": "English",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [
+        "truce"
+      ],
+      "region": "Asia-Pacífico",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Trump administration says the US , China have agreed to extend their trade truce",
+      "tone": null,
+      "url": "https://www.koat.com/article/us-china-tariff-truce-extended-until-2027/74785538"
+    },
+    {
+      "actors": [
+        "Brazil"
+      ],
+      "domain": "g1.globo.com",
+      "id": "evt_660d2ddc5372ddb4",
+      "language": "Portuguese",
       "matched_regions": [],
       "matched_themes": [
-        "war"
+        "bombard"
       ],
       "region": "Global",
       "score": 3.0,
@@ -501,73 +546,23 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "United States",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Brazil",
       "tier": "monitor",
-      "title": "Marvel Quietly Confirms the Fates of Avengers : Doomsday Heroes in Secret Wars",
+      "title": "Bombardeios russos na Ucrânia matam 14 antes de cessar - fogo",
       "tone": null,
-      "url": "https://www.polygon.com/avengers-secret-wars-doomsday-cast-returning-heroes-mcu-instagram-reveal/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "polygon.com",
-      "id": "evt_d3d4e6520180a813",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Avengers : Secret Wars Will Reportedly Debut Ryan Gosling MCU Hero",
-      "tone": null,
-      "url": "https://www.polygon.com/avengers-secret-wars-ryan-gosling-ghost-rider/"
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/23/bombardeios-russos-a-ucrania-matam-14-pessoas-horas-antes-do-comeco-da-pausa-no-conflito-acordada-pelos-dois-paises.ghtml"
     },
     {
       "actors": [
         "Germany"
       ],
-      "domain": "rundschau-online.de",
-      "id": "evt_55231edb0dec6a60",
+      "domain": "spiegel.de",
+      "id": "evt_a7c13f49b1d746a8",
       "language": "German",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Lego Star Wars Weihnachts - Set : Warum dieser berühmte Weltraum - Bösewicht jetzt ganz anders aussieht",
-      "tone": null,
-      "url": "https://www.rundschau-online.de:443/shoppingwelt/lego-star-wars-weihnachts-set-warum-dieser-beruehmte-weltraum-boesewicht-jetzt-ganz-anders-aussieht-23-1409271"
-    },
-    {
-      "actors": [
-        "Mexico"
-      ],
-      "domain": "elimparcial.com",
-      "id": "evt_b1608cff2fc1b62a",
-      "language": "Spanish",
       "matched_regions": [
         "china",
-        "cuba"
+        "united states"
       ],
       "matched_themes": [],
       "region": "Asia-Pacífico",
@@ -577,97 +572,45 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Mexico",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Germany",
       "tier": "monitor",
-      "title": "China desafía las amenazas de Trump contra Cuba mientras Estados Unidos realiza ejercicios militares en Guantánamo y aumenta la presión sobre la isla",
+      "title": "Zollstreit : united states pausieren Strafzölle gegen China für weitere sechs Monate",
       "tone": null,
-      "url": "https://www.elimparcial.com/mundo/2026/12/22/china-desafia-las-amenazas-de-trump-contra-cuba-mientras-estados-unidos-realiza-ejercicios-militares-en-guantanamo-y-aumenta-la-presion-sobre-la-isla/"
-    },
-    {
-      "actors": [
-        "Pakistan"
-      ],
-      "domain": "dailyk2.com",
-      "id": "evt_a9e5bb5feb7808b9",
-      "language": "English",
-      "matched_regions": [
-        "pakistan"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Asia del Sur",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Pakistan",
-      "tier": "monitor",
-      "title": "Pakistan Military Vows Accountability for Reko Diq Attack ,",
-      "tone": null,
-      "url": "https://dailyk2.com/pakistan-military-vows-accountability-for-reko-diq-attack-reaffirms-counterterrorism-resolve/"
-    },
-    {
-      "actors": [
-        "Somalia"
-      ],
-      "domain": "jowhar.com",
-      "id": "evt_74b108b8bf7109a7",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Somalia",
-      "tier": "monitor",
-      "title": "EU Slams US Chip Export Control Law , Warns of Trade Fallout - Jowhar News Leader",
-      "tone": null,
-      "url": "https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout/"
+      "url": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "collider.com",
-      "id": "evt_86d4aa28378cb4f1",
+      "domain": "kctv5.com",
+      "id": "evt_a16fcb5e701ff01e",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
-        "war"
+        "offensive"
       ],
       "region": "Global",
-      "score": 3.0,
+      "score": 2.5,
       "score_breakdown": {
         "region": 0.0,
-        "themes": 3.0,
+        "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
+      "seen_date": "20261224T011500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "The 7 Best War Action Movies of All Time , Ranked",
+      "title": "Offensive stars for Chiefs , 49ers each miss opening practice of week ahead of matchup",
       "tone": null,
-      "url": "https://collider.com/best-war-action-movies-all-time-ranked/"
+      "url": "https://www.kctv5.com/2026/12/24/offensive-stars-chiefs-49ers-each-miss-opening-practice-week-ahead-matchup/"
     },
     {
       "actors": [
-        "Romania"
+        "Mexico"
       ],
-      "domain": "ziare.com",
-      "id": "evt_9e6c611a26e4fc4c",
-      "language": "Romanian",
+      "domain": "sintesis.mx",
+      "id": "evt_827936aa481ea56c",
+      "language": "Spanish",
       "matched_regions": [],
       "matched_themes": [
         "conflict"
@@ -679,22 +622,47 @@
         "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Romania",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Mexico",
       "tier": "monitor",
-      "title": "Va fi războiul din Ucraina ultimul conflict purtat de oameni ? Cât de realistă este această perspectivă",
+      "title": "Gobierno acusa intervención de opositores en conflicto por agua en Nealtican",
       "tone": null,
-      "url": "https://ziare.com/razboi-ucraina/ultim-conflict-oameni-roboti-front-inteligenta-artificiala-2055165"
+      "url": "https://sintesis.mx/2026/12/23/gobierno-acusa-intervencion-de-opositores-en-conflicto-por-agua-en-nealtican/"
+    },
+    {
+      "actors": [
+        "Vietnam"
+      ],
+      "domain": "baomoi.com",
+      "id": "evt_c6d16ab3210999d6",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Vietnam",
+      "tier": "monitor",
+      "title": "IMF cảnh báo nợ công Ukraine không bền vững",
+      "tone": null,
+      "url": "https://baomoi.com/imf-canh-bao-no-cong-ukraine-khong-ben-vung-c56833570.epi"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "wjno.iheart.com",
-      "id": "evt_3c8e53cbebcd9499",
+      "domain": "inklingsnews.com",
+      "id": "evt_660481ca2c1cc7a3",
       "language": "English",
       "matched_regions": [
-        "iran"
+        "gaza"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -704,19 +672,19 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
+      "seen_date": "20261224T011500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Senate Committee Summons Hegseth For Iran Hearing",
+      "title": "CNN10 Gaza segment prompts districtwide review",
       "tone": null,
-      "url": "https://wjno.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/"
+      "url": "https://www.inklingsnews.com/news/2026/12/23/91345/"
     },
     {
       "actors": [
-        "Armenia"
+        "United States"
       ],
-      "domain": "nt.am",
-      "id": "evt_9e8975d50c7c9c20",
+      "domain": "1190kex.iheart.com",
+      "id": "evt_341f13e9e85380b9",
       "language": "English",
       "matched_regions": [
         "ukraine"
@@ -729,19 +697,144 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Armenia",
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Ukraine experience may be repeated in Armenia : Vahe Gasparyan",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
       "tone": null,
-      "url": "https://nt.am/en/news/365472/"
+      "url": "https://1190kex.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
     },
     {
       "actors": [
-        "Bolivia"
+        "United States"
       ],
-      "domain": "eju.tv",
-      "id": "evt_b66cbbd34ae0ff16",
+      "domain": "bignewsnetwork.com",
+      "id": "evt_2b4d421a6b7cd48e",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "clash"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Bills , Broncos clash on Christmas with AFC top seed at stake",
+      "tone": null,
+      "url": "http://www.bignewsnetwork.com/news/279521712/bills-broncos-clash-on-christmas-with-afc-top-seed-at-stake"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "zvw.de",
+      "id": "evt_2b91e6cb27d3b411",
+      "language": "German",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Trump : Handelsstreit - Pause mit China sechs Monate verlängert - Wirtschaft",
+      "tone": null,
+      "url": "https://www.zvw.de/mehr-nachrichten/wirtschaft/trump-handelsstreit-pause-mit-china-sechs-monate-verl%C3%A4ngert_arid-1154073"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wrko.iheart.com",
+      "id": "evt_8f4103c4a17423be",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "tone": null,
+      "url": "https://wrko.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "online-news.it",
+      "id": "evt_2baa1722191ed23f",
+      "language": "Italian",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Israele , Pizzaballa denuncia il clima di odio contro gli arabi : « Una deriva disumana che va fermata »",
+      "tone": null,
+      "url": "https://online-news.it/israele-pizzaballa-denuncia-il-clima-di-odio-contro-gli-arabi-una-deriva-disumana-che-va-fermata/"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "tagesspiegel.de",
+      "id": "evt_73f0228b727c8544",
+      "language": "German",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Um sechs Monate : Trump kündigt Verlängerung der Handelsstreit - Pause mit China an",
+      "tone": null,
+      "url": "https://www.tagesspiegel.de/wirtschaft/dpa-zollstreit-trump-handelsstreit-pause-mit-china-sechs-monate-verlangert-16450918.html"
+    },
+    {
+      "actors": [
+        "Chile"
+      ],
+      "domain": "df.cl",
+      "id": "evt_5403534e87794eb9",
       "language": "Spanish",
       "matched_regions": [
         "china"
@@ -754,19 +847,19 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Bolivia",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Chile",
       "tier": "monitor",
-      "title": "China , Rusia e Irán financian y protegen al régimen de Ortega en Nicaragua , según el Instituto George W . Bush",
+      "title": "Estados Unidos y China acuerdan extender por seis meses la tregua comercial",
       "tone": null,
-      "url": "https://eju.tv/2026/12/china-rusia-e-iran-financian-y-protegen-al-regimen-de-ortega-en-nicaragua-segun-el-instituto-george-w-bush/"
+      "url": "https://www.df.cl/internacional/ft/estados-unidos-y-china-acuerdan-extender-por-seis-meses-la-tregua-comercial"
     },
     {
       "actors": [
-        "Somalia"
+        "Israel"
       ],
-      "domain": "jowhar.com",
-      "id": "evt_840fb7008be3aab2",
+      "domain": "israelherald.com",
+      "id": "evt_915a368f5db80f2b",
       "language": "English",
       "matched_regions": [
         "israel"
@@ -779,20 +872,120 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Somalia",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Israel",
       "tier": "monitor",
-      "title": "Israel raids West Bank camp , dismantles unauthorized settler outpost - Jowhar News Leader",
+      "title": "Israeli defense chief seeks prosecution of Netanyahu",
       "tone": null,
-      "url": "https://jowhar.com/israel-raids-west-bank-camp-dismantles-unauthorized-settler-outpost/"
+      "url": "http://www.israelherald.com/news/279521689/israeli-defense-chief-seeks-prosecution-of-netanyahu"
     },
     {
       "actors": [
-        "India"
+        "Argentina"
       ],
-      "domain": "indiagazette.com",
-      "id": "evt_d9759de3437ffa19",
+      "domain": "infobae.com",
+      "id": "evt_dcb96c8b86b31396",
+      "language": "Spanish",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Argentina",
+      "tier": "monitor",
+      "title": "Israel y Reino Unido buscan recomponer su relación bilateral",
+      "tone": null,
+      "url": "https://www.infobae.com/america/mundo/2026/12/23/israel-y-el-reino-unido-buscan-recomponer-su-relacion-tras-la-crisis-por-los-asentamientos-en-cisjordania/"
+    },
+    {
+      "actors": [
+        "Australia"
+      ],
+      "domain": "outinperth.com",
+      "id": "evt_e212e3f9af5dc344",
       "language": "English",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Australia",
+      "tier": "monitor",
+      "title": "Spain confirms Eurovision 2027 boycott over Israel",
+      "tone": null,
+      "url": "https://www.outinperth.com/spain-pulls-out-of-eurovision-2027-over-israels-continued-participation/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "whyn.iheart.com",
+      "id": "evt_5c9861dec085c571",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "tone": null,
+      "url": "https://whyn.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+    },
+    {
+      "actors": [
+        "Australia"
+      ],
+      "domain": "illawarramercury.com.au",
+      "id": "evt_363b25b63da997a7",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Australia",
+      "tier": "monitor",
+      "title": "SpaceX slowed Starlink in Ukraine over unauthorised use",
+      "tone": null,
+      "url": "https://www.illawarramercury.com.au/story/9413900/spacex-slowed-starlink-in-ukraine-over-unauthorised-use/"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "rheinpfalz.de",
+      "id": "evt_669672285a549003",
+      "language": "German",
       "matched_regions": [
         "china"
       ],
@@ -804,19 +997,44 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "India",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Germany",
       "tier": "monitor",
-      "title": "Senate backs curbs on AI chip sales to China amid Nvidia scandal",
+      "title": "Trump : Handelsstreit - Pause mit China sechs Monate verlängert - Wirtschaft",
       "tone": null,
-      "url": "http://www.indiagazette.com/news/279517116/senate-backs-curbs-on-ai-chip-sales-to-china-amid-nvidia-scandal"
+      "url": "https://www.rheinpfalz.de/wirtschaft_artikel,-trump-handelsstreit-pause-mit-china-sechs-monate-verl%C3%A4ngert-_arid,5961287.html"
+    },
+    {
+      "actors": [
+        "Vietnam"
+      ],
+      "domain": "thanhnien.vn",
+      "id": "evt_b085261e195182f8",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Vietnam",
+      "tier": "monitor",
+      "title": "Tin quốc tế ngày 24 . 12 : ông Eisenkot nhất trí với ông Trump về lằn ranh đỏ Iran ?",
+      "tone": null,
+      "url": "https://thanhnien.vn/tin-quoc-te-ngay-2412-ong-eisenkot-nhat-tri-voi-ong-trump-ve-lan-ranh-do-iran-185261224064602507.htm"
     },
     {
       "actors": [
         "Germany"
       ],
-      "domain": "n-tv.de",
-      "id": "evt_9bbd74c25c143bd2",
+      "domain": "rheinpfalz.de",
+      "id": "evt_6fd30efcf28f39a6",
       "language": "German",
       "matched_regions": [
         "ukraine"
@@ -829,19 +1047,19 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
+      "seen_date": "20261224T011500Z",
       "source_country": "Germany",
       "tier": "monitor",
-      "title": "Ukraine - Krieg im Liveticker : +++ 18 : 45 Usbekistan stoppt Benzinexporte - Lieferungen aus Russland stocken wegen ukrainischer Angriffe +++",
+      "title": "SpaceX : Starlink - Tempolimit in Ukraine teilweise aufgehoben - Politik",
       "tone": null,
-      "url": "https://www.n-tv.de/politik/18-45-Usbekistan-stoppt-Benzinexporte-Lieferungen-aus-Russland-stocken-wegen-ukrainischer-Angriffe-id30859357.html"
+      "url": "https://www.rheinpfalz.de/politik_artikel,-spacex-starlink-tempolimit-in-ukraine-teilweise-aufgehoben-_arid,5961285.html"
     },
     {
       "actors": [
-        "Turkey"
+        "United States"
       ],
-      "domain": "aa.com.tr",
-      "id": "evt_1362c76928ff784d",
+      "domain": "newsradio1049.iheart.com",
+      "id": "evt_60b3d3a7d3d474b2",
       "language": "English",
       "matched_regions": [
         "ukraine"
@@ -854,148 +1072,248 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Turkey",
-      "tier": "monitor",
-      "title": "Italy to send 12 decommissoned Eurofighter jets to Ukraine : Report",
-      "tone": null,
-      "url": "https://aa.com.tr/en/europe/italy-to-send-12-decommissoned-eurofighter-jets-to-ukraine-report/4167694"
-    },
-    {
-      "actors": [
-        "Spain"
-      ],
-      "domain": "elconfidencial.com",
-      "id": "evt_2390b2c572d6fcea",
-      "language": "Spanish",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Spain",
-      "tier": "monitor",
-      "title": "China crea el can láser de la Estrella de la Muerte : 10 . 621 haces láser dirigidos contra un único punto",
-      "tone": null,
-      "url": "https://www.elconfidencial.com/tecnologia/novaceno/2026-12-22/china-laser-haces-10621-combinacion-coherente-nudt-estrella-de-la-muerte-armas-laser_4492439/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "mainemirror.com",
-      "id": "evt_7994c42ea2ce1d76",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
+      "seen_date": "20261224T011500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Senate backs curbs on AI chip sales to China amid Nvidia scandal",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
       "tone": null,
-      "url": "http://www.mainemirror.com/news/279517116/senate-backs-curbs-on-ai-chip-sales-to-china-amid-nvidia-scandal"
-    },
-    {
-      "actors": [
-        "Israel"
-      ],
-      "domain": "itongadol.com",
-      "id": "evt_3b17547ede5b7e6a",
-      "language": "Spanish",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Israel",
-      "tier": "monitor",
-      "title": "Condenan a un iraní a 14 años de prisión y posterior deportación de Dinamarca por un ataque contra la vivienda de una mujer judía",
-      "tone": null,
-      "url": "https://itongadol.com/antisemitismo/condenan-a-un-irani-a-14-anos-de-prision-y-posterior-deportacion-de-dinamarca-por-un-ataque-contra-la-vivienda-de-una-mujer-judia"
-    },
-    {
-      "actors": [
-        "Serbia"
-      ],
-      "domain": "alo.rs",
-      "id": "evt_43fed1dbf27c8b11",
-      "language": "Serbian",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Serbia",
-      "tier": "monitor",
-      "title": "Pentagon gomila snage nadomak Kube : Amerika može da prođe gore nego u Iranu",
-      "tone": null,
-      "url": "https://www.alo.rs/vesti/svet/17108985/pentagon-gomila-snage-nadomak-kube-amerika-moze-da-prodje-gore-nego-u-iranu.html"
+      "url": "https://newsradio1049.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "650keni.iheart.com",
-      "id": "evt_74050506e607465f",
+      "domain": "wccfradio.iheart.com",
+      "id": "evt_1534d08c2ba706f8",
       "language": "English",
       "matched_regions": [
-        "iran"
+        "ukraine"
       ],
       "matched_themes": [],
-      "region": "MENA",
+      "region": "Europa del Este",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
+      "seen_date": "20261224T011500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Senate Committee Summons Hegseth For Iran Hearing",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
       "tone": null,
-      "url": "https://650keni.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/"
+      "url": "https://wccfradio.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "newsweek.com",
-      "id": "evt_e61be514b0a1cf42",
+      "domain": "1450wkip.iheart.com",
+      "id": "evt_7ff3ec17a06e9011",
       "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions | NewsRadio 1450 / 1370 WKIP",
+      "tone": null,
+      "url": "https://1450wkip.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wwnc.iheart.com",
+      "id": "evt_4c85d44b94dd822e",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "tone": null,
+      "url": "https://wwnc.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "knst.iheart.com",
+      "id": "evt_f7750b6529cbe728",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "tone": null,
+      "url": "https://knst.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "powertalk1360.iheart.com",
+      "id": "evt_0793161664e9d724",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "tone": null,
+      "url": "https://powertalk1360.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wvoc.iheart.com",
+      "id": "evt_5dc6d77ab0cb5eaa",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "tone": null,
+      "url": "https://wvoc.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+    },
+    {
+      "actors": [
+        "Denmark"
+      ],
+      "domain": "kristeligt-dagblad.dk",
+      "id": "evt_7f6600dd704d1ed2",
+      "language": "Danish",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Denmark",
+      "tier": "monitor",
+      "title": "Trump forventer overholdelse af våbenhvile mellem Ukraine og Rusland",
+      "tone": null,
+      "url": "https://www.kristeligt-dagblad.dk/udland/trump-forventer-overholdelse-af-vaabenhvile-mellem-ukraine-og-rusland"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "bignewsnetwork.com",
+      "id": "evt_28c4a2a4c845949a",
+      "language": "English",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Israeli defense chief seeks prosecution of Netanyahu",
+      "tone": null,
+      "url": "http://www.bignewsnetwork.com/news/279521689/israeli-defense-chief-seeks-prosecution-of-netanyahu"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wtag.iheart.com",
+      "id": "evt_59d51de74ac897bb",
+      "language": "English",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "tone": null,
+      "url": "https://wtag.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+    },
+    {
+      "actors": [
+        "Belgium"
+      ],
+      "domain": "newsmonkey.be",
+      "id": "evt_ec1d17ab5fd986a5",
+      "language": "Dutch",
       "matched_regions": [],
       "matched_themes": [
-        "fighting"
+        "drone"
       ],
       "region": "Global",
       "score": 2.0,
@@ -1004,69 +1322,19 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "United States",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Belgium",
       "tier": "monitor",
-      "title": "Movements Fighting for Justice Must Learn to Be Strategic | Opinion",
+      "title": "Finland haalt verdachte drone uit eigen luchtruim na urenlange achtervolging",
       "tone": null,
-      "url": "https://www.newsweek.com/movements-fighting-justice-must-strategic-12850434"
-    },
-    {
-      "actors": [
-        "Turkey"
-      ],
-      "domain": "aa.com.tr",
-      "id": "evt_37e686a7b67b9d02",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Turkey",
-      "tier": "monitor",
-      "title": "Kremlin hopes for trilateral Ukraine talks after New Year holidays",
-      "tone": null,
-      "url": "https://aa.com.tr/en/russia-ukraine-war/kremlin-hopes-for-trilateral-ukraine-talks-after-new-year-holidays/4167695"
+      "url": "https://newsmonkey.be/finland-haalt-verdachte-drone-uit-eigen-luchtruim-na-urenlange-achtervolging/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "newser.com",
-      "id": "evt_f0dd18edff6dd932",
-      "language": "English",
-      "matched_regions": [
-        "russia"
-      ],
-      "matched_themes": [],
-      "region": "Eurasia",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Fugitive Pilot Now Hiding Out in Russia",
-      "tone": null,
-      "url": "https://www.newser.com/story/402112/fugitive-pilot-now-hiding-out-in-russia.html"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "kwhn.iheart.com",
-      "id": "evt_96a109914829d109",
+      "domain": "inquisitr.com",
+      "id": "evt_35453269e768399d",
       "language": "English",
       "matched_regions": [
         "iran"
@@ -1079,22 +1347,22 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
+      "seen_date": "20261224T011500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Senate Committee Summons Hegseth For Iran Hearing",
+      "title": "BBC appeals to UN over Iran  military target  threat",
       "tone": null,
-      "url": "https://kwhn.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/"
+      "url": "https://www.inquisitr.com/bbc-un-appeal-iran-military-target/"
     },
     {
       "actors": [
-        "Ghana"
+        "Azerbaijan"
       ],
-      "domain": "thestatesmanonline.com",
-      "id": "evt_2f848cea3e59bf72",
-      "language": "English",
+      "domain": "musavat.com",
+      "id": "evt_e636078ce7dea4ca",
+      "language": "Azerbaijani",
       "matched_regions": [
-        "niger"
+        "mali"
       ],
       "matched_themes": [],
       "region": "Sahel",
@@ -1104,20 +1372,70 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Ghana",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Azerbaijan",
       "tier": "monitor",
-      "title": "Nigeria closes border crossings after 13 , 000 Mahamid Arabs arrive – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+      "title": "İranla müharibə planı , milyarder qadın və 77 akrlıq malikanə – Taker Karlsondan sensasion iddialar",
       "tone": null,
-      "url": "https://thestatesmanonline.com/nigeria-closes-border-crossings-after-13000-mahamid-arabs-arrive/"
+      "url": "https://musavat.com/news/iranla-muharibe-plani-milyarder-qadin-ve-77-akrliq-malikane-taker-karlsondan-sensasion-iddialar_1314998.html"
     },
     {
       "actors": [
-        "Portugal"
+        "Bahamas"
       ],
-      "domain": "pcguia.pt",
-      "id": "evt_aee24b7a102f1162",
-      "language": "Portuguese",
+      "domain": "bahamaspress.com",
+      "id": "evt_e773cd0a267cc11d",
+      "language": "English",
+      "matched_regions": [
+        "hamas"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Bahamas",
+      "tier": "monitor",
+      "title": "FRIENDSHIP between America and The Bahamas remains strong !",
+      "tone": null,
+      "url": "https://www.bahamaspress.com/friendship-between-america-and-the-bahamas-remains-strong/"
+    },
+    {
+      "actors": [
+        "Argentina"
+      ],
+      "domain": "infobae.com",
+      "id": "evt_7876911b2cbef482",
+      "language": "Spanish",
+      "matched_regions": [
+        "hezbollah"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261224T011500Z",
+      "source_country": "Argentina",
+      "tier": "monitor",
+      "title": "Simpatizantes de Hezbollah bloquearon Beirut más de seis horas contra el desarme",
+      "tone": null,
+      "url": "https://www.infobae.com/america/mundo/2026/12/23/simpatizantes-de-hezbollah-bloquearon-beirut-durante-mas-de-seis-horas-en-rechazo-al-desarme-del-grupo/"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "ilmessaggero.it",
+      "id": "evt_e08e7798f834552e",
+      "language": "Italian",
       "matched_regions": [
         "nato"
       ],
@@ -1129,62 +1447,37 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Portugal",
+      "seen_date": "20261224T011500Z",
+      "source_country": "Italy",
       "tier": "monitor",
-      "title": "Compelar : tecnologia portuguesa que ajuda países aliados a coordenar a logística sem partilhar todos os dados entra no acelerador da NATO",
+      "title": "Uccide moglie e figlia , era indagato per maltrattamenti . Il caso Fatiha El Haouzi e il Codice rosso : cosa non ha funzionato",
       "tone": null,
-      "url": "https://www.pcguia.pt/2026/12/compelar-tecnologia-portuguesa-que-ajuda-paises-aliados-a-coordenar-a-logistica-sem-partilhar-todos-os-dados-entra-no-acelerador-da-nato/"
+      "url": "https://www.ilmessaggero.it/italia/fatiha_el_haouiz_codice_rosso_perche_non_ha_funzionato-9969415.html"
     },
     {
       "actors": [
-        "Israel"
+        "United States"
       ],
-      "domain": "middleeasteye.net",
-      "id": "evt_16a5b6bc140659ba",
+      "domain": "reason.com",
+      "id": "evt_514a1e92402bdc66",
       "language": "English",
       "matched_regions": [
-        "yemen"
+        "mali"
       ],
       "matched_themes": [],
-      "region": "MENA",
+      "region": "Sahel",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Israel",
+      "seen_date": "20261224T011500Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Oman threatens to deport former Guantanamo Bay detainees to Yemen",
+      "title": "Trump is trying to deport Somali refugees for a problem his administration created",
       "tone": null,
-      "url": "https://www.middleeasteye.net/news/oman-threatens-deport-former-guantanamo-bay-detainees-yemen"
-    },
-    {
-      "actors": [
-        "Israel"
-      ],
-      "domain": "middleeasteye.net",
-      "id": "evt_d0e51f377be35d08",
-      "language": "English",
-      "matched_regions": [
-        "palestin"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261222T181500Z",
-      "source_country": "Israel",
-      "tier": "monitor",
-      "title": "Who are the Palestinian Christians , and why are settlers targeting them in the West Bank ?",
-      "tone": null,
-      "url": "https://www.middleeasteye.net/explainers/palestinian-christians-settlers-west-bank-gaza-israel"
+      "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/"
     }
   ],
   "filters": {
@@ -1198,13 +1491,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-23T13:45:36Z",
+  "generated_at": "2026-12-24T13:51:16Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 7,
-    "medium": 11,
-    "monitor": 28
+    "high": 3,
+    "medium": 16,
+    "monitor": 38
   },
-  "total_events": 46
+  "total_events": 57
 }
