@@ -4,66 +4,8 @@
       "actors": [
         "United States"
       ],
-      "domain": "dailyadvance.com",
-      "id": "evt_e216166f32725801",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [
-        "war",
-        "warfare",
-        "drone"
-      ],
-      "region": "Europa del Este",
-      "score": 8.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 6.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "high",
-      "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-      "tone": null,
-      "url": "http://www.dailyadvance.com/news/national/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article_0a98130b-5d3e-5ce7-a39c-f56d0796bd03.html"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wsbradio.com",
-      "id": "evt_8ed89d718f154f94",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [
-        "war",
-        "warfare",
-        "drone"
-      ],
-      "region": "Europa del Este",
-      "score": 8.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 6.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "high",
-      "title": "SpaceX says drone warfare use behind restrictions in Ukraine",
-      "tone": null,
-      "url": "https://www.wsbradio.com/news/politics/spacex-says/AHM7CPWYLY4FRPGPWREMTLRRGU/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "kfgo.com",
-      "id": "evt_d45d8886ac3e0d70",
+      "domain": "wisn.com",
+      "id": "evt_f7a443275a602070",
       "language": "English",
       "matched_regions": [
         "ukraine",
@@ -71,308 +13,223 @@
         "russian"
       ],
       "matched_themes": [
-        "drone"
+        "truce",
+        "missile"
       ],
       "region": "Europa del Este",
-      "score": 6.0,
+      "score": 8.0,
       "score_breakdown": {
         "region": 4.0,
-        "themes": 2.0,
+        "themes": 4.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "United States",
       "tier": "high",
-      "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
+      "title": "Russian missiles pummel Ukraine as Christmas truce ends",
       "tone": null,
-      "url": "https://kfgo.com/2026/12/23/ukraine-premieres-christmas-eve-ballet-at-theater-hit-by-russian-drone/"
-    },
-    {
-      "actors": [
-        "Philippines"
-      ],
-      "domain": "philippinetimes.com",
-      "id": "evt_c6121604b923defa",
-      "language": "English",
-      "matched_regions": [
-        "russia",
-        "russian",
-        "kyiv"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Eurasia",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Philippines",
-      "tier": "medium",
-      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
-      "tone": null,
-      "url": "http://www.philippinetimes.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
+      "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "albuquerqueexpress.com",
-      "id": "evt_c06386c579c46c28",
+      "domain": "kcci.com",
+      "id": "evt_b0481f2fa11fa590",
       "language": "English",
       "matched_regions": [
+        "ukraine",
         "russia",
-        "russian",
-        "kyiv"
+        "russian"
       ],
       "matched_themes": [
-        "attack"
+        "truce",
+        "missile"
       ],
-      "region": "Eurasia",
-      "score": 5.5,
+      "region": "Europa del Este",
+      "score": 8.0,
       "score_breakdown": {
         "region": 4.0,
-        "themes": 1.5,
+        "themes": 4.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "United States",
-      "tier": "medium",
-      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
+      "tier": "high",
+      "title": "Russian missiles pummel Ukraine as Christmas truce ends",
       "tone": null,
-      "url": "http://www.albuquerqueexpress.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
+      "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "birminghamstar.com",
-      "id": "evt_1f160483b5a36e8a",
+      "domain": "redstate.com",
+      "id": "evt_6d435afd0edc7a96",
       "language": "English",
       "matched_regions": [
-        "russia",
-        "russian",
-        "kyiv"
+        "cuba"
       ],
       "matched_themes": [
-        "attack"
+        "war",
+        "invasion"
       ],
-      "region": "Eurasia",
-      "score": 5.5,
+      "region": "América Latina",
+      "score": 7.0,
       "score_breakdown": {
-        "region": 4.0,
-        "themes": 1.5,
+        "region": 1.0,
+        "themes": 6.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "United States",
-      "tier": "medium",
-      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
+      "tier": "high",
+      "title": "Is a Cuba Invasion Imminent ? New Warship Sighting Hints Something Big Is Going Down .",
       "tone": null,
-      "url": "http://www.birminghamstar.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
+      "url": "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891"
     },
     {
       "actors": [
-        "Sri Lanka"
+        "Kyrgyzstan"
       ],
-      "domain": "srilankasource.com",
-      "id": "evt_845bf736eacb5b9c",
+      "domain": "akipress.com",
+      "id": "evt_9176f093426e14ab",
       "language": "English",
       "matched_regions": [
-        "russia",
-        "russian",
-        "kyiv"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Eurasia",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Sri Lanka",
-      "tier": "medium",
-      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
-      "tone": null,
-      "url": "http://www.srilankasource.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "neworleanssun.com",
-      "id": "evt_27c34f184535c4ae",
-      "language": "English",
-      "matched_regions": [
-        "russia",
-        "russian",
-        "kyiv"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Eurasia",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
-      "tone": null,
-      "url": "http://www.neworleanssun.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
-    },
-    {
-      "actors": [
-        "Mexico"
-      ],
-      "domain": "mexicostar.com",
-      "id": "evt_e87c3935b0e86552",
-      "language": "English",
-      "matched_regions": [
-        "russia",
-        "russian",
-        "kyiv"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Eurasia",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Mexico",
-      "tier": "medium",
-      "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
-      "tone": null,
-      "url": "http://www.mexicostar.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks"
-    },
-    {
-      "actors": [
-        "Austria"
-      ],
-      "domain": "news.at",
-      "id": "evt_fd08b12a861de3af",
-      "language": "German",
-      "matched_regions": [
-        "israel",
-        "gaza"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Austria",
-      "tier": "medium",
-      "title": "Fünf Tote bei neuen israelischen Angriffen im Gazastreifen",
-      "tone": null,
-      "url": "https://www.news.at/politik/funf-tote-bei-neuen-israelischen-angriffen-im-gazastreifen"
-    },
-    {
-      "actors": [
-        "Colombia"
-      ],
-      "domain": "elcolombiano.com",
-      "id": "evt_615eb3b4ac32c337",
-      "language": "Spanish",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [
-        "drone"
-      ],
-      "region": "MENA",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Colombia",
-      "tier": "medium",
-      "title": "Retiran de su cargo en el Ejército al coronel Domínguez por polémicos contratos de drones militares",
-      "tone": null,
-      "url": "https://www.elcolombiano.com/inicio/por-que-retiraron-al-coronel-dominguez-por-contratos-de-drones-militares-NC45218335"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "noticiassin.com",
-      "id": "evt_f3f3d457f72bdae3",
-      "language": "Spanish",
-      "matched_regions": [
-        "israel",
-        "gaza"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Trump recibe al primer ministro israelí con Irán y Gaza en la agenda",
-      "tone": null,
-      "url": "https://noticiassin.com/mundo/2026/12/24/trump-recibe-al-primer-ministro-israeli-con-iran-y-gaza-en-la-agenda-2195273/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wcvb.com",
-      "id": "evt_07e80500a72ac558",
-      "language": "English",
-      "matched_regions": [
-        "china"
+        "ukraine",
+        "russia"
       ],
       "matched_themes": [
         "truce"
       ],
-      "region": "Asia-Pacífico",
-      "score": 3.5,
+      "region": "Europa del Este",
+      "score": 5.5,
       "score_breakdown": {
-        "region": 2.0,
+        "region": 4.0,
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
+      "source_country": "Kyrgyzstan",
+      "tier": "medium",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "tone": null,
+      "url": "https://akipress.com/news:938729:Russia_and_Ukraine_Christmas_truce_holds_but_Kremlin_resists_calls_to_extend_it/"
+    },
+    {
+      "actors": [
+        "Ghana"
+      ],
+      "domain": "ghanamma.com",
+      "id": "evt_802d99b700ad54b1",
+      "language": "English",
+      "matched_regions": [
+        "ukraine",
+        "gaza",
+        "sudan"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
+      "source_country": "Ghana",
+      "tier": "medium",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine , Gaza and Sudan in Christmas message – Ghanamma . com",
+      "tone": null,
+      "url": "https://www.ghanamma.com/2026/12/26/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message-36/"
+    },
+    {
+      "actors": [
+        "Ghana"
+      ],
+      "domain": "ghanamma.com",
+      "id": "evt_9ccda14bcd511992",
+      "language": "English",
+      "matched_regions": [
+        "sudan",
+        "ethiopia"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Cuerno de África",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 2.5,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
+      "source_country": "Ghana",
+      "tier": "medium",
+      "title": "Three dead as Sudan army says RSF attacked from Ethiopia – Ghanamma . com",
+      "tone": null,
+      "url": "https://www.ghanamma.com/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia-15/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "newsweek.com",
+      "id": "evt_9f3cffd6e1d3102a",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "América Latina",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
       "source_country": "United States",
       "tier": "medium",
-      "title": "Trump administration says the US , China have agreed to extend their trade truce",
+      "title": "US Warship Spotted Off Cuba as Trinidad and Tobago Pulls Diplomats",
       "tone": null,
-      "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538"
+      "url": "https://www.newsweek.com/us-warship-spotted-off-cuba-as-trinidad-and-tobago-pulls-diplomats-12874746"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "kcci.com",
+      "id": "evt_903f63777a70ac47",
+      "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian"
+      ],
+      "matched_themes": [],
+      "region": "Eurasia",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "tone": null,
+      "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019"
     },
     {
       "actors": [
         "Vietnam"
       ],
       "domain": "baomoi.com",
-      "id": "evt_1238b14a5693ede4",
+      "id": "evt_ae3f258a448a1df4",
       "language": "Vietnamese",
       "matched_regions": [
         "iran",
@@ -386,158 +243,99 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "Vietnam",
       "tier": "medium",
-      "title": "Mỹ phong tỏa , Iran siết Hormuz : Ai đang kẹt trong cuộc đấu sức ở vùng Vịnh ?",
+      "title": "Iran tạo điều kiện đặc biệt cho tàu Trung Quốc qua Eo biển Hormuz",
       "tone": null,
-      "url": "https://baomoi.com/my-phong-toa-iran-siet-hormuz-ai-dang-ket-trong-cuoc-dau-suc-o-vung-vinh-c56833637.epi"
+      "url": "https://baomoi.com/iran-tao-dieu-kien-dac-biet-cho-tau-trung-quoc-qua-eo-bien-hormuz-c56853583.epi"
     },
     {
       "actors": [
-        "United States"
+        "Afghanistan"
       ],
-      "domain": "inquisitr.com",
-      "id": "evt_929a6187c76dba5e",
+      "domain": "khaama.com",
+      "id": "evt_94191b4ca3e5c7ac",
       "language": "English",
       "matched_regions": [
-        "china"
+        "israel",
+        "hamas"
       ],
-      "matched_themes": [
-        "truce"
-      ],
-      "region": "Asia-Pacífico",
+      "matched_themes": [],
+      "region": "MENA",
       "score": 3.5,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
+        "region": 3.5,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
+      "seen_date": "20261226T063000Z",
+      "source_country": "Afghanistan",
       "tier": "medium",
-      "title": "Trump extends China trade truce , holding down tariffs",
+      "title": "Israel Sets April 15 Deadline for Hamas to Disarm",
       "tone": null,
-      "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/"
+      "url": "https://www.khaama.com/israel-april-15-deadline-hamas-disarmament/"
     },
     {
       "actors": [
-        "United States"
+        "Vietnam"
       ],
-      "domain": "dailyadvance.com",
-      "id": "evt_c61971c09f22b309",
+      "domain": "baotintuc.vn",
+      "id": "evt_daf193cb3e2d4ec9",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "israel",
+        "hamas"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
+      "source_country": "Vietnam",
+      "tier": "medium",
+      "title": "Xung đột Hamas - Israel : Israel đặt thời hạn giải giáp Hamas , cảnh báo nối lại hoạt động quân sự",
+      "tone": null,
+      "url": "https://baotintuc.vn/israel-dat-thoi-han-giai-giap-hamas-canh-bao-noi-lai-hoat-dong-quan-su-post1414172.html"
+    },
+    {
+      "actors": [
+        "Ghana"
+      ],
+      "domain": "ghanamma.com",
+      "id": "evt_4c5109480759c447",
       "language": "English",
       "matched_regions": [
-        "china"
+        "russia",
+        "russian"
       ],
-      "matched_themes": [
-        "truce"
-      ],
-      "region": "Asia-Pacífico",
+      "matched_themes": [],
+      "region": "Eurasia",
       "score": 3.5,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
+        "region": 3.5,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
+      "seen_date": "20261226T063000Z",
+      "source_country": "Ghana",
       "tier": "medium",
-      "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+      "title": "Finland summons Russian ambassador after  serious and exceptional  violation of country airspace – Ghanamma . com",
       "tone": null,
-      "url": "http://www.dailyadvance.com/news/national/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6/article_1b74bb4a-d729-5e52-a1aa-26051c962e0f.html"
+      "url": "https://www.ghanamma.com/2026/12/26/finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-countrys-airspace-7/"
     },
     {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wsbradio.com",
-      "id": "evt_b4b4bb357b433971",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [
-        "truce"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "US and China agree to extend their trade truce for 6 months",
-      "tone": null,
-      "url": "https://www.wsbradio.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wdsu.com",
-      "id": "evt_ce3a1970d21aefd9",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [
-        "truce"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Trump administration says the US , China have agreed to extend their trade truce",
-      "tone": null,
-      "url": "https://www.wdsu.com/article/us-china-tariff-truce-extended-until-2027/74785538"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "koat.com",
-      "id": "evt_482d877516f0e056",
-      "language": "English",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [
-        "truce"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Trump administration says the US , China have agreed to extend their trade truce",
-      "tone": null,
-      "url": "https://www.koat.com/article/us-china-tariff-truce-extended-until-2027/74785538"
-    },
-    {
-      "actors": [
-        "Brazil"
-      ],
-      "domain": "g1.globo.com",
-      "id": "evt_660d2ddc5372ddb4",
-      "language": "Portuguese",
+      "actors": [],
+      "domain": "mz.de",
+      "id": "evt_593b07665749ffab",
+      "language": "German",
       "matched_regions": [],
       "matched_themes": [
-        "bombard"
+        "war"
       ],
       "region": "Global",
       "score": 3.0,
@@ -546,70 +344,69 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Brazil",
+      "seen_date": "20261226T063000Z",
+      "source_country": "",
       "tier": "monitor",
-      "title": "Bombardeios russos na Ucrânia matam 14 antes de cessar - fogo",
+      "title": "Wirtschaftspolitik : DGB - Chefin warnt vor chinesischen Dumpingprodukten",
       "tone": null,
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/23/bombardeios-russos-a-ucrania-matam-14-pessoas-horas-antes-do-comeco-da-pausa-no-conflito-acordada-pelos-dois-paises.ghtml"
+      "url": "https://www.mz.de/deutschland-und-welt/deutschland/dgb-chefin-warnt-vor-chinesischen-dumpingprodukten-4379786"
     },
     {
       "actors": [
         "Germany"
       ],
-      "domain": "spiegel.de",
-      "id": "evt_a7c13f49b1d746a8",
+      "domain": "rnz.de",
+      "id": "evt_5fc9efdeca80084d",
       "language": "German",
-      "matched_regions": [
-        "china",
-        "united states"
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
       ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "Global",
       "score": 3.0,
       "score_breakdown": {
-        "region": 3.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "Germany",
       "tier": "monitor",
-      "title": "Zollstreit : united states pausieren Strafzölle gegen China für weitere sechs Monate",
+      "title": "Wirtschaftspolitik : DGB - Chefin warnt vor chinesischen Dumpingprodukten",
       "tone": null,
-      "url": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680"
+      "url": "https://www.rnz.de/politik/nachrichten_artikel,-Wirtschaftspolitik-DGB-Chefin-warnt-vor-chinesischen-Dumpingprodukten-_arid,2519308.html"
     },
     {
       "actors": [
-        "United States"
+        "India"
       ],
-      "domain": "kctv5.com",
-      "id": "evt_a16fcb5e701ff01e",
+      "domain": "moneycontrol.com",
+      "id": "evt_4bef9401143cf553",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
-        "offensive"
+        "war"
       ],
       "region": "Global",
-      "score": 2.5,
+      "score": 3.0,
       "score_breakdown": {
         "region": 0.0,
-        "themes": 2.5,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
+      "seen_date": "20261226T063000Z",
+      "source_country": "India",
       "tier": "monitor",
-      "title": "Offensive stars for Chiefs , 49ers each miss opening practice of week ahead of matchup",
+      "title": "Rajasthan govt websites down : CM Office , Finance Dept portals hit amid suspected ransomware threat",
       "tone": null,
-      "url": "https://www.kctv5.com/2026/12/24/offensive-stars-chiefs-49ers-each-miss-opening-practice-week-ahead-matchup/"
+      "url": "https://www.moneycontrol.com/city/rajasthan-govt-websites-down-cm-office-finance-dept-portals-hit-amid-suspected-ransomware-threat-article-14111566.html"
     },
     {
       "actors": [
-        "Mexico"
+        "Spain"
       ],
-      "domain": "sintesis.mx",
-      "id": "evt_827936aa481ea56c",
+      "domain": "elperiodico.cat",
+      "id": "evt_9d77de33870a9a6f",
       "language": "Spanish",
       "matched_regions": [],
       "matched_themes": [
@@ -622,394 +419,44 @@
         "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Mexico",
+      "seen_date": "20261226T063000Z",
+      "source_country": "Spain",
       "tier": "monitor",
-      "title": "Gobierno acusa intervención de opositores en conflicto por agua en Nealtican",
+      "title": "Guerra Ucraïna - Rússia , EN DIRECTE | Última hora del conflicte i les negociacions",
       "tone": null,
-      "url": "https://sintesis.mx/2026/12/23/gobierno-acusa-intervencion-de-opositores-en-conflicto-por-agua-en-nealtican/"
+      "url": "https://www.elperiodico.cat/internacional/20261226/guerra-ucraina-russia-ultima-hora-en-126605559"
+    },
+    {
+      "actors": [
+        "France"
+      ],
+      "domain": "bfmtv.com",
+      "id": "evt_6243d4d35519b769",
+      "language": "French",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
+      "source_country": "France",
+      "tier": "monitor",
+      "title": "Guerre en Ukraine : la Russie frappe Kiev dès la fin de la trêve de Noël",
+      "tone": null,
+      "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-russie-frappe-kiev-des-la-fin-de-la-treve-de-noel_AD-202612260022.html"
     },
     {
       "actors": [
         "Vietnam"
       ],
-      "domain": "baomoi.com",
-      "id": "evt_c6d16ab3210999d6",
-      "language": "Vietnamese",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Vietnam",
-      "tier": "monitor",
-      "title": "IMF cảnh báo nợ công Ukraine không bền vững",
-      "tone": null,
-      "url": "https://baomoi.com/imf-canh-bao-no-cong-ukraine-khong-ben-vung-c56833570.epi"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "inklingsnews.com",
-      "id": "evt_660481ca2c1cc7a3",
-      "language": "English",
-      "matched_regions": [
-        "gaza"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "CNN10 Gaza segment prompts districtwide review",
-      "tone": null,
-      "url": "https://www.inklingsnews.com/news/2026/12/23/91345/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "1190kex.iheart.com",
-      "id": "evt_341f13e9e85380b9",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-      "tone": null,
-      "url": "https://1190kex.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "bignewsnetwork.com",
-      "id": "evt_2b4d421a6b7cd48e",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "clash"
-      ],
-      "region": "Global",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Bills , Broncos clash on Christmas with AFC top seed at stake",
-      "tone": null,
-      "url": "http://www.bignewsnetwork.com/news/279521712/bills-broncos-clash-on-christmas-with-afc-top-seed-at-stake"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "zvw.de",
-      "id": "evt_2b91e6cb27d3b411",
-      "language": "German",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Trump : Handelsstreit - Pause mit China sechs Monate verlängert - Wirtschaft",
-      "tone": null,
-      "url": "https://www.zvw.de/mehr-nachrichten/wirtschaft/trump-handelsstreit-pause-mit-china-sechs-monate-verl%C3%A4ngert_arid-1154073"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wrko.iheart.com",
-      "id": "evt_8f4103c4a17423be",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-      "tone": null,
-      "url": "https://wrko.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
-    },
-    {
-      "actors": [
-        "Italy"
-      ],
-      "domain": "online-news.it",
-      "id": "evt_2baa1722191ed23f",
-      "language": "Italian",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Italy",
-      "tier": "monitor",
-      "title": "Israele , Pizzaballa denuncia il clima di odio contro gli arabi : « Una deriva disumana che va fermata »",
-      "tone": null,
-      "url": "https://online-news.it/israele-pizzaballa-denuncia-il-clima-di-odio-contro-gli-arabi-una-deriva-disumana-che-va-fermata/"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "tagesspiegel.de",
-      "id": "evt_73f0228b727c8544",
-      "language": "German",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Um sechs Monate : Trump kündigt Verlängerung der Handelsstreit - Pause mit China an",
-      "tone": null,
-      "url": "https://www.tagesspiegel.de/wirtschaft/dpa-zollstreit-trump-handelsstreit-pause-mit-china-sechs-monate-verlangert-16450918.html"
-    },
-    {
-      "actors": [
-        "Chile"
-      ],
-      "domain": "df.cl",
-      "id": "evt_5403534e87794eb9",
-      "language": "Spanish",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Chile",
-      "tier": "monitor",
-      "title": "Estados Unidos y China acuerdan extender por seis meses la tregua comercial",
-      "tone": null,
-      "url": "https://www.df.cl/internacional/ft/estados-unidos-y-china-acuerdan-extender-por-seis-meses-la-tregua-comercial"
-    },
-    {
-      "actors": [
-        "Israel"
-      ],
-      "domain": "israelherald.com",
-      "id": "evt_915a368f5db80f2b",
-      "language": "English",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Israel",
-      "tier": "monitor",
-      "title": "Israeli defense chief seeks prosecution of Netanyahu",
-      "tone": null,
-      "url": "http://www.israelherald.com/news/279521689/israeli-defense-chief-seeks-prosecution-of-netanyahu"
-    },
-    {
-      "actors": [
-        "Argentina"
-      ],
-      "domain": "infobae.com",
-      "id": "evt_dcb96c8b86b31396",
-      "language": "Spanish",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Argentina",
-      "tier": "monitor",
-      "title": "Israel y Reino Unido buscan recomponer su relación bilateral",
-      "tone": null,
-      "url": "https://www.infobae.com/america/mundo/2026/12/23/israel-y-el-reino-unido-buscan-recomponer-su-relacion-tras-la-crisis-por-los-asentamientos-en-cisjordania/"
-    },
-    {
-      "actors": [
-        "Australia"
-      ],
-      "domain": "outinperth.com",
-      "id": "evt_e212e3f9af5dc344",
-      "language": "English",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Australia",
-      "tier": "monitor",
-      "title": "Spain confirms Eurovision 2027 boycott over Israel",
-      "tone": null,
-      "url": "https://www.outinperth.com/spain-pulls-out-of-eurovision-2027-over-israels-continued-participation/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "whyn.iheart.com",
-      "id": "evt_5c9861dec085c571",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-      "tone": null,
-      "url": "https://whyn.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
-    },
-    {
-      "actors": [
-        "Australia"
-      ],
-      "domain": "illawarramercury.com.au",
-      "id": "evt_363b25b63da997a7",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Australia",
-      "tier": "monitor",
-      "title": "SpaceX slowed Starlink in Ukraine over unauthorised use",
-      "tone": null,
-      "url": "https://www.illawarramercury.com.au/story/9413900/spacex-slowed-starlink-in-ukraine-over-unauthorised-use/"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "rheinpfalz.de",
-      "id": "evt_669672285a549003",
-      "language": "German",
-      "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "Trump : Handelsstreit - Pause mit China sechs Monate verlängert - Wirtschaft",
-      "tone": null,
-      "url": "https://www.rheinpfalz.de/wirtschaft_artikel,-trump-handelsstreit-pause-mit-china-sechs-monate-verl%C3%A4ngert-_arid,5961287.html"
-    },
-    {
-      "actors": [
-        "Vietnam"
-      ],
-      "domain": "thanhnien.vn",
-      "id": "evt_b085261e195182f8",
+      "domain": "baotintuc.vn",
+      "id": "evt_7a49d60a4432fd25",
       "language": "Vietnamese",
       "matched_regions": [
         "iran"
@@ -1022,19 +469,67 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "Vietnam",
       "tier": "monitor",
-      "title": "Tin quốc tế ngày 24 . 12 : ông Eisenkot nhất trí với ông Trump về lằn ranh đỏ Iran ?",
+      "title": "Xung đột tại Trung Đông : Iran thúc đẩy hợp tác khu vực , tăng cường năng lực quân sự",
       "tone": null,
-      "url": "https://thanhnien.vn/tin-quoc-te-ngay-2412-ong-eisenkot-nhat-tri-voi-ong-trump-ve-lan-ranh-do-iran-185261224064602507.htm"
+      "url": "https://baotintuc.vn/iran-thuc-day-hop-tac-khu-vuc-tang-cuong-nang-luc-quan-su-post1414176.html"
     },
     {
       "actors": [
-        "Germany"
+        "Thailand"
       ],
-      "domain": "rheinpfalz.de",
-      "id": "evt_6fd30efcf28f39a6",
+      "domain": "bangkokpost.com",
+      "id": "evt_220bab54a8611c9c",
+      "language": "English",
+      "matched_regions": [
+        "china"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
+      "source_country": "Thailand",
+      "tier": "monitor",
+      "title": "Bangkok Post - China , Thailand and Cambodia to discuss path to peace",
+      "tone": null,
+      "url": "https://www.bangkokpost.com/thailand/general/3378826/china-thailand-and-cambodia-to-discuss-path-to-peace"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "tg24.sky.it",
+      "id": "evt_8f70a922fd6d0cd6",
+      "language": "Italian",
+      "matched_regions": [
+        "russia"
+      ],
+      "matched_themes": [],
+      "region": "Eurasia",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Guerra Ucraina Russia , le ultime news di oggi 26 dicembre . DIRETTA",
+      "tone": null,
+      "url": "https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta"
+    },
+    {
+      "actors": [],
+      "domain": "mz.de",
+      "id": "evt_4b50ea5a541038a4",
       "language": "German",
       "matched_regions": [
         "ukraine"
@@ -1047,437 +542,187 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "Die Lage im Überblick : Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
+      "tone": null,
+      "url": "https://www.mz.de/deutschland-und-welt/politik/neue-angriffe-in-der-ukraine-kurz-nach-ende-der-waffenruhe-4379763"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "az-online.de",
+      "id": "evt_8c6cac34cdd504a3",
+      "language": "German",
+      "matched_regions": [
+        "ukraine"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
       "source_country": "Germany",
       "tier": "monitor",
-      "title": "SpaceX : Starlink - Tempolimit in Ukraine teilweise aufgehoben - Politik",
+      "title": "Ukraine News : Raketen auf Kiew nach Ende der Feuerpause",
       "tone": null,
-      "url": "https://www.rheinpfalz.de/politik_artikel,-spacex-starlink-tempolimit-in-ukraine-teilweise-aufgehoben-_arid,5961285.html"
+      "url": "https://www.az-online.de/politik/ukraine-news-raketen-auf-kiew-nach-ende-der-feuerpause-zr-94654389.html"
     },
     {
       "actors": [
-        "United States"
+        "Ghana"
       ],
-      "domain": "newsradio1049.iheart.com",
-      "id": "evt_60b3d3a7d3d474b2",
+      "domain": "ghanamma.com",
+      "id": "evt_1655b413685a5b26",
       "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "fighting"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261226T063000Z",
+      "source_country": "Ghana",
+      "tier": "monitor",
+      "title": "South Kivu fighting disrupts care and livelihoods in Congo – Ghanamma . com",
+      "tone": null,
+      "url": "https://www.ghanamma.com/2026/12/26/south-kivu-fighting-disrupts-care-and-livelihoods-in-congo-20/"
+    },
+    {
+      "actors": [
+        "Indonesia"
+      ],
+      "domain": "international.sindonews.com",
+      "id": "evt_b04988c953a58668",
+      "language": "Indonesian",
       "matched_regions": [
-        "ukraine"
+        "iran"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
+      "region": "MENA",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
+      "seen_date": "20261226T063000Z",
+      "source_country": "Indonesia",
       "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "title": "Iran Tegaskan Tidak Ada Perundingan Gencatan Senjata Serius dengan AS",
       "tone": null,
-      "url": "https://newsradio1049.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+      "url": "https://international.sindonews.com/read/1787427/43/iran-tegaskan-tidak-ada-perundingan-gencatan-senjata-serius-dengan-as-1798265552"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "wccfradio.iheart.com",
-      "id": "evt_1534d08c2ba706f8",
+      "domain": "thegazette.com",
+      "id": "evt_6a14a5dd8d349b99",
       "language": "English",
       "matched_regions": [
-        "ukraine"
+        "syria"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
+      "region": "MENA",
+      "score": 1.5,
       "score_breakdown": {
-        "region": 2.0,
+        "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
+      "title": "In Syria Idlib , a Christmas mass signals a village comeback after years of dispossession | World News",
       "tone": null,
-      "url": "https://wccfradio.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+      "url": "http://www.thegazette.com/news/world/in-syria-s-idlib-a-christmas-mass-signals-a-village-s-comeback-after-years-of/article_b883fe3f-9264-519c-bbd1-729d87ca99e7.html"
     },
     {
       "actors": [
-        "United States"
+        "China"
       ],
-      "domain": "1450wkip.iheart.com",
-      "id": "evt_7ff3ec17a06e9011",
+      "domain": "en.people.cn",
+      "id": "evt_d724c13b9aae7b5b",
       "language": "English",
-      "matched_regions": [
-        "ukraine"
+      "matched_regions": [],
+      "matched_themes": [
+        "troops"
       ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
+      "region": "Global",
+      "score": 1.5,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
+      "seen_date": "20261226T063000Z",
+      "source_country": "China",
       "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions | NewsRadio 1450 / 1370 WKIP",
+      "title": "Putin signs decree to recruit 286 , 000 troops in 2027 - People Daily Online",
       "tone": null,
-      "url": "https://1450wkip.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wwnc.iheart.com",
-      "id": "evt_4c85d44b94dd822e",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-      "tone": null,
-      "url": "https://wwnc.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "knst.iheart.com",
-      "id": "evt_f7750b6529cbe728",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-      "tone": null,
-      "url": "https://knst.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "powertalk1360.iheart.com",
-      "id": "evt_0793161664e9d724",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-      "tone": null,
-      "url": "https://powertalk1360.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wvoc.iheart.com",
-      "id": "evt_5dc6d77ab0cb5eaa",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-      "tone": null,
-      "url": "https://wvoc.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
+      "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html"
     },
     {
       "actors": [
         "Denmark"
       ],
       "domain": "kristeligt-dagblad.dk",
-      "id": "evt_7f6600dd704d1ed2",
+      "id": "evt_36ed827bc5345f95",
       "language": "Danish",
       "matched_regions": [
-        "ukraine"
+        "pakistan"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
+      "region": "Asia del Sur",
+      "score": 1.5,
       "score_breakdown": {
-        "region": 2.0,
+        "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "Denmark",
       "tier": "monitor",
-      "title": "Trump forventer overholdelse af våbenhvile mellem Ukraine og Rusland",
+      "title": "Pakistan inddrager Al Jazeeras tilladelse til at operere i landet",
       "tone": null,
-      "url": "https://www.kristeligt-dagblad.dk/udland/trump-forventer-overholdelse-af-vaabenhvile-mellem-ukraine-og-rusland"
+      "url": "https://www.kristeligt-dagblad.dk/udland/pakistan-inddrager-al-jazeeras-tilladelse-til-operere-i-landet"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "bignewsnetwork.com",
-      "id": "evt_28c4a2a4c845949a",
+      "domain": "aljazeera.com",
+      "id": "evt_9a6e5dd76c46605c",
       "language": "English",
       "matched_regions": [
-        "israel"
+        "north korea"
       ],
       "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
+      "region": "Asia-Pacífico",
+      "score": 1.5,
       "score_breakdown": {
-        "region": 2.0,
+        "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261224T011500Z",
+      "seen_date": "20261226T063000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Israeli defense chief seeks prosecution of Netanyahu",
+      "title": "North Korea leader attends opening of ski resort with daughter in tow | Kim Jong Un News",
       "tone": null,
-      "url": "http://www.bignewsnetwork.com/news/279521689/israeli-defense-chief-seeks-prosecution-of-netanyahu"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wtag.iheart.com",
-      "id": "evt_59d51de74ac897bb",
-      "language": "English",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "SpaceX Admits Fault In Ukraine Starlink Restrictions",
-      "tone": null,
-      "url": "https://wtag.iheart.com/content/2026-12-24-spacex-admits-fault-in-ukraine-starlink-restrictions/"
-    },
-    {
-      "actors": [
-        "Belgium"
-      ],
-      "domain": "newsmonkey.be",
-      "id": "evt_ec1d17ab5fd986a5",
-      "language": "Dutch",
-      "matched_regions": [],
-      "matched_themes": [
-        "drone"
-      ],
-      "region": "Global",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Belgium",
-      "tier": "monitor",
-      "title": "Finland haalt verdachte drone uit eigen luchtruim na urenlange achtervolging",
-      "tone": null,
-      "url": "https://newsmonkey.be/finland-haalt-verdachte-drone-uit-eigen-luchtruim-na-urenlange-achtervolging/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "inquisitr.com",
-      "id": "evt_35453269e768399d",
-      "language": "English",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "BBC appeals to UN over Iran  military target  threat",
-      "tone": null,
-      "url": "https://www.inquisitr.com/bbc-un-appeal-iran-military-target/"
-    },
-    {
-      "actors": [
-        "Azerbaijan"
-      ],
-      "domain": "musavat.com",
-      "id": "evt_e636078ce7dea4ca",
-      "language": "Azerbaijani",
-      "matched_regions": [
-        "mali"
-      ],
-      "matched_themes": [],
-      "region": "Sahel",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Azerbaijan",
-      "tier": "monitor",
-      "title": "İranla müharibə planı , milyarder qadın və 77 akrlıq malikanə – Taker Karlsondan sensasion iddialar",
-      "tone": null,
-      "url": "https://musavat.com/news/iranla-muharibe-plani-milyarder-qadin-ve-77-akrliq-malikane-taker-karlsondan-sensasion-iddialar_1314998.html"
-    },
-    {
-      "actors": [
-        "Bahamas"
-      ],
-      "domain": "bahamaspress.com",
-      "id": "evt_e773cd0a267cc11d",
-      "language": "English",
-      "matched_regions": [
-        "hamas"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Bahamas",
-      "tier": "monitor",
-      "title": "FRIENDSHIP between America and The Bahamas remains strong !",
-      "tone": null,
-      "url": "https://www.bahamaspress.com/friendship-between-america-and-the-bahamas-remains-strong/"
-    },
-    {
-      "actors": [
-        "Argentina"
-      ],
-      "domain": "infobae.com",
-      "id": "evt_7876911b2cbef482",
-      "language": "Spanish",
-      "matched_regions": [
-        "hezbollah"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Argentina",
-      "tier": "monitor",
-      "title": "Simpatizantes de Hezbollah bloquearon Beirut más de seis horas contra el desarme",
-      "tone": null,
-      "url": "https://www.infobae.com/america/mundo/2026/12/23/simpatizantes-de-hezbollah-bloquearon-beirut-durante-mas-de-seis-horas-en-rechazo-al-desarme-del-grupo/"
-    },
-    {
-      "actors": [
-        "Italy"
-      ],
-      "domain": "ilmessaggero.it",
-      "id": "evt_e08e7798f834552e",
-      "language": "Italian",
-      "matched_regions": [
-        "nato"
-      ],
-      "matched_themes": [],
-      "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "Italy",
-      "tier": "monitor",
-      "title": "Uccide moglie e figlia , era indagato per maltrattamenti . Il caso Fatiha El Haouzi e il Codice rosso : cosa non ha funzionato",
-      "tone": null,
-      "url": "https://www.ilmessaggero.it/italia/fatiha_el_haouiz_codice_rosso_perche_non_ha_funzionato-9969415.html"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "reason.com",
-      "id": "evt_514a1e92402bdc66",
-      "language": "English",
-      "matched_regions": [
-        "mali"
-      ],
-      "matched_themes": [],
-      "region": "Sahel",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261224T011500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Trump is trying to deport Somali refugees for a problem his administration created",
-      "tone": null,
-      "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/"
+      "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow"
     }
   ],
   "filters": {
@@ -1491,13 +736,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-24T13:51:16Z",
+  "generated_at": "2026-12-26T13:04:09Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
     "high": 3,
-    "medium": 16,
-    "monitor": 38
+    "medium": 9,
+    "monitor": 16
   },
-  "total_events": 57
+  "total_events": 28
 }
