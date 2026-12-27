@@ -2,132 +2,127 @@
   "events": [
     {
       "actors": [
-        "United States"
+        "Singapore"
       ],
-      "domain": "wisn.com",
-      "id": "evt_f7a443275a602070",
+      "domain": "asiaone.com",
+      "id": "evt_059a9ff3adf636eb",
       "language": "English",
       "matched_regions": [
-        "ukraine",
         "russia",
         "russian"
       ],
       "matched_themes": [
-        "truce",
-        "missile"
+        "drone"
       ],
-      "region": "Europa del Este",
-      "score": 8.0,
+      "region": "Eurasia",
+      "score": 5.5,
       "score_breakdown": {
-        "region": 4.0,
-        "themes": 4.0,
+        "region": 3.5,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "United States",
-      "tier": "high",
-      "title": "Russian missiles pummel Ukraine as Christmas truce ends",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Singapore",
+      "tier": "medium",
+      "title": "Drone that crashed in southeastern Poland was likely Russian , Polish minister says",
       "tone": null,
-      "url": "https://www.wisn.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279"
+      "url": "https://www.asiaone.com/world/drone-crashed-southeastern-poland-was-likely-russian-polish-minister-says"
     },
     {
       "actors": [
-        "United States"
+        "Singapore"
       ],
-      "domain": "kcci.com",
-      "id": "evt_b0481f2fa11fa590",
+      "domain": "asiaone.com",
+      "id": "evt_94d72121f0289324",
       "language": "English",
       "matched_regions": [
-        "ukraine",
         "russia",
         "russian"
       ],
       "matched_themes": [
-        "truce",
-        "missile"
+        "drone"
       ],
-      "region": "Europa del Este",
-      "score": 8.0,
+      "region": "Eurasia",
+      "score": 5.5,
       "score_breakdown": {
-        "region": 4.0,
-        "themes": 4.0,
+        "region": 3.5,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "United States",
-      "tier": "high",
-      "title": "Russian missiles pummel Ukraine as Christmas truce ends",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Singapore",
+      "tier": "medium",
+      "title": "Drone that crashed in southeastern Poland was likely Russian , Polish minister says",
       "tone": null,
-      "url": "https://www.kcci.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279"
+      "url": "https://www.asiaone.com:443/world/drone-crashed-southeastern-poland-was-likely-russian-polish-minister-says"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "redstate.com",
-      "id": "evt_6d435afd0edc7a96",
+      "domain": "mynbc5.com",
+      "id": "evt_24b3e539c33a3a2e",
       "language": "English",
       "matched_regions": [
-        "cuba"
+        "russia",
+        "russian"
       ],
       "matched_themes": [
-        "war",
-        "invasion"
+        "drone"
       ],
-      "region": "América Latina",
-      "score": 7.0,
+      "region": "Eurasia",
+      "score": 5.5,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 6.0,
+        "region": 3.5,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
+      "seen_date": "20261227T121500Z",
       "source_country": "United States",
-      "tier": "high",
-      "title": "Is a Cuba Invasion Imminent ? New Warship Sighting Hints Something Big Is Going Down .",
+      "tier": "medium",
+      "title": "Drone that crashed in southeastern Poland was likely Russian , Polish minister says",
       "tone": null,
-      "url": "https://redstate.com/kyle-becker/2026/12/25/is-a-cuba-invasion-imminent-new-warship-sighting-hints-something-big-is-going-down-n2210891"
+      "url": "https://www.mynbc5.com/article/russia-drone-crash-southeastern-poland/74797767"
     },
     {
       "actors": [
-        "Kyrgyzstan"
+        "United States"
       ],
-      "domain": "akipress.com",
-      "id": "evt_9176f093426e14ab",
+      "domain": "abcnews.com",
+      "id": "evt_cf7904cac842b3d9",
+      "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian"
+      ],
+      "matched_themes": [
+        "drone"
+      ],
+      "region": "Eurasia",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Drone that crashed in southeastern Poland was likely Russian , Polish minister says",
+      "tone": null,
+      "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389"
+    },
+    {
+      "actors": [
+        "Singapore"
+      ],
+      "domain": "asiaone.com",
+      "id": "evt_76ae816ac2434a5f",
       "language": "English",
       "matched_regions": [
         "ukraine",
         "russia"
       ],
-      "matched_themes": [
-        "truce"
-      ],
-      "region": "Europa del Este",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Kyrgyzstan",
-      "tier": "medium",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "tone": null,
-      "url": "https://akipress.com/news:938729:Russia_and_Ukraine_Christmas_truce_holds_but_Kremlin_resists_calls_to_extend_it/"
-    },
-    {
-      "actors": [
-        "Ghana"
-      ],
-      "domain": "ghanamma.com",
-      "id": "evt_802d99b700ad54b1",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "gaza",
-        "sudan"
-      ],
       "matched_themes": [],
       "region": "Europa del Este",
       "score": 4.0,
@@ -136,74 +131,71 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Ghana",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Singapore",
       "tier": "medium",
-      "title": "Pope Leo XIV laments suffering of children in Ukraine , Gaza and Sudan in Christmas message – Ghanamma . com",
+      "title": "Russia says it struck cargo vessel near Ukraine Odesa",
       "tone": null,
-      "url": "https://www.ghanamma.com/2026/12/26/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message-36/"
+      "url": "https://www.asiaone.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa"
     },
     {
       "actors": [
-        "Ghana"
+        "Venezuela"
       ],
-      "domain": "ghanamma.com",
-      "id": "evt_9ccda14bcd511992",
-      "language": "English",
+      "domain": "radiomundial.com.ve",
+      "id": "evt_a38356e0cc958749",
+      "language": "Spanish",
       "matched_regions": [
-        "sudan",
-        "ethiopia"
+        "israel",
+        "gaza"
       ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Cuerno de África",
+      "matched_themes": [],
+      "region": "MENA",
       "score": 4.0,
       "score_breakdown": {
-        "region": 2.5,
-        "themes": 1.5,
+        "region": 4.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Ghana",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Venezuela",
       "tier": "medium",
-      "title": "Three dead as Sudan army says RSF attacked from Ethiopia – Ghanamma . com",
+      "title": "El ejército israelí mata a dos gazatíes , entre ellos un adolescente de 16 años - Yvke Mundial",
       "tone": null,
-      "url": "https://www.ghanamma.com/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia-15/"
+      "url": "https://radiomundial.com.ve/el-ejercito-israeli-mata-a-dos-gazaties-entre-ellos-un-adolescente-de-16-anos/"
+    },
+    {
+      "actors": [
+        "Romania"
+      ],
+      "domain": "vremeanoua.ro",
+      "id": "evt_c27844ee72c32682",
+      "language": "Romanian",
+      "matched_regions": [
+        "israel",
+        "hezbollah"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Romania",
+      "tier": "medium",
+      "title": "Israelul a lovit lângă Beirut , vizând un lider Hezbollah",
+      "tone": null,
+      "url": "https://vremeanoua.ro/israel-atac-beirut-comandant-hezbollah-armistitiu/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "newsweek.com",
-      "id": "evt_9f3cffd6e1d3102a",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "US Warship Spotted Off Cuba as Trinidad and Tobago Pulls Diplomats",
-      "tone": null,
-      "url": "https://www.newsweek.com/us-warship-spotted-off-cuba-as-trinidad-and-tobago-pulls-diplomats-12874746"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "kcci.com",
-      "id": "evt_903f63777a70ac47",
+      "domain": "latimes.com",
+      "id": "evt_9a90dd5c0ac1c1db",
       "language": "English",
       "matched_regions": [
         "russia",
@@ -217,146 +209,19 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
+      "seen_date": "20261227T121500Z",
       "source_country": "United States",
       "tier": "medium",
-      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "title": "Languishing in Russian prisons , Californians hope Trump phones his  friend",
       "tone": null,
-      "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019"
-    },
-    {
-      "actors": [
-        "Vietnam"
-      ],
-      "domain": "baomoi.com",
-      "id": "evt_ae3f258a448a1df4",
-      "language": "Vietnamese",
-      "matched_regions": [
-        "iran",
-        "hormuz"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Vietnam",
-      "tier": "medium",
-      "title": "Iran tạo điều kiện đặc biệt cho tàu Trung Quốc qua Eo biển Hormuz",
-      "tone": null,
-      "url": "https://baomoi.com/iran-tao-dieu-kien-dac-biet-cho-tau-trung-quoc-qua-eo-bien-hormuz-c56853583.epi"
-    },
-    {
-      "actors": [
-        "Afghanistan"
-      ],
-      "domain": "khaama.com",
-      "id": "evt_94191b4ca3e5c7ac",
-      "language": "English",
-      "matched_regions": [
-        "israel",
-        "hamas"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Afghanistan",
-      "tier": "medium",
-      "title": "Israel Sets April 15 Deadline for Hamas to Disarm",
-      "tone": null,
-      "url": "https://www.khaama.com/israel-april-15-deadline-hamas-disarmament/"
-    },
-    {
-      "actors": [
-        "Vietnam"
-      ],
-      "domain": "baotintuc.vn",
-      "id": "evt_daf193cb3e2d4ec9",
-      "language": "Vietnamese",
-      "matched_regions": [
-        "israel",
-        "hamas"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Vietnam",
-      "tier": "medium",
-      "title": "Xung đột Hamas - Israel : Israel đặt thời hạn giải giáp Hamas , cảnh báo nối lại hoạt động quân sự",
-      "tone": null,
-      "url": "https://baotintuc.vn/israel-dat-thoi-han-giai-giap-hamas-canh-bao-noi-lai-hoat-dong-quan-su-post1414172.html"
-    },
-    {
-      "actors": [
-        "Ghana"
-      ],
-      "domain": "ghanamma.com",
-      "id": "evt_4c5109480759c447",
-      "language": "English",
-      "matched_regions": [
-        "russia",
-        "russian"
-      ],
-      "matched_themes": [],
-      "region": "Eurasia",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 3.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Ghana",
-      "tier": "medium",
-      "title": "Finland summons Russian ambassador after  serious and exceptional  violation of country airspace – Ghanamma . com",
-      "tone": null,
-      "url": "https://www.ghanamma.com/2026/12/26/finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-countrys-airspace-7/"
-    },
-    {
-      "actors": [],
-      "domain": "mz.de",
-      "id": "evt_593b07665749ffab",
-      "language": "German",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "",
-      "tier": "monitor",
-      "title": "Wirtschaftspolitik : DGB - Chefin warnt vor chinesischen Dumpingprodukten",
-      "tone": null,
-      "url": "https://www.mz.de/deutschland-und-welt/deutschland/dgb-chefin-warnt-vor-chinesischen-dumpingprodukten-4379786"
+      "url": "https://www.latimes.com/politics/story/2026-12-27/languishing-in-russian-prisons-californians-hope-trump-phones-his-friend"
     },
     {
       "actors": [
         "Germany"
       ],
-      "domain": "rnz.de",
-      "id": "evt_5fc9efdeca80084d",
+      "domain": "news.de",
+      "id": "evt_d161e11943e7cdeb",
       "language": "German",
       "matched_regions": [],
       "matched_themes": [
@@ -369,19 +234,69 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
+      "seen_date": "20261227T121500Z",
       "source_country": "Germany",
       "tier": "monitor",
-      "title": "Wirtschaftspolitik : DGB - Chefin warnt vor chinesischen Dumpingprodukten",
+      "title": "Trump erhöht Spannungen : Kriegsschiffe gesichtet - Abgeordnete warnen vor Kuba - Eskalation",
       "tone": null,
-      "url": "https://www.rnz.de/politik/nachrichten_artikel,-Wirtschaftspolitik-DGB-Chefin-warnt-vor-chinesischen-Dumpingprodukten-_arid,2519308.html"
+      "url": "https://www.news.de/politik/860298058/donald-trump-erhoeht-druck-abgeordnete-warnen-vor-kuba-eskalation-aufnahmen-usa-verlegen-kriegsschiffe-tanker-gesichtet/1/"
+    },
+    {
+      "actors": [],
+      "domain": "thesun.ng",
+      "id": "evt_bd0529de8874ba6b",
+      "language": "English",
+      "matched_regions": [
+        "niger"
+      ],
+      "matched_themes": [
+        "troops"
+      ],
+      "region": "Sahel",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "Benue : Army GOC commends Godwin Obla , friends for supporting troops in Otukpo – The Sun Nigeria",
+      "tone": null,
+      "url": "https://thesun.ng/benue-army-goc-commends-godwin-obla-friends-for-supporting-troops-in-otukpo/"
     },
     {
       "actors": [
-        "India"
+        "Germany"
       ],
-      "domain": "moneycontrol.com",
-      "id": "evt_4bef9401143cf553",
+      "domain": "nwzonline.de",
+      "id": "evt_0b556a0131f3b926",
+      "language": "German",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Warum steht auf Gipfeln von Bergen eigentlich ein Kreuz ?",
+      "tone": null,
+      "url": "https://www.nwzonline.de/reise/warum-steht-auf-gipfeln-von-bergen-eigentlich-ein-kreuz-IOVF26OBJNGE7EDYM2VV3MUNZU.html"
+    },
+    {
+      "actors": [
+        "Nigeria"
+      ],
+      "domain": "nigeriasun.com",
+      "id": "evt_cad47f84f47f6269",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
@@ -394,70 +309,70 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "India",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Nigeria",
       "tier": "monitor",
-      "title": "Rajasthan govt websites down : CM Office , Finance Dept portals hit amid suspected ransomware threat",
+      "title": "Pope Leo condemns wars , injustice in Christmas address",
       "tone": null,
-      "url": "https://www.moneycontrol.com/city/rajasthan-govt-websites-down-cm-office-finance-dept-portals-hit-amid-suspected-ransomware-threat-article-14111566.html"
+      "url": "http://www.nigeriasun.com/news/279525160/pope-leo-condemns-wars-injustice-in-christmas-address"
     },
     {
       "actors": [
         "Spain"
       ],
-      "domain": "elperiodico.cat",
-      "id": "evt_9d77de33870a9a6f",
+      "domain": "rtve.es",
+      "id": "evt_65d3eded7d8d5e0d",
       "language": "Spanish",
       "matched_regions": [],
       "matched_themes": [
-        "conflict"
+        "war"
       ],
       "region": "Global",
-      "score": 2.5,
+      "score": 3.0,
       "score_breakdown": {
         "region": 0.0,
-        "themes": 2.5,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
+      "seen_date": "20261227T121500Z",
       "source_country": "Spain",
       "tier": "monitor",
-      "title": "Guerra Ucraïna - Rússia , EN DIRECTE | Última hora del conflicte i les negociacions",
+      "title": "Coward , amor homosexual en la I Guerra Mundial y otra idea de la valenía",
       "tone": null,
-      "url": "https://www.elperiodico.cat/internacional/20261226/guerra-ucraina-russia-ultima-hora-en-126605559"
+      "url": "https://www.rtve.es/noticias/20261227/coward-historia-amor-homosexual-i-guerra-mundial-replantea-significa-ser-valiente/17366574.shtml"
     },
     {
       "actors": [
-        "France"
+        "United States"
       ],
-      "domain": "bfmtv.com",
-      "id": "evt_6243d4d35519b769",
-      "language": "French",
-      "matched_regions": [
-        "ukraine"
+      "domain": "mercurynews.com",
+      "id": "evt_64ce6525ddbd297c",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "killed"
       ],
-      "matched_themes": [],
-      "region": "Europa del Este",
+      "region": "Global",
       "score": 2.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "France",
+      "seen_date": "20261227T121500Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Guerre en Ukraine : la Russie frappe Kiev dès la fin de la trêve de Noël",
+      "title": "Today in History : December 27 , American conservationist who studied gorillas killed in Rwanda",
       "tone": null,
-      "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-russie-frappe-kiev-des-la-fin-de-la-treve-de-noel_AD-202612260022.html"
+      "url": "https://www.mercurynews.com/2026/12/27/today-in-history-december-27-american-conservationist-who-studied-gorillas-killed-in-rwanda/"
     },
     {
       "actors": [
-        "Vietnam"
+        "Albania"
       ],
-      "domain": "baotintuc.vn",
-      "id": "evt_7a49d60a4432fd25",
-      "language": "Vietnamese",
+      "domain": "balkanweb.com",
+      "id": "evt_7628ff8e2496f7e1",
+      "language": "Albanian",
       "matched_regions": [
         "iran"
       ],
@@ -469,20 +384,120 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Vietnam",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Albania",
       "tier": "monitor",
-      "title": "Xung đột tại Trung Đông : Iran thúc đẩy hợp tác khu vực , tăng cường năng lực quân sự",
+      "title": "Lista / Ndahen çmimet e Panairit të 29 - të të Librit në Tiranë , Flutura Açka shpallet autorja më e mirë",
       "tone": null,
-      "url": "https://baotintuc.vn/iran-thuc-day-hop-tac-khu-vuc-tang-cuong-nang-luc-quan-su-post1414176.html"
+      "url": "https://www.balkanweb.com/ndahen-cmimet-e-panairit-te-29-te-te-librit-ne-tirane-flutura-acka-shpallet-autorja-me-e-mire/"
     },
     {
       "actors": [
-        "Thailand"
+        "Belgium"
       ],
-      "domain": "bangkokpost.com",
-      "id": "evt_220bab54a8611c9c",
-      "language": "English",
+      "domain": "lavenir.net",
+      "id": "evt_f29af3036703aabb",
+      "language": "French",
+      "matched_regions": [],
+      "matched_themes": [
+        "drone"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Belgium",
+      "tier": "monitor",
+      "title": "Intrusion de drones dans lespace aérien européne : trois drones détectés , une partie de lespace aérien brièvement fermé en Moldavie",
+      "tone": null,
+      "url": "https://www.lavenir.net/actu/monde/2026/12/27/intrusion-de-drones-dans-lespace-aerien-europene-trois-drones-detectes-une-partie-de-lespace-aerien-brievement-ferme-en-moldavie-WN5U26J5PBHHHFFIEZHE6UJJRM/"
+    },
+    {
+      "actors": [
+        "Spain"
+      ],
+      "domain": "segre.com",
+      "id": "evt_b928bb72f22fb0a7",
+      "language": "Catalan",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Spain",
+      "tier": "monitor",
+      "title": "Lajuda al combustible que ve : La gasolina és més barata que abans de la guerra de lIran i el gasoil , més car",
+      "tone": null,
+      "url": "https://www.segre.com/ca/economia/261227/l-ajuda-combustible-ve_1439881.html"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "onvista.de",
+      "id": "evt_824c4f64c87daba2",
+      "language": "German",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Hisbollah bestätigt Tod von Militärchef durch Israel",
+      "tone": null,
+      "url": "https://www.onvista.de/news/2026/12-27-hisbollah-bestaetigt-tod-von-militaerchef-durch-israel-0-10-26597283"
+    },
+    {
+      "actors": [
+        "Finland"
+      ],
+      "domain": "kymensanomat.fi",
+      "id": "evt_12c79768d5f3edd1",
+      "language": "Finnish",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Finland",
+      "tier": "monitor",
+      "title": "Hizbollah - komentaja kuoli Israelin iskussa",
+      "tone": null,
+      "url": "https://www.kymensanomat.fi/uutissuomalainen/10073909"
+    },
+    {
+      "actors": [
+        "Brazil"
+      ],
+      "domain": "brasil247.com",
+      "id": "evt_81d5a81941c9f9a6",
+      "language": "Portuguese",
       "matched_regions": [
         "china"
       ],
@@ -494,20 +509,45 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Thailand",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Brazil",
       "tier": "monitor",
-      "title": "Bangkok Post - China , Thailand and Cambodia to discuss path to peace",
+      "title": "Vice - presidente da Duma propõe que Banco Central russo adote meta de crescimento , como na China – Marco Fernandes – Brasil 247",
       "tone": null,
-      "url": "https://www.bangkokpost.com/thailand/general/3378826/china-thailand-and-cambodia-to-discuss-path-to-peace"
+      "url": "https://www.brasil247.com/blog/vice-presidente-da-duma-propoe-que-banco-central-russo-adote-meta-de-crescimento-como-na-china/"
     },
     {
       "actors": [
-        "Italy"
+        "United States"
       ],
-      "domain": "tg24.sky.it",
-      "id": "evt_8f70a922fd6d0cd6",
-      "language": "Italian",
+      "domain": "abcnews.com",
+      "id": "evt_0abe34d4c7703ead",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "killed"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Several killed in stampede ahead of French rapper Tiakola concert in Cameroon",
+      "tone": null,
+      "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605"
+    },
+    {
+      "actors": [
+        "Pakistan"
+      ],
+      "domain": "thenews.com.pk",
+      "id": "evt_1cc8493ca7418f21",
+      "language": "English",
       "matched_regions": [
         "russia"
       ],
@@ -519,93 +559,45 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Italy",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Pakistan",
       "tier": "monitor",
-      "title": "Guerra Ucraina Russia , le ultime news di oggi 26 dicembre . DIRETTA",
+      "title": "Russia accused of disrupting thousands of flights with fake GPS locations : report",
       "tone": null,
-      "url": "https://tg24.sky.it/mondo/2026/12/26/guerra-ucraina-russia-ultime-notizie-diretta"
-    },
-    {
-      "actors": [],
-      "domain": "mz.de",
-      "id": "evt_4b50ea5a541038a4",
-      "language": "German",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "",
-      "tier": "monitor",
-      "title": "Die Lage im Überblick : Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
-      "tone": null,
-      "url": "https://www.mz.de/deutschland-und-welt/politik/neue-angriffe-in-der-ukraine-kurz-nach-ende-der-waffenruhe-4379763"
+      "url": "https://www.thenews.com.pk/latest/1429301-russia-accused-of-disrupting-thousands-of-flights-with-fake-gps-locations-report"
     },
     {
       "actors": [
         "Germany"
       ],
-      "domain": "az-online.de",
-      "id": "evt_8c6cac34cdd504a3",
+      "domain": "onvista.de",
+      "id": "evt_98bc85e008ac9ba3",
       "language": "German",
       "matched_regions": [
-        "ukraine"
+        "china"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
+      "region": "Asia-Pacífico",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
+      "seen_date": "20261227T121500Z",
       "source_country": "Germany",
       "tier": "monitor",
-      "title": "Ukraine News : Raketen auf Kiew nach Ende der Feuerpause",
+      "title": "Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
       "tone": null,
-      "url": "https://www.az-online.de/politik/ukraine-news-raketen-auf-kiew-nach-ende-der-feuerpause-zr-94654389.html"
+      "url": "https://www.onvista.de/news/2026/12-27-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-0-10-26597277"
     },
     {
       "actors": [
-        "Ghana"
+        "Iran"
       ],
-      "domain": "ghanamma.com",
-      "id": "evt_1655b413685a5b26",
+      "domain": "ncr-iran.org",
+      "id": "evt_c85a4fdb7c7164d9",
       "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "fighting"
-      ],
-      "region": "Global",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Ghana",
-      "tier": "monitor",
-      "title": "South Kivu fighting disrupts care and livelihoods in Congo – Ghanamma . com",
-      "tone": null,
-      "url": "https://www.ghanamma.com/2026/12/26/south-kivu-fighting-disrupts-care-and-livelihoods-in-congo-20/"
-    },
-    {
-      "actors": [
-        "Indonesia"
-      ],
-      "domain": "international.sindonews.com",
-      "id": "evt_b04988c953a58668",
-      "language": "Indonesian",
       "matched_regions": [
         "iran"
       ],
@@ -617,22 +609,222 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Indonesia",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Iran",
       "tier": "monitor",
-      "title": "Iran Tegaskan Tidak Ada Perundingan Gencatan Senjata Serius dengan AS",
+      "title": "Iran January Uprising : How a Nationwide Revolt Grew , and How Khamenei Found His Pretext for a Massacre",
       "tone": null,
-      "url": "https://international.sindonews.com/read/1787427/43/iran-tegaskan-tidak-ada-perundingan-gencatan-senjata-serius-dengan-as-1798265552"
+      "url": "https://www.ncr-iran.org/en/news/iran-protests/irans-january-uprising-how-a-nationwide-revolt-grew-and-how-khamenei-found-his-pretext-for-a-massacre/"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "onvista.de",
+      "id": "evt_237805784cb9e6ad",
+      "language": "German",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "POLITIK / ROUNDUP 2 : Hisbollah bestätigt Tod von Militärchef durch Israel",
+      "tone": null,
+      "url": "https://www.onvista.de/news/2026/12-27-politik-roundup-2-hisbollah-bestaetigt-tod-von-militaerchef-durch-israel-0-10-26597284"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "wiwo.de",
+      "id": "evt_e8eb698cc78ff063",
+      "language": "German",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Konflikt im Libanon : Israel tötet Hisbollah - Militärchef",
+      "tone": null,
+      "url": "https://www.wiwo.de/politik/ausland/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280389.html"
+    },
+    {
+      "actors": [
+        "Canada"
+      ],
+      "domain": "brandonsun.com",
+      "id": "evt_73e1ca644c324808",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "killed"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Canada",
+      "tier": "monitor",
+      "title": "Several killed in stampede ahead of French rapper Tiakola concert in Cameroon – Brandon Sun",
+      "tone": null,
+      "url": "https://www.brandonsun.com/world/2026/12/27/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "traunsteiner-tagblatt.de",
+      "id": "evt_c4f6db8b912ec463",
+      "language": "German",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Israel tötet Hisbollah - Militärchef - Libanon unter Druck",
+      "tone": null,
+      "url": "https://www.traunsteiner-tagblatt.de/nachrichten_artikel,-israel-toetet-hisbollahmilitaerchef-libanon-unter-druck-_arid,1033594.html"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "thegazette.com",
-      "id": "evt_6a14a5dd8d349b99",
+      "domain": "mynbc5.com",
+      "id": "evt_fd85bcad5478caa4",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "killed"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Several killed in stampede ahead of French rapper Tiakola concert in Cameroon",
+      "tone": null,
+      "url": "https://www.mynbc5.com/article/deadly-stampede-rapper-tiakolas-concert-cameroon/74797887"
+    },
+    {
+      "actors": [
+        "Iran"
+      ],
+      "domain": "ncr-iran.org",
+      "id": "evt_42c40cb2e1176685",
       "language": "English",
       "matched_regions": [
-        "syria"
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Iran",
+      "tier": "monitor",
+      "title": "Iran News in Brief – December 27 , 2026",
+      "tone": null,
+      "url": "https://www.ncr-iran.org/en/news/iran-news-in-brief-december-27-2026/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wyff4.com",
+      "id": "evt_596ec42e18ccfaeb",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "killed"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Several killed in stampede ahead of French rapper Tiakola concert in Cameroon",
+      "tone": null,
+      "url": "https://www.wyff4.com/article/deadly-stampede-rapper-tiakolas-concert-cameroon/74797887"
+    },
+    {
+      "actors": [
+        "Spain"
+      ],
+      "domain": "elconfidencial.com",
+      "id": "evt_a9a2a3863263e43c",
+      "language": "Spanish",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Spain",
+      "tier": "monitor",
+      "title": "Eisenkot promete  mano dura  tras otra noche de violencia de los seguidores de Netanyahu en Israel",
+      "tone": null,
+      "url": "https://www.elconfidencial.com/mundo/2026-12-27/eisenkot-promete-mano-dura-tras-otra-noche-de-violencia-de-los-seguidores-de-netanyahu-en-israel_4494427/"
+    },
+    {
+      "actors": [
+        "France"
+      ],
+      "domain": "radiofrance.fr",
+      "id": "evt_a6d37148ec1947df",
+      "language": "French",
+      "matched_regions": [
+        "hezbollah"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -642,87 +834,237 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "United States",
+      "seen_date": "20261227T121500Z",
+      "source_country": "France",
       "tier": "monitor",
-      "title": "In Syria Idlib , a Christmas mass signals a village comeback after years of dispossession | World News",
+      "title": "Sous Eisenkot , Israël poursuit sa politique militaire et abat le chef militaire du Hezbollah libanais",
       "tone": null,
-      "url": "http://www.thegazette.com/news/world/in-syria-s-idlib-a-christmas-mass-signals-a-village-s-comeback-after-years-of/article_b883fe3f-9264-519c-bbd1-729d87ca99e7.html"
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-12h30/journal-de-12h30-du-dimanche-27-decembre-2026-3844689"
     },
     {
       "actors": [
-        "China"
+        "Portugal"
       ],
-      "domain": "en.people.cn",
-      "id": "evt_d724c13b9aae7b5b",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "troops"
+      "domain": "dn.pt",
+      "id": "evt_b418338abe6d4c8f",
+      "language": "Portuguese",
+      "matched_regions": [
+        "hezbollah"
       ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Portugal",
+      "tier": "monitor",
+      "title": "Hezbollah retira bloqueio a aeroporto após morte de chefe militar",
+      "tone": null,
+      "url": "https://www.dn.pt/internacional/hezbollah-retira-bloqueio-a-aeroporto-aps-morte-de-chefe-militar"
+    },
+    {
+      "actors": [
+        "Romania"
+      ],
+      "domain": "stiripesurse.ro",
+      "id": "evt_4acabd2dd0a8d34c",
+      "language": "Romanian",
+      "matched_regions": [
+        "nato"
+      ],
+      "matched_themes": [],
       "region": "Global",
       "score": 1.5,
       "score_breakdown": {
-        "region": 0.0,
-        "themes": 1.5,
+        "region": 1.5,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "China",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Romania",
       "tier": "monitor",
-      "title": "Putin signs decree to recruit 286 , 000 troops in 2027 - People Daily Online",
+      "title": "Un fost comandant NATO critică strategia de înzestrare a Armatei Române",
       "tone": null,
-      "url": "http://en.people.cn/n3/2026/1226/c90000-20533344.html"
+      "url": "https://www.stiripesurse.ro/un-fost-comandant-nato-critica-strategia-de-inzestrare-a-armatei-romane_3947430"
     },
     {
       "actors": [
-        "Denmark"
+        "Croatia"
       ],
-      "domain": "kristeligt-dagblad.dk",
-      "id": "evt_36ed827bc5345f95",
-      "language": "Danish",
+      "domain": "24sata.hr",
+      "id": "evt_9fbccea0b122004e",
+      "language": "Croatian",
       "matched_regions": [
-        "pakistan"
+        "nato"
       ],
       "matched_themes": [],
-      "region": "Asia del Sur",
+      "region": "Global",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "Denmark",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Croatia",
       "tier": "monitor",
-      "title": "Pakistan inddrager Al Jazeeras tilladelse til at operere i landet",
+      "title": "Unatoč prekidu vatre , Izrael nastavlja s udarima na Libanon .  Ovo je opasna eskalacija ...",
       "tone": null,
-      "url": "https://www.kristeligt-dagblad.dk/udland/pakistan-inddrager-al-jazeeras-tilladelse-til-operere-i-landet"
+      "url": "https://www.24sata.hr/news/unatoc-prekidu-vatre-izrael-nastavlja-s-udarima-na-libanon-ovo-je-opasna-eskalacija-1178510"
     },
     {
       "actors": [
-        "United States"
+        "Bosnia-Herzegovina"
       ],
-      "domain": "aljazeera.com",
-      "id": "evt_9a6e5dd76c46605c",
-      "language": "English",
+      "domain": "oslobodjenje.ba",
+      "id": "evt_748c1228f0a125e0",
+      "language": "Bosnian",
       "matched_regions": [
-        "north korea"
+        "hezbollah"
       ],
       "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "MENA",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261226T063000Z",
-      "source_country": "United States",
+      "seen_date": "20261227T121500Z",
+      "source_country": "Bosnia-Herzegovina",
       "tier": "monitor",
-      "title": "North Korea leader attends opening of ski resort with daughter in tow | Kim Jong Un News",
+      "title": "Aerodromu u Bejrutu opet radi nakon obustave protesta pristalica Hezbollaha",
       "tone": null,
-      "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow"
+      "url": "https://www.oslobodjenje.ba/vijesti/svijet/aerodromu-u-bejrutu-opet-radi-nakon-obustave-protesta-pristalica-hezbollaha/"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "ilgiornale.it",
+      "id": "evt_ab7f84a9aa78532e",
+      "language": "Italian",
+      "matched_regions": [
+        "nato"
+      ],
+      "matched_themes": [],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Tre allarmi nei cieli Nato in tre giorni : Finlandia nel mirino",
+      "tone": null,
+      "url": "https://www.ilgiornale.it/news/politica-estera/tre-allarmi-nei-cieli-nato-in-tre-giorni-finlandia-nel-mirino/"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "famigliacristiana.it",
+      "id": "evt_cf3f73c428dd6c06",
+      "language": "Italian",
+      "matched_regions": [
+        "kyiv"
+      ],
+      "matched_themes": [],
+      "region": "Europa del Este",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Ucraina . Finisce la tregua di Natale , Kyiv torna al gelo e senza acqua",
+      "tone": null,
+      "url": "https://www.famigliacristiana.it/attualita/mondo/ucraina-finisce-la-tregua-di-natale-kyiv-torna-al-gelo-e-senza-acqua-vsvkwtim"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "ilgiornale.it",
+      "id": "evt_845a84c36eec668d",
+      "language": "Italian",
+      "matched_regions": [
+        "hamas"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Disarmo ed elezioni . La trattativa segreta tra Kushner e Hamas",
+      "tone": null,
+      "url": "https://www.ilgiornale.it/news/guerra/disarmo-ed-elezioni-la-trattativa-segreta-tra-kushner-e-hamas/"
+    },
+    {
+      "actors": [
+        "Poland"
+      ],
+      "domain": "pch24.pl",
+      "id": "evt_967cab8501cf7c19",
+      "language": "Polish",
+      "matched_regions": [
+        "hezbollah"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "Poland",
+      "tier": "monitor",
+      "title": "Izrael zabił lidera Hezbollahu . W kraju wrze",
+      "tone": null,
+      "url": "https://pch24.pl/wiadomosci/izrael-zabil-lidera-hezbollahu-w-kraju-wrze,748127"
+    },
+    {
+      "actors": [
+        "France"
+      ],
+      "domain": "vosgesmatin.fr",
+      "id": "evt_c81f9e49c58d9f37",
+      "language": "French",
+      "matched_regions": [
+        "hezbollah"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261227T121500Z",
+      "source_country": "France",
+      "tier": "monitor",
+      "title": "Moyen - Orient .  Une dangereuse escalade  : Israël frappe près de Beyrouth et tue un haut responsable militaire du Hezbollah",
+      "tone": null,
+      "url": "https://www.vosgesmatin.fr/defense-guerre-conflit/2026/12/27/une-dangereuse-escalade-israel-frappe-pres-de-beyrouth-et-tue-un-haut-responsable-militaire-du-hezbollah"
     }
   ],
   "filters": {
@@ -736,13 +1078,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-26T13:04:09Z",
+  "generated_at": "2026-12-27T13:17:43Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 3,
-    "medium": 9,
-    "monitor": 16
+    "high": 0,
+    "medium": 8,
+    "monitor": 34
   },
-  "total_events": 28
+  "total_events": 42
 }
