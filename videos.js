@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'cuba-ultima-hora',
+    title: 'Última hora: ataque en el puerto de La Habana',
+    category: 'hemisferio', language: 'ES', subtitles: ['ES'], duration: '2:35',
+    description: 'Qué se sabe y qué no del ataque de Estados Unidos al puerto de La Habana. Información de las 11:00, hora de Luxemburgo, del 28 de diciembre de 2026. Habrá continuación.',
+    poster: './cuba-ultima-hora/miniatura.jpg',
+    webUrl: './cuba-ultima-hora/',
+    episodeLabel: 'Ver la información y el mapa',
+    youtubeUrl: 'https://www.youtube.com/watch?v=eBbyBDq9jk0',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'un-solo-tablero',
     title: 'Cinco países, un solo tablero: lo que los une es el mar',
     category: 'chokepoints', language: 'ES', subtitles: ['ES'], duration: '17:25',
