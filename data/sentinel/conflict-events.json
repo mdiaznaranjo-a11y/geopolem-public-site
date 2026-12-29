@@ -2,47 +2,46 @@
   "events": [
     {
       "actors": [
-        "Pakistan"
+        "United States"
       ],
-      "domain": "thefrontierpost.com",
-      "id": "evt_90ec4f6712fd7ac9",
+      "domain": "isp.netscape.com",
+      "id": "evt_ee2b194cddfaef24",
       "language": "English",
       "matched_regions": [
-        "yemen",
-        "houthi"
+        "gaza",
+        "palestin",
+        "yemen"
       ],
       "matched_themes": [
-        "killed",
-        "siege"
+        "strike",
+        "killed"
       ],
       "region": "MENA",
       "score": 7.5,
       "score_breakdown": {
-        "region": 3.0,
-        "themes": 4.5,
+        "region": 4.0,
+        "themes": 3.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Pakistan",
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
       "tier": "high",
-      "title": "Yemeni army says nearly 250 Houthis killed in Taiz as thousands protest siege",
+      "title": "Yemen strike kills 28 people , Palestinian 10 - year - old killed in Gaza , and other Mideast news",
       "tone": null,
-      "url": "https://thefrontierpost.com/yemeni-army-says-nearly-250-houthis-killed-in-taiz-as-thousands-protest-siege/"
+      "url": "https://isp.netscape.com:443/news/world/story/0001/20261229/14fe687d9650df92c03f78dee0b45b84"
     },
     {
-      "actors": [
-        "United States"
-      ],
-      "domain": "kfvs12.com",
-      "id": "evt_38a06567234ff1d6",
+      "actors": [],
+      "domain": "gulfcoastnewsnow.com",
+      "id": "evt_5fb755d29f997685",
       "language": "English",
       "matched_regions": [
         "cuba"
       ],
       "matched_themes": [
         "airstrike",
-        "strike",
-        "attack"
+        "drone",
+        "strike"
       ],
       "region": "América Latina",
       "score": 7.0,
@@ -51,105 +50,135 @@
         "themes": 6.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T143000Z",
+      "source_country": "",
+      "tier": "high",
+      "title": "Trump , officials justify Cuban airstrikes , from drones to Monroe Doctrine",
+      "tone": null,
+      "url": "https://www.gulfcoastnewsnow.com/article/trump-officials-justify-cuban-airstrikes/74809896"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wapt.com",
+      "id": "evt_754177384430ab91",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "airstrike",
+        "drone",
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 6.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
       "source_country": "United States",
       "tier": "high",
-      "title": "Cuba attack : Diaz - Canel says US airstrikes hit naval shipyard",
+      "title": "Trump , officials justify Cuban airstrikes , from drones to Monroe Doctrine",
       "tone": null,
-      "url": "https://www.kfvs12.com/2026/12/28/cuban-president-says-us-treacherously-attacked-naval-shipyard-denies-having-offensive-weapons/"
+      "url": "https://www.wapt.com/article/trump-officials-justify-cuban-airstrikes/74809896"
     },
     {
       "actors": [
-        "United Kingdom"
+        "Ukraine"
       ],
-      "domain": "keighleynews.co.uk",
-      "id": "evt_6f0479617a96ebdb",
-      "language": "English",
-      "matched_regions": [
-        "israel",
-        "palestin",
-        "hamas"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "MENA",
-      "score": 7.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
-      "tier": "high",
-      "title": "Palestinian death toll from the Israel - Hamas war reaches 75 , 000",
-      "tone": null,
-      "url": "https://www.keighleynews.co.uk/news/national/26849783.palestinian-death-toll-israel-hamas-war-reaches-75-000/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "bucksfreepress.co.uk",
-      "id": "evt_b904d8fae37823b9",
-      "language": "English",
-      "matched_regions": [
-        "israel",
-        "palestin",
-        "hamas"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "MENA",
-      "score": 7.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
-      "tier": "high",
-      "title": "Palestinian death toll from the Israel - Hamas war reaches 75 , 000",
-      "tone": null,
-      "url": "https://www.bucksfreepress.co.uk/news/national/26849783.palestinian-death-toll-israel-hamas-war-reaches-75-000/"
-    },
-    {
-      "actors": [
-        "France"
-      ],
-      "domain": "lindependant.fr",
-      "id": "evt_d515fa7359b5dbfc",
+      "domain": "kyivpost.com",
+      "id": "evt_00bfbe853fcff225",
       "language": "English",
       "matched_regions": [
         "ukraine",
-        "kyiv"
+        "russia",
+        "russian"
+      ],
+      "matched_themes": [
+        "sanction",
+        "sanctions"
+      ],
+      "region": "Europa del Este",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "Ukraine",
+      "tier": "high",
+      "title": "Analysis : Ukraine Long - Range Sanctions in 2026 : Russian Losses and Western Divisions",
+      "tone": null,
+      "url": "https://www.kyivpost.com/analysis/93100"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "nbcmiami.com",
+      "id": "evt_5af54a1ea61f2ae3",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "airstrike",
+        "drone",
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 6.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "Trump , officials give variety of reasons to justify Cuban airstrikes , from drones to Monroe Doctrine",
+      "tone": null,
+      "url": "https://www.nbcmiami.com/news/local/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes-from-drones-to-monroe-doctrine/3905133/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "kztv10.com",
+      "id": "evt_919a612e3d19b924",
+      "language": "English",
+      "matched_regions": [
+        "russia",
+        "russian"
       ],
       "matched_themes": [
         "missile"
       ],
-      "region": "Europa del Este",
+      "region": "Eurasia",
       "score": 6.0,
       "score_breakdown": {
         "region": 3.5,
         "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "France",
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
       "tier": "high",
-      "title": "Guerre en Ukraine : 70 missiles dirigés vers Kyiv ... La Russie prépare  une frappe massive dans les 48 prochaines heures",
+      "title": "Putin confirms Russian missile crossed into Finland , says it was accidental",
       "tone": null,
-      "url": "https://www.lindependant.fr/2026/12/28/guerre-en-ukraine-70-missiles-diriges-vers-kyiv-la-russie-prepare-une-frappe-massive-dans-les-48-prochaines-heures-13722878.php"
+      "url": "https://www.kztv10.com/world/europe/putin-confirms-russian-missile-crossed-into-finland-says-it-was-accidental"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "caribbeanherald.com",
-      "id": "evt_34d9d92c60c89a6e",
+      "domain": "wgxa.tv",
+      "id": "evt_147b2e3531a578ca",
       "language": "English",
       "matched_regions": [
         "cuba"
@@ -165,47 +194,19 @@
         "themes": 4.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T143000Z",
       "source_country": "United States",
       "tier": "medium",
-      "title": "Reckless , dangerous warmonger : US Representative Yassamin Ansari slams Trump over Cuba strike , urges Congress to act",
+      "title": "Hundreds in Seattle protest US strikes against Cuba , involvement in another foreign war",
       "tone": null,
-      "url": "http://www.caribbeanherald.com/news/279529574/reckless-dangerous-warmonger-us-representative-yassamin-ansari-slams-trump-over-cuba-strike-urges-congress-to-act"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "londonlovesbusiness.com",
-      "id": "evt_484ad35da78cfb32",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "war",
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 4.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
-      "tier": "medium",
-      "title": "Britain warns over Trump Cuba strikes as international law faces scrutiny - London Business News",
-      "tone": null,
-      "url": "https://londonlovesbusiness.com/britain-warns-over-trumps-cuba-strikes-as-international-law-faces-scrutiny/"
+      "url": "https://wgxa.tv/news/nation-world/hundreds-in-seattle-protest-us-strikes-against-cuba-involvement-in-another-foreign-war-president-donald-trump-local-organizations-peaceful-protesters-pike-place-market"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "jcpost.com",
-      "id": "evt_d560a4bde717b35d",
+      "domain": "daytondailynews.com",
+      "id": "evt_59cef9680bf99613",
       "language": "English",
       "matched_regions": [
         "cuba"
@@ -221,490 +222,127 @@
         "themes": 4.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T141500Z",
       "source_country": "United States",
       "tier": "medium",
-      "title": "World leaders respond to U . S . airstrikes on Cuba",
+      "title": "Were being duped again : Dayton protesters decry U . S . airstrikes on Cuba | Local",
       "tone": null,
-      "url": "https://jcpost.com/posts/780e39de-130f-4705-9c6b-4542e119cf67"
+      "url": "https://www.daytondailynews.com/local/we-re-being-duped-again-dayton-protesters-decry-u-s-airstrikes-on-cuba/article_6f2032e6-5afe-560b-ace7-e5884b75f79b.html"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "stripes.com",
-      "id": "evt_9033b8cde978edd7",
+      "domain": "westhawaiitoday.com",
+      "id": "evt_6f70be2e2c7617f1",
       "language": "English",
       "matched_regions": [
-        "nato"
+        "russia"
       ],
       "matched_themes": [
-        "missile",
-        "deploy"
+        "missile"
       ],
-      "region": "Global",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 4.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "NATO to deploy surveillance aircraft to Nordic region after Finland missile incident",
-      "tone": null,
-      "url": "https://www.stripes.com/theaters/europe/2026-12-28/nato-nordic-surveillance-deployment-23884119.html"
-    },
-    {
-      "actors": [
-        "Pakistan"
-      ],
-      "domain": "thefrontierpost.com",
-      "id": "evt_1bb99ecf996f77e9",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "offensive",
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 4.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Pakistan",
-      "tier": "medium",
-      "title": "Cuban FM says no  offensive weapon at site attacked by US – The Frontier Post",
-      "tone": null,
-      "url": "https://thefrontierpost.com/cuban-fm-says-no-offensive-weapons-at-site-attacked-by-us/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wtoc.com",
-      "id": "evt_998316ee63ef1e45",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "escalation",
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 5.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 4.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T160000Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-      "tone": null,
-      "url": "https://www.wtoc.com/2026/12/28/trump-says-us-has-launched-strikes-cubas-drone-missile-program/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "gjsentinel.com",
-      "id": "evt_28644896c2ebb80f",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "drone",
-        "strike"
-      ],
-      "region": "América Latina",
+      "region": "Eurasia",
       "score": 4.5,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Trump seeks to justify strike on Cuba , claiming drones could reach US in  minute in  direct threat  to homeland | U . S .",
-      "tone": null,
-      "url": "https://www.gjsentinel.com/news/us/trump-seeks-to-justify-strike-on-cuba-claiming-drones-could-reach-us-in-minutes-in/article_9ae734a4-9a21-5f5e-9254-c130437a41d3.html"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "theconservativetreehouse.com",
-      "id": "evt_6359f44b088fb1aa",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "drone",
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 4.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Overnight - The U . S . Military Strikes Cuban Drone Manufacturing Facility at Naval Shipyard in Havana",
-      "tone": null,
-      "url": "https://theconservativetreehouse.com/blog/2026/12/28/overnight-the-u-s-military-strikes-cuban-drone-manufacturing-facility-at-naval-shipyard-in-havana/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "newsradio1470.iheart.com",
-      "id": "evt_8036e0a85ab92624",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "State Department Warns Americans In Cuba To Shelter",
-      "tone": null,
-      "url": "https://newsradio1470.iheart.com/content/2026-12-28-state-department-warns-americans-in-cuba-to-shelter/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "1190kex.iheart.com",
-      "id": "evt_bd75dcbd5c96d9c3",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike",
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Cuban President Calls U . S . Strike  Unjustified Attack",
-      "tone": null,
-      "url": "https://1190kex.iheart.com/content/2026-12-28-cuban-president-calls-us-strike-unjustified-attack/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "whp580.iheart.com",
-      "id": "evt_14c74f49473ed83f",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "State Department Warns Americans In Cuba To Shelter",
-      "tone": null,
-      "url": "https://whp580.iheart.com/content/2026-12-28-state-department-warns-americans-in-cuba-to-shelter/"
-    },
-    {
-      "actors": [
-        "Cameroon"
-      ],
-      "domain": "cameroon-concord.com",
-      "id": "evt_72c991e71363ce4a",
-      "language": "English",
-      "matched_regions": [
-        "sudan",
-        "ethiopia"
-      ],
-      "matched_themes": [
-        "ceasefire"
-      ],
-      "region": "Cuerno de África",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 2.5,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Cameroon",
-      "tier": "medium",
-      "title": "Sudan – Ethiopia Border Crisis : AU Calls for Ceasefire",
-      "tone": null,
-      "url": "https://www.cameroon-concord.com/headlines/sudan-ethiopia-aggressor-state-au-ceasefire-call-gallabat"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "caribbeanherald.com",
-      "id": "evt_e39a213d30b87ae0",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike",
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Treacherously attacked : US  limited strike  hits Cuban military - linked facility , injures one , says President Diaz - Canel",
-      "tone": null,
-      "url": "http://www.caribbeanherald.com/news/279529725/treacherously-attacked-us-limited-strike-hits-cuban-military-linked-facility-injures-one-says-president-diaz-canel"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "londonlovesbusiness.com",
-      "id": "evt_dc4ff704c04ccd03",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia",
-        "russian",
-        "syria"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
-      "tier": "medium",
-      "title": "Ukraine operations in Syria and Libya reveal widening pressure on Russian forces - London Business News",
-      "tone": null,
-      "url": "https://londonlovesbusiness.com/ukraines-operations-in-syria-and-libya-reveal-widening-pressure-on-russian-forces/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wlac.iheart.com",
-      "id": "evt_acc8ffdaa390537a",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "State Department Warns Americans In Cuba To Shelter",
-      "tone": null,
-      "url": "https://wlac.iheart.com/content/2026-12-28-state-department-warns-americans-in-cuba-to-shelter/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "1190kex.iheart.com",
-      "id": "evt_48012548bed192a6",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "State Department Warns Americans In Cuba To Shelter",
-      "tone": null,
-      "url": "https://1190kex.iheart.com/content/2026-12-28-state-department-warns-americans-in-cuba-to-shelter/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "talkradio1059.iheart.com",
-      "id": "evt_3fffee10b5e9fd71",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "State Department Warns Americans In Cuba To Shelter",
-      "tone": null,
-      "url": "https://talkradio1059.iheart.com/content/2026-12-28-state-department-warns-americans-in-cuba-to-shelter/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "fox23maine.com",
-      "id": "evt_78e392ef07fd4560",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike",
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Florida Republicans back Cuba strikes as Democrats call attack  illegal",
-      "tone": null,
-      "url": "https://fox23maine.com/news/nation-world/florida-republicans-gop-back-cuba-strikes-as-democrats-call-attack-illegal-president-donald-trump-congressional-approval-drones-missiles-pentagon-hegseth-mike-lee-thomas-massie-pramila-jayapal-carlos-gimenez"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "batonrougepost.com",
-      "id": "evt_7cd6e7fbd3a032a9",
-      "language": "English",
-      "matched_regions": [
-        "mexico",
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 3.5,
-      "score_breakdown": {
         "region": 2.0,
-        "themes": 1.5,
+        "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T143000Z",
       "source_country": "United States",
       "tier": "medium",
-      "title": "France , Mexico condemn US strikes on Cuba ; demand respect for country sovereignty",
+      "title": "Russia Putin admits Finland missile incursion , blames technical fault",
       "tone": null,
-      "url": "http://www.batonrougepost.com/news/279529934/france-mexico-condemn-us-strikes-on-cuba-demand-respect-for-country-sovereignty"
+      "url": "https://www.westhawaiitoday.com/2026/12/29/nation-world-news/russias-putin-admits-finland-missile-incursion-blames-technical-fault/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "caribbeanherald.com",
-      "id": "evt_550b4b54b56b2339",
+      "domain": "thenation.com",
+      "id": "evt_719520af3381bd46",
       "language": "English",
       "matched_regions": [
-        "mexico",
         "cuba"
       ],
       "matched_themes": [
-        "strike"
+        "war"
       ],
       "region": "América Latina",
-      "score": 3.5,
+      "score": 4.0,
       "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
+        "region": 1.0,
+        "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T143000Z",
       "source_country": "United States",
       "tier": "medium",
-      "title": "France , Mexico condemn US strikes on Cuba ; demand respect for country sovereignty",
+      "title": "Congress Can Reassert its War Powers and Block Trump Cuba War Scheming",
       "tone": null,
-      "url": "http://www.caribbeanherald.com/news/279529934/france-mexico-condemn-us-strikes-on-cuba-demand-respect-for-country-sovereignty"
+      "url": "https://www.thenation.com/article/politics/congress-war-powers-block-trumps-cuba-war-scheming/"
+    },
+    {
+      "actors": [
+        "Spain"
+      ],
+      "domain": "publico.es",
+      "id": "evt_b846af66d531f4aa",
+      "language": "Spanish",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "bombard"
+      ],
+      "region": "América Latina",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "Spain",
+      "tier": "medium",
+      "title": "¿ Qué ha pasado entre Trump y Cuba ? Los motivos del bombardeo y sus consecuencias",
+      "tone": null,
+      "url": "https://www.publico.es/internacional/pasado-trump-cuba-motivos-bombardeo-consecuencias.html"
+    },
+    {
+      "actors": [
+        "Cuba"
+      ],
+      "domain": "cubaheadlines.com",
+      "id": "evt_f96057b8d6bf828a",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "América Latina",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "Cuba",
+      "tier": "medium",
+      "title": "Trump Warns of Severe Response if Cuban Regime Retaliates :  Our Patience Has Limits",
+      "tone": null,
+      "url": "https://www.cubaheadlines.com/articles/349365"
     },
     {
       "actors": [
         "India"
       ],
-      "domain": "freepressjournal.in",
-      "id": "evt_9946a0e526b69632",
+      "domain": "calcuttanews.net",
+      "id": "evt_247e2b21d9485b7d",
       "language": "English",
       "matched_regions": [
         "india",
@@ -720,46 +358,98 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T143000Z",
       "source_country": "India",
       "tier": "medium",
-      "title": "US Strikes On Cuba : India Calls For Respecting Sovereignty & Territorial Integrity",
+      "title": "India Left parties call nationwide protests against US Military strikes on Cuba",
       "tone": null,
-      "url": "https://www.freepressjournal.in/world/us-strikes-on-cuba-india-calls-for-respecting-sovereignty-territorial-integrity"
-    },
-    {
-      "actors": [
-        "Pakistan"
-      ],
-      "domain": "thefrontierpost.com",
-      "id": "evt_7f82f730b2dbd9c2",
-      "language": "English",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "MENA",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Pakistan",
-      "tier": "medium",
-      "title": "Brent futures edge lower as hopes of US - Iran talks offset tanker attacks",
-      "tone": null,
-      "url": "https://thefrontierpost.com/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks/"
+      "url": "http://www.calcuttanews.net/news/279531695/india-left-parties-call-nationwide-protests-against-us-military-strikes-on-cuba"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "patriotpost.us",
-      "id": "evt_6ac5290024989f60",
+      "domain": "ibtimes.com",
+      "id": "evt_2786edb31625cc63",
+      "language": "English",
+      "matched_regions": [
+        "iran",
+        "iranian"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Iranian Atomic Energy Chief Vows to Continue Its Program :  Stronger Than Before",
+      "tone": null,
+      "url": "https://www.ibtimes.com/iran-nuclear-program-continues-despite-war-3811368"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "organiser.org",
+      "id": "evt_393b908e90bf5b30",
+      "language": "English",
+      "matched_regions": [
+        "india"
+      ],
+      "matched_themes": [
+        "missile"
+      ],
+      "region": "Asia del Sur",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "India",
+      "tier": "medium",
+      "title": "Egypt eyes BrahMos missiles & joint production with India",
+      "tone": null,
+      "url": "https://organiser.org/2026/12/29/435247/defence/egypt-eyes-brahmos-missiles-explores-joint-production-and-defence-technology-cooperation-with-india/"
+    },
+    {
+      "actors": [
+        "Venezuela"
+      ],
+      "domain": "avn.info.ve",
+      "id": "evt_d0ac8d8abadc346d",
+      "language": "Spanish",
+      "matched_regions": [
+        "china",
+        "cuba"
+      ],
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 3.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "Venezuela",
+      "tier": "monitor",
+      "title": "China reitera su rechazo al ataque militar de EEUU contra Cuba",
+      "tone": null,
+      "url": "https://avn.info.ve/china-reitera-su-rechazo-al-ataque-militar-de-eeuu-contra-cuba/"
+    },
+    {
+      "actors": [
+        "United Kingdom"
+      ],
+      "domain": "express.co.uk",
+      "id": "evt_406ee865a3d6e523",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
@@ -772,75 +462,25 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
+      "seen_date": "20261229T143000Z",
+      "source_country": "United Kingdom",
       "tier": "monitor",
-      "title": "Democrats in Congress Are Planning to Wage War on the Supreme Court",
+      "title": "Horror as 34 Christians beheaded as gunmen swarm prayers | World | News",
       "tone": null,
-      "url": "https://patriotpost.us/opinion/1003885-democrats-in-congress-are-planning-to-wage-war-on-the-supreme-court"
+      "url": "https://www.express.co.uk/news/world/2277682/Mozambique-christians-beheaded-christmas-prayers"
     },
     {
       "actors": [
-        "Poland"
+        "Dominican Republic"
       ],
-      "domain": "dzieje.pl",
-      "id": "evt_cea0568b128d4b4c",
-      "language": "Polish",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Poland",
-      "tier": "monitor",
-      "title": "W wieku 98 lat zmarł kpt . Marek Szwarc „ Biały  – uczestnik Powstania Warszawskiego | dzieje . pl",
-      "tone": null,
-      "url": "https://dzieje.pl/wiadomosci/w-wieku-98-lat-zmarl-kpt-marek-szwarc-bialy-uczestnik-powstania-warszawskiego"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "come-on.de",
-      "id": "evt_6e65eedda9aea2dd",
-      "language": "German",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Germany",
-      "tier": "monitor",
-      "title": "US - Angriff auf Kuba : Warum Trumps Doktrin Moskau nützt",
-      "tone": null,
-      "url": "https://www.come-on.de/politik/us-angriff-auf-kuba-arum-trumps-doktrin-moskau-nuetzt-zr-94656843.html"
-    },
-    {
-      "actors": [
-        "Spain"
-      ],
-      "domain": "diariodelaltoaragon.es",
-      "id": "evt_8d660e2416ab77e7",
+      "domain": "elnacional.com.do",
+      "id": "evt_1adb7457deb3b6ce",
       "language": "Spanish",
       "matched_regions": [
         "cuba"
       ],
       "matched_themes": [
-        "terror"
+        "drone"
       ],
       "region": "América Latina",
       "score": 3.0,
@@ -849,22 +489,22 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Spain",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Dominican Republic",
       "tier": "monitor",
-      "title": "Abascal respalda el ataque de EEUU a Cuba para limitar la capacidad del  régimen de terror  comunista",
+      "title": "Irán rechaza las acusaciones de EE . UU . de haber suministrado drones de ataque a Cuba",
       "tone": null,
-      "url": "https://www.diariodelaltoaragon.es/noticias/actualidad/2026/12/28/abascal-respalda-ataque-eeuu-cuba-dictadura-comunista-2080370.html"
+      "url": "https://elnacional.com.do/mundo/iran-rechaza-acusaciones-ee-uu-haber-suministrado-drones-ataque-cuba_589946.html"
     },
     {
       "actors": [
-        "Spain"
+        "United States"
       ],
-      "domain": "ara.cat",
-      "id": "evt_39107fba69fbaf8b",
-      "language": "Catalan",
+      "domain": "surysur.net",
+      "id": "evt_85e0310dab411a7f",
+      "language": "Spanish",
       "matched_regions": [
-        "iran",
+        "gaza",
         "cuba"
       ],
       "matched_themes": [],
@@ -875,96 +515,72 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Spain",
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Reaccions de latac dels EUA a Cuba : la Xina i Rússia defensen la sobirania de Cuba , i a Europa abunda la cautela",
+      "title": "Cuba , la Gaza americana - SurySur",
       "tone": null,
-      "url": "https://www.ara.cat/internacional/america/xina-russia-condemnen-l-agressio-cuba-europa-abunda-cautela-aixi-reaccionat-mon-l-atac-trump_1_5955456.html"
+      "url": "https://www.surysur.net/cuba-la-gaza-americana/"
     },
     {
       "actors": [
-        "Czech Republic"
+        "Peru"
       ],
-      "domain": "reflex.cz",
-      "id": "evt_016b9411dfd3bda8",
-      "language": "Czech",
-      "matched_regions": [],
-      "matched_themes": [
-        "bombard"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Czech Republic",
-      "tier": "monitor",
-      "title": "Trump bombardoval Kubu . Režim nemá šanci | reflex . cz",
-      "tone": null,
-      "url": "https://www.reflex.cz/clanek/komentare/140102/divoky-trump-a-kuba-na-odpis-havane-zbyva-jedina-moznost-dohodnout-se.html"
-    },
-    {
-      "actors": [
-        "Netherlands"
-      ],
-      "domain": "drimble.nl",
-      "id": "evt_9ef6a064459255bb",
-      "language": "Dutch",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T160000Z",
-      "source_country": "Netherlands",
-      "tier": "monitor",
-      "title": "OM waarschuwt ´feestverstoorders´ jaarwisseling voor zware straf",
-      "tone": null,
-      "url": "https://drimble.nl/regio/zuid-holland/rijnmond-oost/109028938/om-waarschuwt-feestverstoorders-jaarwisseling-voor-zware-straf.html"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "keighleynews.co.uk",
-      "id": "evt_a05cc18e5896cb52",
-      "language": "English",
+      "domain": "diariocorreo.pe",
+      "id": "evt_d31b87d113b7632f",
+      "language": "Spanish",
       "matched_regions": [
+        "china",
         "cuba"
       ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 3.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 3.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
+      "seen_date": "20261229T141500Z",
+      "source_country": "Peru",
       "tier": "monitor",
-      "title": "What you need to know about US military strikes on Cuba",
+      "title": "México , Brasil , Rusia y China condenan ataque a Cuba",
       "tone": null,
-      "url": "https://www.keighleynews.co.uk/news/national/26849963.need-know-us-military-strikes-cuba/"
+      "url": "https://diariocorreo.pe/mundo/mexico-brasil-rusia-y-china-condenan-ataque-a-cuba-noticia/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "norfolkdailynews.com",
-      "id": "evt_d2dc39ae643634ab",
+      "domain": "wptf.com",
+      "id": "evt_4c6c2a1945d59a55",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Leaders around the globe criticize US attack on Cuba",
+      "tone": null,
+      "url": "https://www.wptf.com/2026/12/29/leaders-around-the-globe-criticize-us-attack-on-cuba/"
+    },
+    {
+      "actors": [
+        "United Kingdom"
+      ],
+      "domain": "halesowennews.co.uk",
+      "id": "evt_e50eaa1678341ccc",
       "language": "English",
       "matched_regions": [
         "cuba"
@@ -979,45 +595,313 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
+      "seen_date": "20261229T143000Z",
+      "source_country": "United Kingdom",
       "tier": "monitor",
-      "title": "Hundreds celebrate US strikes on Cuba in Miami Little Havana neighborhood | News National",
+      "title": "Andy Burnham says united kingdom has not seen  evidence to justify  US strikes in Cuba",
       "tone": null,
-      "url": "https://norfolkdailynews.com/news/national/news_national/hundreds-celebrate-us-strikes-on-cuba-in-miami-s-little-havana-neighborhood/article_0880fab2-7b13-4b64-9184-96ce362beee5.html"
+      "url": "https://www.halesowennews.co.uk/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba/"
     },
     {
       "actors": [
-        "Germany"
+        "Ireland"
       ],
-      "domain": "dw.com",
-      "id": "evt_ee0a5c9b22acfc0f",
-      "language": "Swahili",
+      "domain": "thejournal.ie",
+      "id": "evt_7ed2795bfe59c85c",
+      "language": "English",
       "matched_regions": [
-        "hezbollah",
-        "iraq"
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "Ireland",
+      "tier": "monitor",
+      "title": "Cuba poses no threat to the US , so why did Trump order this illegal , reckless strike ?",
+      "tone": null,
+      "url": "https://www.thejournal.ie:443/readme/larry-donnelly-column-us-strike-trump-cuba-7270864-Dec2026/"
+    },
+    {
+      "actors": [],
+      "domain": "gulfcoastnewsnow.com",
+      "id": "evt_3bfb42e20af024b7",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "The split lawmaker reactions to the US strikes on Cuba",
+      "tone": null,
+      "url": "https://www.gulfcoastnewsnow.com/article/split-lawmaker-reactions-us-strikes-on-cuba/74809598"
+    },
+    {
+      "actors": [
+        "Canada"
+      ],
+      "domain": "globalnews.ca",
+      "id": "evt_a75e8c34091e4228",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "Canada",
+      "tier": "monitor",
+      "title": "Travel , tech stocks poised to take a hit after U . S . strikes on Cuba - National",
+      "tone": null,
+      "url": "https://globalnews.ca/news/12208857/stock-markets-cuba-strikes/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wbaa.org",
+      "id": "evt_64238efd731f3a47",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "U . S . strikes on Cuba send ripples abroad . And , the science of keeping crime down",
+      "tone": null,
+      "url": "https://www.wbaa.org/npr-news/2026-12-29/u-s-strikes-on-cuba-send-ripples-abroad-and-the-science-of-keeping-crime-down"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wtae.com",
+      "id": "evt_7fee50a4682b9c2a",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Pittsburgh protesters rally against strikes on Cuba",
+      "tone": null,
+      "url": "https://www.wtae.com/article/pittsburgh-protesters-congress-cuba-strikes/74807236"
+    },
+    {
+      "actors": [
+        "United Kingdom"
+      ],
+      "domain": "timesandstar.co.uk",
+      "id": "evt_00f97abbd14f0246",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United Kingdom",
+      "tier": "monitor",
+      "title": "Andy Burnham says united kingdom has not seen  evidence to justify  US strikes in Cuba",
+      "tone": null,
+      "url": "https://www.timesandstar.co.uk/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wgxa.tv",
+      "id": "evt_005ced4de9a9784a",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Hope : Cuban Americans rally in West Palm Beach following U . S . military strikes on Cuba",
+      "tone": null,
+      "url": "https://wgxa.tv/news/nation-world/hope-cuban-americans-rally-in-west-palm-beach-following-us-military-strikes-on-cuba"
+    },
+    {
+      "actors": [
+        "United Kingdom"
+      ],
+      "domain": "express.co.uk",
+      "id": "evt_f9dc875daf5239ff",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United Kingdom",
+      "tier": "monitor",
+      "title": "Andy Burnham issues bombshell statement on Trump Cuba attack | Politics | News",
+      "tone": null,
+      "url": "https://www.express.co.uk/news/politics/2277695/andy-burnham-cuba-donald-trump"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wbaa.org",
+      "id": "evt_a1583c34391778e2",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Why well - timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "tone": null,
+      "url": "https://www.wbaa.org/npr-news/2026-12-29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "rttnews.com",
+      "id": "evt_42b440a06001ecea",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "US Attack On Cuba Violates International Law , Says UN Chief",
+      "tone": null,
+      "url": "https://www.rttnews.com/story.aspx?Id=3725840"
+    },
+    {
+      "actors": [
+        "Syria"
+      ],
+      "domain": "sana.sy",
+      "id": "evt_31fe5f38c882449a",
+      "language": "English",
+      "matched_regions": [
+        "sudan",
+        "ethiopia"
       ],
       "matched_themes": [],
-      "region": "MENA",
+      "region": "Cuerno de África",
       "score": 2.5,
       "score_breakdown": {
         "region": 2.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Germany",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Syria",
       "tier": "monitor",
-      "title": "Iraq yaimarisha ulinzi mvutano na Kataib Hezbollah wazidi",
+      "title": "Arab League holds emergency talks as Sudan - Ethiopia tensions rise",
       "tone": null,
-      "url": "https://www.dw.com/sw/iraq-mvutano-wa-kisiasa-na-kiusalama-waongezeka/a-80307755"
+      "url": "https://sana.sy/en/international/2372383/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "nbcmontana.com",
-      "id": "evt_553e0cb9899193c5",
+      "domain": "kedm.org",
+      "id": "evt_2d60309b4d9e94db",
       "language": "English",
       "matched_regions": [
         "cuba"
@@ -1032,25 +916,156 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T141500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "VOTE : Do you support the military strikes on Cuba ?",
+      "title": "Why well - timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
       "tone": null,
-      "url": "https://nbcmontana.com/question/vote-do-you-support-the-military-strikes-on-havana-cuba-question-of-the-day-president-trump-naval-shipyard-drone-missile-program-sanctions-escalation"
+      "url": "https://www.kedm.org/npr-news/2026-12-29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+    },
+    {
+      "actors": [
+        "Ukraine"
+      ],
+      "domain": "kyivpost.com",
+      "id": "evt_fbaf7ed9bcf7d5ea",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "Ukraine",
+      "tier": "monitor",
+      "title": "Protests Against US Strikes on Cuba Sweep European Cities",
+      "tone": null,
+      "url": "https://www.kyivpost.com/post/94159"
+    },
+    {
+      "actors": [
+        "Australia"
+      ],
+      "domain": "examiner.com.au",
+      "id": "evt_31891971cf12c0cd",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "Australia",
+      "tier": "monitor",
+      "title": "UK  cant support  Trump strike against Cuba",
+      "tone": null,
+      "url": "https://www.examiner.com.au/story/9415091/uk-cant-support-trumps-strike-against-cuba/"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "ilpost.it",
+      "id": "evt_3891fd6efadb7872",
+      "language": "Italian",
+      "matched_regions": [],
+      "matched_themes": [
+        "missile"
+      ],
+      "region": "Global",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Cosa sappiamo del missile e dellaereo russi in Finlandia",
+      "tone": null,
+      "url": "https://www.ilpost.it/2026/12/26/sconfinamenti-russi-finlandia-natale/?homepagePosition=19.1&referrerPost=3768009"
+    },
+    {
+      "actors": [],
+      "domain": "london-now.co.uk",
+      "id": "evt_60e02ea2014f9177",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "Andy Burnham says united kingdom has not seen  evidence to justify  US strikes in Cuba",
+      "tone": null,
+      "url": "https://www.london-now.co.uk/news/national/26851605.andy-burnham-says-uk-not-seen-evidence-justify-us-strikes-cuba/"
+    },
+    {
+      "actors": [
+        "Singapore"
+      ],
+      "domain": "businesstimes.com.sg",
+      "id": "evt_4ca72269a69d4ad8",
+      "language": "English",
+      "matched_regions": [
+        "cuba"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "América Latina",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 1.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "Singapore",
+      "tier": "monitor",
+      "title": "Britain says it cannot support US strike on Cuba , citing lack of evidence",
+      "tone": null,
+      "url": "https://www.businesstimes.com.sg/international/britain-says-it-cannot-support-us-strike-cuba-citing-lack-evidence"
     },
     {
       "actors": [
         "United Kingdom"
       ],
-      "domain": "leighjournal.co.uk",
-      "id": "evt_8a4c43fdbcd601c4",
+      "domain": "oxfordmail.co.uk",
+      "id": "evt_1e706ebb7373dfbf",
       "language": "English",
       "matched_regions": [
         "cuba"
       ],
       "matched_themes": [
-        "strike"
+        "attack"
       ],
       "region": "América Latina",
       "score": 2.5,
@@ -1059,25 +1074,25 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T141500Z",
       "source_country": "United Kingdom",
       "tier": "monitor",
-      "title": "US strike on Cuba a  clear breach of international law , Catherine Connolly says",
+      "title": "Oxfordshire figures condemn US military attack on Cuba",
       "tone": null,
-      "url": "https://www.leighjournal.co.uk/news/national/26849817.us-strike-cuba-clear-breach-international-law-catherine-connolly-says/"
+      "url": "https://www.oxfordmail.co.uk/news/26850981.oxfordshire-figures-condemn-us-military-attack-cuba/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "brainerddispatch.com",
-      "id": "evt_3baae945eef276b3",
+      "domain": "crooksandliars.com",
+      "id": "evt_a186c103239b1fee",
       "language": "English",
       "matched_regions": [
         "cuba"
       ],
       "matched_themes": [
-        "strike"
+        "attack"
       ],
       "region": "América Latina",
       "score": 2.5,
@@ -1086,19 +1101,19 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T141500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Miami Little Havana erupts in celebration after US strikes on Cuba",
+      "title": "Guess Who Fox News Is Blaming For Trump Attack Against Cuba ...",
       "tone": null,
-      "url": "https://www.brainerddispatch.com/news/national/miamis-little-havana-erupts-in-celebration-after-us-strikes-on-cuba"
+      "url": "https://crooksandliars.com/2026/12/guess-who-fox-news-blaming-attack-against"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "caribbeanherald.com",
-      "id": "evt_2b92f055b253304b",
+      "domain": "newstribune.com",
+      "id": "evt_ff9fbd9a34c1fcc8",
       "language": "English",
       "matched_regions": [
         "cuba"
@@ -1113,19 +1128,19 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T141500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Cuba poses no military threat : Foreign affairs expert Robinder Sachdev calls US strike  Rubio project",
+      "title": "Missouri , Kansas lawmakers split over Trump strike on Cuba , urge Congress to act",
       "tone": null,
-      "url": "http://www.caribbeanherald.com/news/279529970/cuba-poses-no-military-threat-foreign-affairs-expert-robinder-sachdev-calls-us-strike-rubio-project"
+      "url": "https://www.newstribune.com/news/2026/dec/29/missouri-kansas-lawmakers-split-over-trumps/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "foreignpolicy.com",
-      "id": "evt_002ca10dd727d670",
+      "domain": "kacu.org",
+      "id": "evt_9efc109f3124a3e1",
       "language": "English",
       "matched_regions": [
         "cuba"
@@ -1140,25 +1155,25 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T141500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "U . S . Strike on Cuba : What We Know",
+      "title": "Why well - timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
       "tone": null,
-      "url": "https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know/"
+      "url": "https://www.kacu.org/2026-12-29/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "wjactv.com",
-      "id": "evt_e3477b8e5c09fbb0",
+      "domain": "wsls.com",
+      "id": "evt_e602168acf122584",
       "language": "English",
       "matched_regions": [
         "cuba"
       ],
       "matched_themes": [
-        "strike"
+        "attack"
       ],
       "region": "América Latina",
       "score": 2.5,
@@ -1167,638 +1182,194 @@
         "themes": 1.5,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T141500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "VOTE : Do you support the military strikes on Cuba ?",
+      "title": "Leaders around the globe criticize US attack on Cuba",
       "tone": null,
-      "url": "https://wjactv.com/question/vote-do-you-support-the-military-strikes-on-havana-cuba-question-of-the-day-president-trump-naval-shipyard-drone-missile-program-sanctions-escalation"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "eastlondonadvertiser.co.uk",
-      "id": "evt_4914e06d88383e3d",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
-      "tier": "monitor",
-      "title": "UK  concerned  after Donald Trump launches strike against Cuba",
-      "tone": null,
-      "url": "https://www.eastlondonadvertiser.co.uk/news/national/26849718.uk-concerned-donald-trump-launches-strike-cuba/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "nbcdfw.com",
-      "id": "evt_cb0f0790cc97d0bb",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Why has the U . S . launched strikes against Cuba ? – NBC 5 Dallas - Fort Worth",
-      "tone": null,
-      "url": "https://www.nbcdfw.com/news/national-international/why-has-the-us-launched-strikes-against-cuba/4122322/"
+      "url": "https://www.wsls.com/news/world/2026/12/29/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/"
     },
     {
       "actors": [
         "Canada"
       ],
-      "domain": "winnipegfreepress.com",
-      "id": "evt_6d2a2e303578575f",
+      "domain": "tsn.ca",
+      "id": "evt_e166277ecc2a4323",
       "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
+      "matched_regions": [],
       "matched_themes": [
-        "attack"
+        "fighting"
       ],
-      "region": "América Latina",
-      "score": 2.5,
+      "region": "Global",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T143000Z",
       "source_country": "Canada",
       "tier": "monitor",
-      "title": "Travel disruptions deepen in the Caribbean and beyond after the US attacks Cuba – Winnipeg Free Press",
+      "title": "NBA MVP tiers : Luke Doncic , Victor Wembanyama fighting for title ?",
       "tone": null,
-      "url": "https://www.winnipegfreepress.com/business/2026/12/28/travel-disruptions-deepen-in-the-caribbean-and-beyond-after-the-us-attacks-cuba"
+      "url": "https://www.tsn.ca/nba/article/nba-mvp-tiers-doncic-wembanyama-fighting-for-title-n1-50900926/"
     },
     {
       "actors": [
-        "Australia"
+        "Finland"
       ],
-      "domain": "southernhighlandnews.com.au",
-      "id": "evt_b28e25ec6b68c6bc",
-      "language": "English",
+      "domain": "iltalehti.fi",
+      "id": "evt_9775b349d112b429",
+      "language": "Finnish",
       "matched_regions": [
-        "cuba"
+        "taiwan"
       ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Australia",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Finland",
       "tier": "monitor",
-      "title": "Trump hails  precision strike  on Cuba a success",
+      "title": "Trump varoitti kolmannesta maailmansodasta – Taiwanilta tiukka kuitti",
       "tone": null,
-      "url": "https://www.southernhighlandnews.com.au/story/9414731/trump-hails-precision-strike-on-cuba-a-success/"
-    },
-    {
-      "actors": [],
-      "domain": "investinglive.com",
-      "id": "evt_040c108c336110da",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "",
-      "tier": "monitor",
-      "title": "Trump : Strikes were a complete success on Cuba",
-      "tone": null,
-      "url": "https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/"
+      "url": "https://www.iltalehti.fi/ulkomaat/a/eab83c6e-f655-4f27-9fc2-549fbcca158a"
     },
     {
       "actors": [
-        "Oman"
+        "Portugal"
       ],
-      "domain": "timesofoman.com",
-      "id": "evt_59c2355d09eaa811",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
+      "domain": "sapo.pt",
+      "id": "evt_84c57bea25c8258f",
+      "language": "Portuguese",
+      "matched_regions": [],
       "matched_themes": [
-        "strike"
+        "drone"
       ],
-      "region": "América Latina",
-      "score": 2.5,
+      "region": "Global",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Oman",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Portugal",
       "tier": "monitor",
-      "title": "Trump says Cuba is  ready to talk  following US military strikes",
+      "title": "Tusk confirma que drone caído na Polónia é russo",
       "tone": null,
-      "url": "https://timesofoman.com/article/180932-trump-says-cuba-is-ready-to-talk-following-us-military-strikes"
+      "url": "https://sapo.pt/artigo/tusk-confirma-que-drone-caido-na-polonia-e-russo-6b33bcb78a37cc8e25a949e6"
     },
     {
       "actors": [
-        "United States"
+        "Romania"
       ],
-      "domain": "ksby.com",
-      "id": "evt_865e30e34fccafa1",
-      "language": "English",
+      "domain": "ziare.com",
+      "id": "evt_2f4ae31ce2bc0262",
+      "language": "Romanian",
       "matched_regions": [
-        "cuba"
+        "china"
       ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Romania",
       "tier": "monitor",
-      "title": "Cuba to expel US diplomats , halt repatriation flights following military strike",
+      "title": "Europa vrea să scape de dependența de China , dar propriile comunități îi blochează planurile . România , exemplu pentru întreaga UE",
       "tone": null,
-      "url": "https://www.ksby.com/us-news/cuba-to-expel-us-diplomats-halt-repatriation-flights-following-military-strike"
+      "url": "https://ziare.com/international/europa-dependenta-china-2056322"
     },
     {
       "actors": [
-        "United Kingdom"
+        "Brazil"
       ],
-      "domain": "borehamwoodtimes.co.uk",
-      "id": "evt_b28506434305a5ff",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
+      "domain": "diariodoamapa.com.br",
+      "id": "evt_d0eda863ec927b58",
+      "language": "Portuguese",
+      "matched_regions": [],
       "matched_themes": [
-        "strike"
+        "rebel"
       ],
-      "region": "América Latina",
-      "score": 2.5,
+      "region": "Global",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Brazil",
       "tier": "monitor",
-      "title": "UK  concerned  after Donald Trump launches strike against Cuba",
+      "title": "Adolescente que liderou rebelião no CIP e fez agente refém é apreendido pela Rotam em Santana – Diário do Amapá",
       "tone": null,
-      "url": "https://www.borehamwoodtimes.co.uk/news/national/26849718.uk-concerned-donald-trump-launches-strike-cuba/"
+      "url": "https://www.diariodoamapa.com.br/cadernos/policia/adolescente-que-liderou-rebeliao-no-cip-e-fez-agente-refem-e-apreendido-pela-rotam-em-santana/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "thewrap.com",
-      "id": "evt_b9135e420f7f0e10",
+      "domain": "krcu.org",
+      "id": "evt_7109743930a7aadb",
       "language": "English",
       "matched_regions": [
-        "cuba"
+        "china"
       ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "Asia-Pacífico",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T143000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Trump Unauthorized Attack on Cuba Condemned as  Reckless",
+      "title": "China may prioritize relationship despite rhetoric on U . S . export - control bills",
       "tone": null,
-      "url": "https://www.thewrap.com/media-platforms/politics/trump-cuba-attack-reactions-politicians/"
+      "url": "https://www.krcu.org/2026-12-29/china-may-prioritize-relationship-despite-rhetoric-on-u-s-export-control-bills"
     },
     {
       "actors": [
-        "United States"
+        "Greece"
       ],
-      "domain": "caribbeanherald.com",
-      "id": "evt_7a5a1a4d1859be2d",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
+      "domain": "newsbomb.gr",
+      "id": "evt_0a91d9ad50b37c87",
+      "language": "Greek",
+      "matched_regions": [],
       "matched_themes": [
-        "strike"
+        "drone"
       ],
-      "region": "América Latina",
-      "score": 2.5,
+      "region": "Global",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 0.0,
+        "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
+      "seen_date": "20261229T141500Z",
+      "source_country": "Greece",
       "tier": "monitor",
-      "title": "Homeland or death , we shall overcome : Cuba responds to US strikes as Trump claims weapons destroyed",
+      "title": "« Στρατός » τεχνητής νοημοσύνης στο Ισραήλ : Στόχος για 1 . 000 . 000 drones και αυτόνομες μονάδες",
       "tone": null,
-      "url": "http://www.caribbeanherald.com/news/279529557/homeland-or-death-we-shall-overcome-cuba-responds-to-us-strikes-as-trump-claims-weapons-destroyed"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "leighjournal.co.uk",
-      "id": "evt_74db763808f767b2",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
-      "tier": "monitor",
-      "title": "UK  concerned  after Donald Trump launches strike against Cuba",
-      "tone": null,
-      "url": "https://www.leighjournal.co.uk/news/national/26849718.uk-concerned-donald-trump-launches-strike-cuba/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "fox23maine.com",
-      "id": "evt_db241b099d529cc0",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "VOTE : Do you support the military strikes on Cuba ?",
-      "tone": null,
-      "url": "https://fox23maine.com/question/vote-do-you-support-the-military-strikes-on-havana-cuba-question-of-the-day-president-trump-naval-shipyard-drone-missile-program-sanctions-escalation"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "caribbeanherald.com",
-      "id": "evt_4732ffcd654c0360",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Homeland or death : Cuba reacts to US attack",
-      "tone": null,
-      "url": "http://www.caribbeanherald.com/news/279529655/homeland-or-death-cuba-reacts-to-us-attack"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "northwichguardian.co.uk",
-      "id": "evt_9008313a92e0ae37",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
-      "tier": "monitor",
-      "title": "UK  concerned  after Donald Trump launches strike against Cuba",
-      "tone": null,
-      "url": "https://www.northwichguardian.co.uk/news/national/26849718.uk-concerned-donald-trump-launches-strike-cuba/"
-    },
-    {
-      "actors": [
-        "Nigeria"
-      ],
-      "domain": "premiumtimesng.com",
-      "id": "evt_d7870d73884ea7cf",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Nigeria",
-      "tier": "monitor",
-      "title": "African activists , intellectuals kick against US attack on Cuba",
-      "tone": null,
-      "url": "https://www.premiumtimesng.com/news/top-news/935288-african-activists-intellectuals-kick-against-us-attack-on-cuba.html"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "orovillemr.com",
-      "id": "evt_2faecc13d6c21577",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "US stocks fall following strikes on Cuba , pullback in big tech stocks",
-      "tone": null,
-      "url": "https://www.orovillemr.com/2026/12/28/financial-markets-cuba-strikes/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "fox23maine.com",
-      "id": "evt_0c0cc43ebbade3cc",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "FAA halts US flights in Cuban airspace after strikes on Havana",
-      "tone": null,
-      "url": "https://fox23maine.com/news/nation-world/faa-federal-aviation-administration-halts-us-flights-in-cuban-airspace-after-military-strikes-on-havana-emergency-restriction-american-airlines-southwest-president-trump"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wlky.com",
-      "id": "evt_9b6bc6d265cf5be1",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Reactions pour in following US strikes on Cuba",
-      "tone": null,
-      "url": "https://www.wlky.com/article/world-leaders-react-us-strikes-cuba/74802375"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "politicalwire.com",
-      "id": "evt_cba3b7b98105c331",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Schumer Wasnt Consulted Before Strikes On Cuba",
-      "tone": null,
-      "url": "https://politicalwire.com/2026/12/28/schumer-wasnt-consulted-before-strikes-on-cuba/"
-    },
-    {
-      "actors": [
-        "Australia"
-      ],
-      "domain": "areanews.com.au",
-      "id": "evt_ff34dbd43f7ab689",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Australia",
-      "tier": "monitor",
-      "title": "Trump hails  precision strike  on Cuba a success",
-      "tone": null,
-      "url": "https://www.areanews.com.au/story/9414731/trump-hails-precision-strike-on-cuba-a-success/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "wlky.com",
-      "id": "evt_43c77bd0c8182753",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Rep . Thomas Massie says Congress did not authorize military strikes on Cuba",
-      "tone": null,
-      "url": "https://www.wlky.com/article/cuba-strikes-thomas-massie-trump-kentucky/74802882"
-    },
-    {
-      "actors": [
-        "Australia"
-      ],
-      "domain": "manningrivertimes.com.au",
-      "id": "evt_9ed30d70a0a6c5e3",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Australia",
-      "tier": "monitor",
-      "title": "Trump hails  precision strike  on Cuba a success",
-      "tone": null,
-      "url": "https://www.manningrivertimes.com.au/story/9414731/trump-hails-precision-strike-on-cuba-a-success/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "eastlondonadvertiser.co.uk",
-      "id": "evt_f76a5ea2ad61ec4d",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United Kingdom",
-      "tier": "monitor",
-      "title": "What you need to know about US military strikes on Cuba",
-      "tone": null,
-      "url": "https://www.eastlondonadvertiser.co.uk/news/national/26849963.need-know-us-military-strikes-cuba/"
+      "url": "https://www.newsbomb.gr/kosmos/story/1786428/stratos-texnitis-noimosynis-sto-israil-stoxos-gia-1-ekatommyrio-drones-kai-aftonomes-monades"
     },
     {
       "actors": [
         "Vietnam"
       ],
       "domain": "vietgiaitri.com",
-      "id": "evt_315efc156732659b",
+      "id": "evt_ec1813cb62a76761",
       "language": "Vietnamese",
       "matched_regions": [
         "ukraine"
@@ -1811,173 +1382,72 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
+      "seen_date": "20261229T141500Z",
       "source_country": "Vietnam",
       "tier": "monitor",
-      "title": "Quan chức Ukraine cảnh báo nguy cơ Kiev bị chia cắt",
+      "title": "Loạt thiết bị giúp Nga đối phó UAV tích hợp Starlink của Ukraine",
       "tone": null,
-      "url": "https://vietgiaitri.com/quan-chuc-ukraine-canh-bao-nguy-co-kiev-bi-chia-cat-20261228i7845204/"
+      "url": "https://vietgiaitri.com/loat-thiet-bi-giup-nga-doi-pho-uav-tich-hop-starlink-cua-ukraine-20261229i7845948/"
     },
     {
       "actors": [
-        "Italy"
+        "Romania"
       ],
-      "domain": "castedduonline.it",
-      "id": "evt_80af68b301b7c5b5",
-      "language": "Italian",
+      "domain": "bursa.ro",
+      "id": "evt_0af4602e8682eab0",
+      "language": "Romanian",
       "matched_regions": [
-        "cuba",
-        "united states"
+        "nato"
       ],
       "matched_themes": [],
-      "region": "América Latina",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Italy",
-      "tier": "monitor",
-      "title": "Cuba sotto le bombe united states , Tajani :  Abbiamo chiesto di cessare gli attacchi , gli italiani stanno bene",
-      "tone": null,
-      "url": "https://www.castedduonline.it/cuba-sotto-le-bombe-usa-tajani-abbiamo-chiesto-di-cessare-gli-attacchi-gli-italiani-stanno-bene/"
-    },
-    {
-      "actors": [
-        "Albania"
-      ],
-      "domain": "botasot.info",
-      "id": "evt_f7a21b783f9fbe5f",
-      "language": "Albanian",
-      "matched_regions": [
-        "iran"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Albania",
-      "tier": "monitor",
-      "title": "Irani konfirmon mesazhin e Vance dhe Bessent , refuzon bisedimet e drejtpërdrejta me SHBA - në",
-      "tone": null,
-      "url": "https://www.botasot.info/bota/2563451/irani-konfirmon-mesazhin-e-vance-dhe-bessent-refuzon-bisedimet-e-drejtperdrejta-me-shba-ne/"
-    },
-    {
-      "actors": [
-        "Ghana"
-      ],
-      "domain": "ghanamma.com",
-      "id": "evt_7bc4b934cc88f91f",
-      "language": "English",
-      "matched_regions": [
-        "israel"
-      ],
-      "matched_themes": [],
-      "region": "MENA",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Ghana",
-      "tier": "monitor",
-      "title": "Israel Eisenkot orders task force to tackle violence after 100 arrested during anti - govt riots – Ghanamma . com",
-      "tone": null,
-      "url": "https://www.ghanamma.com/2026/12/28/israels-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots-3/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "fool.com",
-      "id": "evt_5a2f7f6af356853c",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "strike"
-      ],
       "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "One Strike Isnt a Defense Budget | The Motley Fool",
-      "tone": null,
-      "url": "https://www.fool.com/investing/2026/12/28/one-strike-isn-t-a-defense-budget/"
-    },
-    {
-      "actors": [
-        "Venezuela"
-      ],
-      "domain": "informe21.com",
-      "id": "evt_e881b68546742284",
-      "language": "Spanish",
-      "matched_regions": [
-        "venezuela"
-      ],
-      "matched_themes": [],
-      "region": "América Latina",
       "score": 1.5,
       "score_breakdown": {
         "region": 1.5,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Venezuela",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Romania",
       "tier": "monitor",
-      "title": "Las noticias políticas del 28Dic en Venezuela",
+      "title": "Interfax : Lavrov reafirmă cererile Rusiei din 2021 pentru extinderea NATO şi revenirea la graniţele din 1997",
       "tone": null,
-      "url": "https://www.informe21.com/post/las-noticias-pol%C3%ADticas-del-28dic-en-venezuela"
+      "url": "https://www.bursa.ro/interfax-lavrov-reafirma-cererile-rusiei-din-2021-pentru-extinderea-nato-si-revenirea-la-granitele-din-1997-48985167"
     },
     {
       "actors": [
-        "United States"
+        "Lithuania"
       ],
-      "domain": "naturalnews.com",
-      "id": "evt_5db00bd6a30308fd",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "troops"
+      "domain": "15min.lt",
+      "id": "evt_b064a9e7fd1001cb",
+      "language": "Lithuanian",
+      "matched_regions": [
+        "hormuz"
       ],
-      "region": "Global",
+      "matched_themes": [],
+      "region": "MENA",
       "score": 1.5,
       "score_breakdown": {
-        "region": 0.0,
-        "themes": 1.5,
+        "region": 1.5,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "United States",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Lithuania",
       "tier": "monitor",
-      "title": "Japan Agrees Record $10 Billion Payment for Hosting U . S . Troops – NaturalNews . com",
+      "title": "Po drono atakos prieš laivą Hormuzo sąsiauryje žuvo Indijos jūreivis",
       "tone": null,
-      "url": "https://www.naturalnews.com/2026-12-28-japan-agrees-record-10b-for-hosting-us-troops.html"
+      "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/po-drono-atakos-pries-laiva-hormuzo-sasiauryje-zuvo-indijos-jureivis-57-2838424"
     },
     {
       "actors": [
-        "Spain"
+        "Ivory Coast"
       ],
-      "domain": "ultimahora.es",
-      "id": "evt_f35cd7abd9062eb8",
-      "language": "Spanish",
+      "domain": "koaci.com",
+      "id": "evt_3529fc397d342103",
+      "language": "French",
       "matched_regions": [
-        "mali"
+        "burkina"
       ],
       "matched_themes": [],
       "region": "Sahel",
@@ -1987,12 +1457,87 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261228T161500Z",
-      "source_country": "Spain",
+      "seen_date": "20261229T143000Z",
+      "source_country": "Ivory Coast",
       "tier": "monitor",
-      "title": "Antoni Pons : « Espero que el ataque a La Habana sea un punto de inflexión para normalizar las relaciones con Estados Unidos »",
+      "title": "Burkina Faso : le gouvernement interdit la vente darticles militaires par des particuliers",
       "tone": null,
-      "url": "https://www.ultimahora.es/noticias/local/2026/12/28/2778267/antoni-pons-espero-ataque-habana-sea-punto-inflexion-para-normalizar-relaciones-estados-unidos.html"
+      "url": "https://www.koaci.com/article/2026/12/29/burkina-faso/societe/burkina-faso-le-gouvernement-interdit-la-vente-darticles-militaires-par-des-particuliers_204206.html"
+    },
+    {
+      "actors": [
+        "Croatia"
+      ],
+      "domain": "dnevnik.hr",
+      "id": "evt_2c7cd164e49388ae",
+      "language": "Croatian",
+      "matched_regions": [
+        "nato"
+      ],
+      "matched_themes": [],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T143000Z",
+      "source_country": "Croatia",
+      "tier": "monitor",
+      "title": "Poljski premijer poslao upozorenje :  Pokušavaju podijeliti NATO članice",
+      "tone": null,
+      "url": "https://dnevnik.hr/vijesti/svijet/poljski-premijer-odbacio-putinove-tvrdnje-nase-sluzbe-potvrdile-su-da-je-dron-ruski---1023736.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "dailykos.com",
+      "id": "evt_4534ca9ba2492551",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "attack"
+      ],
+      "region": "Global",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "Abbreviated Pundit Roundup : We attacked without provocation yet again , so what now ?",
+      "tone": null,
+      "url": "https://www.dailykos.com/stories/2026/12/29/800148014/community/abbreviated-pundit-roundup/"
+    },
+    {
+      "actors": [
+        "Syria"
+      ],
+      "domain": "naharnet.com",
+      "id": "evt_df57f36a48734e6e",
+      "language": "English",
+      "matched_regions": [
+        "lebanon"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20261229T141500Z",
+      "source_country": "Syria",
+      "tier": "monitor",
+      "title": "Arnault urges  national unity of purpose  in Lebanon",
+      "tone": null,
+      "url": "https://www.naharnet.com:443/stories/en/324716-arnault-urges-national-unity-of-purpose-in-lebanon"
     }
   ],
   "filters": {
@@ -2006,13 +1551,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-28T16:36:11Z",
+  "generated_at": "2026-12-29T14:59:13Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 5,
-    "medium": 22,
-    "monitor": 47
+    "high": 6,
+    "medium": 9,
+    "monitor": 43
   },
-  "total_events": 74
+  "total_events": 58
 }
