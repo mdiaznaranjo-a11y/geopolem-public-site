@@ -42,6 +42,17 @@ export const VIDEO_CATEGORIES = {
 //   editorialClose — optional editorial sign-off line shown in the player
 export const VIDEOS = [
   {
+    id: 'cuba-no-es-venezuela',
+    title: 'Cuba no es Venezuela: ¿quién abre la puerta desde dentro?',
+    category: 'hemisferio', language: 'ES', subtitles: ['ES'], duration: '5:09',
+    description: 'La pregunta no es quién será la Delcy cubana, sino quién, desde dentro, dejará que el cambio ocurra. Información revisada hasta las 7:30, hora de Luxemburgo, del 30 de diciembre de 2026.',
+    poster: './cuba-no-es-venezuela/miniatura.jpg',
+    webUrl: './cuba-no-es-venezuela/',
+    episodeLabel: 'Ver el análisis y las fuentes',
+    youtubeUrl: 'https://www.youtube.com/watch?v=_LaX2nrjj-8',
+    orientation: 'horizontal', featured: false,
+  },
+  {
     id: 'cuba-ultima-hora',
     title: 'Última hora: ataque en el puerto de La Habana',
     category: 'hemisferio', language: 'ES', subtitles: ['ES'], duration: '2:35',
