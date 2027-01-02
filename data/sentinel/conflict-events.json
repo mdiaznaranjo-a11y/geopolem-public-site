@@ -2,346 +2,852 @@
   "events": [
     {
       "actors": [
-        "United Kingdom"
-      ],
-      "domain": "mirror.co.uk",
-      "id": "evt_0abebfb3105acc85",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Europa del Este",
-      "score": 7.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
-      "tier": "high",
-      "title": "From assassination to a peace deal : Ten ways the Russia - Ukraine war could end",
-      "tone": null,
-      "url": "https://www.mirror.co.uk/news/world-news/how-ukraine-russia-war-ends-37985261"
-    },
-    {
-      "actors": [
-        "Ireland"
-      ],
-      "domain": "irishexaminer.com",
-      "id": "evt_c062121f10fb0ace",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Europa del Este",
-      "score": 7.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Ireland",
-      "tier": "high",
-      "title": "Russia and Ukraine begin final stage of their largest prisoner of war swap",
-      "tone": null,
-      "url": "https://www.irishexaminer.com/world/arid-41955640.html"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "gazetteherald.co.uk",
-      "id": "evt_09284877b130915f",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Europa del Este",
-      "score": 7.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
-      "tier": "high",
-      "title": "Russia and Ukraine begin final stage of their largest prisoner of war swap",
-      "tone": null,
-      "url": "https://www.gazetteherald.co.uk/news/national/26854870.russia-ukraine-begin-final-stage-largest-prisoner-war-swap/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "timesandstar.co.uk",
-      "id": "evt_24e82a3e2a3df462",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Europa del Este",
-      "score": 7.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
-      "tier": "high",
-      "title": "Russia and Ukraine begin final stage of their largest prisoner of war swap",
-      "tone": null,
-      "url": "https://www.timesandstar.co.uk/news/national/26854870.russia-ukraine-begin-final-stage-largest-prisoner-war-swap/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "chesterstandard.co.uk",
-      "id": "evt_6f8daf9abf82bd85",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia"
-      ],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Europa del Este",
-      "score": 7.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
-      "tier": "high",
-      "title": "Russia and Ukraine begin final stage of their largest prisoner of war swap",
-      "tone": null,
-      "url": "https://www.chesterstandard.co.uk/news/national/26854870.russia-ukraine-begin-final-stage-largest-prisoner-war-swap/"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "ibtimes.co.uk",
-      "id": "evt_9209c2a50ecb25d9",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia",
-        "russian"
-      ],
-      "matched_themes": [
-        "drone"
-      ],
-      "region": "Europa del Este",
-      "score": 6.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
-      "tier": "high",
-      "title": "Russian Soldiers Dress as Grannies in Desperate Bid to Outsmart Ukraine Drones in Occupied Oleshky",
-      "tone": null,
-      "url": "https://www.ibtimes.co.uk/russian-soldiers-disguise-themselves-elderly-women-oleshky-1841929"
-    },
-    {
-      "actors": [
         "United States"
       ],
-      "domain": "1035thebeat.iheart.com",
-      "id": "evt_d70daeac6bbcc7d3",
+      "domain": "wflaorlando.iheart.com",
+      "id": "evt_08dc4c846c586382",
       "language": "English",
       "matched_regions": [
-        "cuba"
+        "israel",
+        "iran"
       ],
       "matched_themes": [
         "airstrike",
         "strike"
       ],
-      "region": "América Latina",
-      "score": 5.5,
+      "region": "MENA",
+      "score": 8.5,
       "score_breakdown": {
-        "region": 1.0,
+        "region": 4.0,
         "themes": 4.5,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T131500Z",
       "source_country": "United States",
-      "tier": "medium",
-      "title": "Fidel Castro Exiled Daughter Says Cuba Regime Must Be  Pushed Out  Following U . S . Airstrikes",
+      "tier": "high",
+      "title": "Iran Vows  Crushing  Response To U . S .- Israeli Airstrikes",
       "tone": null,
-      "url": "https://1035thebeat.iheart.com/content/2026-12-30-fidel-castros-exiled-daughter-says-cubas-regime-must-be-pushed-out-following-us-airstrikes/"
+      "url": "https://wflaorlando.iheart.com/content/2027-01-02-iran-vows-crushing-response-to-us-israeli-airstrikes/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "wchstv.com",
-      "id": "evt_3a69139266690b33",
+      "domain": "kxic.iheart.com",
+      "id": "evt_109aa8c1c25b58c0",
       "language": "English",
       "matched_regions": [
-        "cuba"
+        "israel",
+        "iran"
       ],
       "matched_themes": [
         "airstrike",
         "strike"
       ],
-      "region": "América Latina",
-      "score": 5.5,
+      "region": "MENA",
+      "score": 8.5,
       "score_breakdown": {
-        "region": 1.0,
+        "region": 4.0,
         "themes": 4.5,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T131500Z",
       "source_country": "United States",
-      "tier": "medium",
-      "title": "Pope Leo XIV urges US and Cuba to  engage in sincere dialogue  after airstrikes",
+      "tier": "high",
+      "title": "Iran Vows  Crushing  Response To U . S .- Israeli Airstrikes",
       "tone": null,
-      "url": "https://wchstv.com/news/nation-world/pope-leo-xiv-urges-us-and-cuba-to-engage-in-sincere-dialogue-after-airstrikes-holy-see-rome-catholic-trump-administration-missiles-drones-caribbean-island-nation-havana-naval-shipyard-diplomatic-relations"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "gatorrocks.iheart.com",
-      "id": "evt_9d46bb53919d6ab5",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "airstrike",
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 4.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Fidel Castro Exiled Daughter Says Cuba Regime Must Be  Pushed Out  Following U . S . Airstrikes",
-      "tone": null,
-      "url": "https://gatorrocks.iheart.com/content/2026-12-30-fidel-castros-exiled-daughter-says-cubas-regime-must-be-pushed-out-following-us-airstrikes/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "local12.com",
-      "id": "evt_17fb2e2303629b26",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "airstrike",
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 5.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 4.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
-      "tier": "medium",
-      "title": "Pope Leo XIV urges US and Cuba to  engage in sincere dialogue  after airstrikes",
-      "tone": null,
-      "url": "https://local12.com/news/nation-world/pope-leo-xiv-urges-us-and-cuba-to-engage-in-sincere-dialogue-after-airstrikes-holy-see-rome-catholic-trump-administration-missiles-drones-caribbean-island-nation-havana-naval-shipyard-diplomatic-relations"
-    },
-    {
-      "actors": [
-        "Switzerland"
-      ],
-      "domain": "tdg.ch",
-      "id": "evt_6706dbd14d83f4b0",
-      "language": "French",
-      "matched_regions": [
-        "ukraine"
-      ],
-      "matched_themes": [
-        "missile"
-      ],
-      "region": "Europa del Este",
-      "score": 4.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 2.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Switzerland",
-      "tier": "medium",
-      "title": "Ukraine : Zelensky annonce plus de 50 missiles russes en une nuit",
-      "tone": null,
-      "url": "https://www.tdg.ch/ukraine-zelensky-annonce-plus-de-50-missiles-russes-en-une-nuit-967184200004"
-    },
-    {
-      "actors": [
-        "Romania"
-      ],
-      "domain": "dailybusiness.ro",
-      "id": "evt_b2bb1dac8ed9db7f",
-      "language": "Romanian",
-      "matched_regions": [
-        "taiwan"
-      ],
-      "matched_themes": [
-        "conflict"
-      ],
-      "region": "Asia-Pacífico",
-      "score": 4.5,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 2.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Romania",
-      "tier": "medium",
-      "title": "Taiwanul îl acuză pe Donald Trump de declarații „ mincinoase  privind o posibilă invazie chineză . Miza conflictului : exporturile de cipuri",
-      "tone": null,
-      "url": "https://www.dailybusiness.ro/stiri-externe/taiwanul-il-acuza-pe-donald-trump-de-declaratii-mincinoase-privind-o-posibila-invazie-chineza-miza-conflictului-exporturile-de-cipuri-558277/"
+      "url": "https://kxic.iheart.com/content/2027-01-02-iran-vows-crushing-response-to-us-israeli-airstrikes/"
     },
     {
       "actors": [
         "India"
       ],
-      "domain": "thehindu.com",
-      "id": "evt_baadad9b466fdd4d",
+      "domain": "freepressjournal.in",
+      "id": "evt_73d664fd62ef3ece",
       "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "war",
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 8.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 4.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "India",
+      "tier": "high",
+      "title": "Iran Will Remain Unbreakable : President Masoud Pezeshkian Issues Fresh Warning To US , Israel After Joint Strikes",
+      "tone": null,
+      "url": "https://www.freepressjournal.in/world/iran-will-remain-unbreakable-president-masoud-pezeshkian-issues-fresh-warning-to-us-israel-after-joint-strikes"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "israelherald.com",
+      "id": "evt_2942c215826691c1",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike",
+        "killed"
+      ],
+      "region": "MENA",
+      "score": 7.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Israel",
+      "tier": "high",
+      "title": "At least 97 killed , 389 injured in US - Israeli strikes across Iran",
+      "tone": null,
+      "url": "http://www.israelherald.com/news/279539188/at-least-97-killed-389-injured-in-us-israeli-strikes-across-iran"
+    },
+    {
+      "actors": [
+        "Australia"
+      ],
+      "domain": "dailyliberal.com.au",
+      "id": "evt_045c62a878975fda",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Australia",
+      "tier": "high",
+      "title": "Calls for restraint as US and Israel reignite Iran war",
+      "tone": null,
+      "url": "https://www.dailyliberal.com.au/story/9416360/calls-for-restraint-as-us-and-israel-reignite-iran-war/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "55krc.iheart.com",
+      "id": "evt_1a896d948866a47c",
+      "language": "English",
+      "matched_regions": [
+        "iran",
+        "iranian"
+      ],
+      "matched_themes": [
+        "strike",
+        "nuclear"
+      ],
+      "region": "MENA",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "IAEA Seeks Info After Strike On Iranian Nuclear Facility",
+      "tone": null,
+      "url": "https://55krc.iheart.com/content/2027-01-02-iaea-seeks-info-after-strike-on-iranian-nuclear-facility/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "westchester.news12.com",
+      "id": "evt_c1c666f8e511bdbd",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "News 12 | Westchester | Us And Israel Target Irans Leaders Escalating Unpopular War As Tehran Retaliates Across The Region",
+      "tone": null,
+      "url": "https://westchester.news12.com/2027/01/02/us-and-israel-target-irans-leaders-escalating-unpopular-war-as-tehran-retaliates-across-the-region/5fZkTmPWPLSMSN3NXwQWat"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wmeq.iheart.com",
+      "id": "evt_787a9e807903d325",
+      "language": "English",
+      "matched_regions": [
+        "iran",
+        "iranian"
+      ],
+      "matched_themes": [
+        "strike",
+        "nuclear"
+      ],
+      "region": "MENA",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "IAEA Seeks Info After Strike On Iranian Nuclear Facility | NewsTalk WMEQ",
+      "tone": null,
+      "url": "https://wmeq.iheart.com/content/2027-01-02-iaea-seeks-info-after-strike-on-iranian-nuclear-facility/"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "wmrn.iheart.com",
+      "id": "evt_9789d041cd5f9fad",
+      "language": "English",
+      "matched_regions": [
+        "iran",
+        "iranian"
+      ],
+      "matched_themes": [
+        "strike",
+        "nuclear"
+      ],
+      "region": "MENA",
+      "score": 7.0,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "United States",
+      "tier": "high",
+      "title": "IAEA Seeks Info After Strike On Iranian Nuclear Facility",
+      "tone": null,
+      "url": "https://wmrn.iheart.com/content/2027-01-02-iaea-seeks-info-after-strike-on-iranian-nuclear-facility/"
+    },
+    {
+      "actors": [
+        "Albania"
+      ],
+      "domain": "albeu.com",
+      "id": "evt_183273e35098a5df",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "conflict",
+        "escalate"
+      ],
+      "region": "MENA",
+      "score": 6.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 4.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Albania",
+      "tier": "high",
+      "title": "Conflict escalates in the Middle East , Iran says it has hit American bases",
+      "tone": null,
+      "url": "https://albeu.com/english/conflict-escalates-in-the-middle-east-iran-says-it-has-hit-american-bases/1162557/"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "jpost.com",
+      "id": "evt_068f754cee053886",
+      "language": "English",
+      "matched_regions": [
+        "iran",
+        "iranian"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 6.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Israel",
+      "tier": "high",
+      "title": "Iran revises military target list , warns neighbors , says Iranian senior official",
+      "tone": null,
+      "url": "https://www.jpost.com:443/middle-east/iran-news/article-920105"
+    },
+    {
+      "actors": [
+        "Afghanistan"
+      ],
+      "domain": "pajhwok.com",
+      "id": "evt_988de0d6b37891e4",
+      "language": "English",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [
+        "strike",
+        "killed"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Afghanistan",
+      "tier": "medium",
+      "title": "14 killed , 68 injured in US - Israeli strikes on Mashhad , Tehran",
+      "tone": null,
+      "url": "https://pajhwok.com/2027/01/02/14-killed-68-injured-in-us-israeli-strikes-on-mashhad-tehran/"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "internazionale.it",
+      "id": "evt_4a8407721e130db5",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Italy",
+      "tier": "medium",
+      "title": "Reaction to renewed US and Israeli strikes on Iran",
+      "tone": null,
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/reaction-to-renewed-us-and-israeli-strikes-on-iran"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "israelherald.com",
+      "id": "evt_6e666b5f5744db56",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Israel",
+      "tier": "medium",
+      "title": "US - Israel strikes targeted Iran Supreme Leader Mojtaba Khamenei : IDF spokesperson confirms",
+      "tone": null,
+      "url": "http://www.israelherald.com/news/279539007/us-israel-strikes-targeted-iran-supreme-leader-mojtaba-khamenei-idf-spokesperson-confirms"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "israelherald.com",
+      "id": "evt_df3eb4c00c21b7c5",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran",
+        "china"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Israel",
+      "tier": "medium",
+      "title": "China condemns fresh US - Israel strikes on Iran , calls for immediate cessation of military action",
+      "tone": null,
+      "url": "http://www.israelherald.com/news/279539148/china-condemns-fresh-us-israel-strikes-on-iran-calls-for-immediate-cessation-of-military-action"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "econotimes.com",
+      "id": "evt_abf975f8059ad196",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "U . S . and Israeli Strikes on Iran Raise Stakes for Gulf Energy Routes",
+      "tone": null,
+      "url": "https://econotimes.com/U-S-and-Israeli-Strikes-on-Iran-Raise-Stakes-for-Gulf-Energy-Routes-1791518"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "bignewsnetwork.com",
+      "id": "evt_80bcd64308431a18",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran",
+        "iranian"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "Our nation will remain unbreakable : Iranian President Pezeshkian vows  crushing response  after US - Israeli strikes",
+      "tone": null,
+      "url": "http://www.bignewsnetwork.com/news/279539147/our-nation-will-remain-unbreakable-iranian-president-pezeshkian-vows-crushing-response-after-us-israeli-strikes"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "jpost.com",
+      "id": "evt_d203dbe3a4ca22ec",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Israel",
+      "tier": "medium",
+      "title": "Amid renewed US - Israeli strikes , Iran president vows harsh response",
+      "tone": null,
+      "url": "https://www.jpost.com:443/middle-east/iran-news/article-920100"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "upstreamonline.com",
+      "id": "evt_c83ac7618a79393a",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "US and Israel launch new wave of strikes on Iran",
+      "tone": null,
+      "url": "https://www.upstreamonline.com/politics/us-and-israel-launch-new-wave-of-strikes-on-iran/2-1-2094477"
+    },
+    {
+      "actors": [
+        "Ghana"
+      ],
+      "domain": "ghanamma.com",
+      "id": "evt_bc04c9b602f22513",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Ghana",
+      "tier": "medium",
+      "title": "The U . S . and Israel have launched new strikes against Iran – Ghanamma . com",
+      "tone": null,
+      "url": "https://www.ghanamma.com/2027/01/02/the-u-s-and-israel-have-launched-new-strikes-against-iran-25/"
+    },
+    {
+      "actors": [
+        "Ukraine"
+      ],
+      "domain": "kyivpost.com",
+      "id": "evt_57b827193a7de5ff",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Ukraine",
+      "tier": "medium",
+      "title": "Israel Attempts to Kill Iran Supreme Leader in Mashhad Strike",
+      "tone": null,
+      "url": "https://www.kyivpost.com/post/94359"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "bignewsnetwork.com",
+      "id": "evt_48b6d1eef20754ea",
+      "language": "English",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 5.5,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "United States",
+      "tier": "medium",
+      "title": "US - Israel strikes targeted Iran Supreme Leader Mojtaba Khamenei : IDF spokesperson confirms",
+      "tone": null,
+      "url": "http://www.bignewsnetwork.com/news/279539007/us-israel-strikes-targeted-iran-supreme-leader-mojtaba-khamenei-idf-spokesperson-confirms"
+    },
+    {
+      "actors": [
+        "United Arab Emirates"
+      ],
+      "domain": "tradearabia.com",
+      "id": "evt_9a7986c1a342ba49",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "United Arab Emirates",
+      "tier": "medium",
+      "title": "Oman orders ships out of ports after Iran warns Gulf oil terminals",
+      "tone": null,
+      "url": "https://tradearabia.com:443/News/492167/Oman-orders-ships-out-of-ports-after-Iran-warns-Gulf-oil-terminals/MISC"
+    },
+    {
+      "actors": [
+        "United Arab Emirates"
+      ],
+      "domain": "tradearabia.com",
+      "id": "evt_fbd16246835f70aa",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "United Arab Emirates",
+      "tier": "medium",
+      "title": "Oman orders ships out of ports after Iran warns Gulf oil terminals",
+      "tone": null,
+      "url": "https://tradearabia.com:443/News/492167/Oman-orders-ships-out-of-ports-after-Iran-warns-Gulf-oil-terminals/IND"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "jpost.com",
+      "id": "evt_11f78c548b2d5cf6",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Israel",
+      "tier": "medium",
+      "title": "Iran keeps cinemas open as war resumes , Soleimani film discount planned",
+      "tone": null,
+      "url": "https://www.jpost.com:443/j-spot/cinema_and_television/article-920107"
+    },
+    {
+      "actors": [
+        "Argentina"
+      ],
+      "domain": "iprofesional.com",
+      "id": "evt_e9996b74699a0ab5",
+      "language": "Spanish",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [
+        "bombard"
+      ],
+      "region": "MENA",
+      "score": 5.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Argentina",
+      "tier": "medium",
+      "title": "Estados Unidos e Israel reanudaron los bombardeos contra Irán",
+      "tone": null,
+      "url": "https://www.iprofesional.com/actualidad/473969-estados-unidos-e-israel-reanudaron-los-bombardeos-contra-iran"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "ilfattonisseno.it",
+      "id": "evt_5963e38c7c6d4a7e",
+      "language": "Italian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "escalation"
+      ],
+      "region": "MENA",
+      "score": 4.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Italy",
+      "tier": "medium",
+      "title": "Attacco allIran , Meloni :  Profonda preoccupazione per ripresa ostilità , si eviti ulteriore escalation  - il Fatto Nisseno",
+      "tone": null,
+      "url": "https://www.ilfattonisseno.it/2027/01/attacco-alliran-meloni-profonda-preoccupazione-per-ripresa-ostilita-si-eviti-ulteriore-escalation/"
+    },
+    {
+      "actors": [
+        "United Kingdom"
+      ],
+      "domain": "newburytoday.co.uk",
+      "id": "evt_f9289de4d0ca54c9",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "conflict"
+      ],
+      "region": "MENA",
+      "score": 4.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "United Kingdom",
+      "tier": "medium",
+      "title": "Immediate need for dialogue to stop conflict in Iran – Swinney",
+      "tone": null,
+      "url": "https://www.newburytoday.co.uk/national/immediate-need-for-dialogue-to-stop-conflict-in-iran-swinney-176134/"
+    },
+    {
+      "actors": [
+        "Somalia"
+      ],
+      "domain": "garoweonline.com",
+      "id": "evt_1f238117b4bf5361",
+      "language": "English",
+      "matched_regions": [
+        "mali",
+        "somalia",
+        "ethiopia"
+      ],
+      "matched_themes": [],
+      "region": "Sahel",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Somalia",
+      "tier": "medium",
+      "title": "Somalia : Two MPs Leave Hudur After Failing to Enter Ethiopian Military Base",
+      "tone": null,
+      "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-two-mps-leave-hudur-after-failing-to-enter-ethiopian-military-base"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "ilfattonisseno.it",
+      "id": "evt_d2e58419f0519f44",
+      "language": "Italian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "nuclear"
+      ],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Italy",
+      "tier": "medium",
+      "title": "Iran , Trump  Avevo il dovere di agire , Teheran non avrà mai larma nucleare  - il Fatto Nisseno - Caltanissetta notizie , cronaca , attualità",
+      "tone": null,
+      "url": "https://www.ilfattonisseno.it/2027/01/iran-trump-avevo-il-dovere-di-agire-teheran-non-avra-mai-larma-nucleare/"
+    },
+    {
+      "actors": [
+        "Finland"
+      ],
+      "domain": "sss.fi",
+      "id": "evt_8697383e545d8941",
+      "language": "Finnish",
       "matched_regions": [
         "israel",
         "iran"
@@ -354,208 +860,180 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "India",
+      "seen_date": "20270102T131500Z",
+      "source_country": "Finland",
       "tier": "medium",
-      "title": "Israel behind assassination of scientist near Tehran : Iran state media",
+      "title": "Trump : Yhdysvallat ja Israel iskeneet jo kymmeniin kohteisiin Iranissa – Israelin armeija kertoo olevansa valmis sotaan useilla rintamilla",
       "tone": null,
-      "url": "https://www.thehindu.com/news/international/israel-behind-assassination-of-scientist-near-tehran-iran-state-media/article71872867.ece"
-    },
-    {
-      "actors": [
-        "Australia"
-      ],
-      "domain": "examiner.com.au",
-      "id": "evt_1a629455a0d711f4",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Australia",
-      "tier": "medium",
-      "title": "Russia cuts power in Ukraine ahead of prisoner swap",
-      "tone": null,
-      "url": "https://www.examiner.com.au/story/9415494/russia-cuts-power-in-ukraine-ahead-of-prisoner-swap/"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "bild.de",
-      "id": "evt_4bbdb662540602f2",
-      "language": "German",
-      "matched_regions": [
-        "china",
-        "taiwan"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Germany",
-      "tier": "medium",
-      "title": "Trump und Taiwan : Keine US - Hilfe bei Angriff durch China ?",
-      "tone": null,
-      "url": "https://www.bild.de/politik/ausland-und-internationales/trump-und-taiwan-keine-us-hilfe-bei-angriff-durch-china-6b34bbcf5a25007e0a370eb8"
+      "url": "https://www.sss.fi/2027/01/trump-yhdysvallat-ja-israel-iskeneet-jo-kymmeniin-kohteisiin-iranissa-israelin-armeija-kertoo-olevansa-valmis-sotaan-useilla-rintamilla/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "mendocinobeacon.com",
-      "id": "evt_55f91b072a5c4787",
-      "language": "English",
+      "domain": "teleamazonas.com",
+      "id": "evt_71ed019345bab5e7",
+      "language": "Spanish",
       "matched_regions": [
-        "china",
-        "taiwan"
+        "israel",
+        "iran"
       ],
       "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "MENA",
       "score": 4.0,
       "score_breakdown": {
         "region": 4.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T130000Z",
       "source_country": "United States",
       "tier": "medium",
-      "title": "Pentagon says China advanced its military capabilities around Taiwan",
+      "title": "Ejército israelí confirma que atacó a líder supremo iraní y trata de confirmar si está muerto",
       "tone": null,
-      "url": "https://www.mendocinobeacon.com/2026/12/30/pentagon-report-china-taiwan/"
-    },
-    {
-      "actors": [
-        "Australia"
-      ],
-      "domain": "perthnow.com.au",
-      "id": "evt_8854e801366f9076",
-      "language": "English",
-      "matched_regions": [
-        "ukraine",
-        "russia"
-      ],
-      "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 4.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Australia",
-      "tier": "medium",
-      "title": "Russia cuts power in Ukraine ahead of prisoner swap",
-      "tone": null,
-      "url": "https://www.perthnow.com.au/news/conflict/russia-cuts-power-in-ukraine-ahead-of-prisoner-swap-c-23353688"
-    },
-    {
-      "actors": [
-        "South Sudan"
-      ],
-      "domain": "radiotamazuj.org",
-      "id": "evt_219577b9f7fb0345",
-      "language": "English",
-      "matched_regions": [
-        "sudan",
-        "ethiopia"
-      ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Cuerno de África",
-      "score": 4.0,
-      "score_breakdown": {
-        "region": 2.5,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "South Sudan",
-      "tier": "medium",
-      "title": "Ethiopia rejects Arab League resolution over Sudan attacks",
-      "tone": null,
-      "url": "https://www.radiotamazuj.org/en/news/article/ethiopia-rejects-arab-league-resolution-over-sudan-attacks"
-    },
-    {
-      "actors": [
-        "Italy"
-      ],
-      "domain": "ilmessaggero.it",
-      "id": "evt_2ddfc902ad8103d4",
-      "language": "Italian",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "escalation"
-      ],
-      "region": "América Latina",
-      "score": 3.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 2.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Italy",
-      "tier": "medium",
-      "title": "Cuba , Papa Leone XIV : « Serve dialogo , no allescalation . ​​Il bene del popolo cubano orienti ogni decisone »",
-      "tone": null,
-      "url": "https://www.ilmessaggero.it:443/vaticano/cuba_stati_uniti_papa_leon_xiv_no_escalation_ultime_notizie-9978495.html"
+      "url": "https://www.teleamazonas.com/actualidad/noticias/internacional/israel-confirma-ataque-mojtaba-jamenei-iran-137491/"
     },
     {
       "actors": [
         "Vietnam"
       ],
-      "domain": "dantri.com.vn",
-      "id": "evt_d3e286be7463d4b2",
+      "domain": "vov.vn",
+      "id": "evt_09920e003a2ba4d1",
       "language": "Vietnamese",
       "matched_regions": [
-        "ukraine",
-        "moscow"
+        "israel",
+        "iran"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
-      "score": 3.5,
+      "region": "MENA",
+      "score": 4.0,
       "score_breakdown": {
-        "region": 3.5,
+        "region": 4.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T130000Z",
       "source_country": "Vietnam",
       "tier": "medium",
-      "title": "Moscow cáo buộc Ukraine tập kích lãnh thổ Nga trước giờ ngừng bắn",
+      "title": "Trực tiếp Mỹ và Israel nối lại tấn công Iran",
       "tone": null,
-      "url": "https://dantri.com.vn/the-gioi/moscow-cao-buoc-ukraine-tap-kich-lanh-tho-nga-truoc-gio-ngung-ban-20261230193948876.htm"
+      "url": "http://vov.vn/the-gioi/my-israel-tan-cong-iran-lam-97-nguoi-thiet-mang-389-nguoi-bi-thuong-post1802882.vov"
     },
     {
       "actors": [
-        "United Kingdom"
+        "Germany"
       ],
-      "domain": "ibtimes.co.uk",
-      "id": "evt_f3e9d6c21dcfa418",
-      "language": "English",
+      "domain": "nwzonline.de",
+      "id": "evt_6cffa685e99eb65f",
+      "language": "German",
+      "matched_regions": [
+        "israel",
+        "iran",
+        "united states"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Germany",
+      "tier": "medium",
+      "title": "Nahost - Ticker : Israel greift iranische Atomanlage Natans an – united states setzen „ Mutter aller Bomben  MOAB ein",
+      "tone": null,
+      "url": "https://www.nwzonline.de/politik/nahost-ticker-israel-greift-iranische-atomanlage-natans-an-usa-setzen-mutter-aller-bomben-moab-ein-SUZZT272ANCR5LXBULZCKG7OB4.html"
+    },
+    {
+      "actors": [
+        "Finland"
+      ],
+      "domain": "maaseuduntulevaisuus.fi",
+      "id": "evt_87b61e2c49436055",
+      "language": "Finnish",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Finland",
+      "tier": "medium",
+      "title": "Öljyn hinta nousee , lennot peruuntuvat , Israelin armeija kertoo olevansa valmis sotaan – Iranin sodan kiihtymisellä raskaat vaikutukset",
+      "tone": null,
+      "url": "https://www.maaseuduntulevaisuus.fi/uutiset/60146ed3-a4d2-468e-a8ff-5f381c052447"
+    },
+    {
+      "actors": [
+        "Vietnam"
+      ],
+      "domain": "vov.vn",
+      "id": "evt_92c7ae9974f75e63",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Vietnam",
+      "tier": "medium",
+      "title": "Trung Quốc phản đối , lên án Mỹ - Israel tấn công Iran",
+      "tone": null,
+      "url": "http://vov.vn/the-gioi/trung-quoc-phan-doi-len-an-my-israel-tan-cong-iran-post1803025.vov"
+    },
+    {
+      "actors": [
+        "Vietnam"
+      ],
+      "domain": "vov.vn",
+      "id": "evt_cf690406fd831190",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "israel",
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 4.0,
+      "score_breakdown": {
+        "region": 4.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Vietnam",
+      "tier": "medium",
+      "title": "200 máy bay Israel tấn công Iran , Đại giáo chủ Mojtaba Khamenei bị nhắm mục tiêu",
+      "tone": null,
+      "url": "http://vov.vn/the-gioi/200-may-bay-israel-tan-cong-iran-dai-giao-chu-mojtaba-khamenei-bi-nham-muc-tieu-post1803023.vov"
+    },
+    {
+      "actors": [
+        "Bosnia-Herzegovina"
+      ],
+      "domain": "klix.ba",
+      "id": "evt_0b1184ffee339efc",
+      "language": "Bosnian",
       "matched_regions": [
         "iran",
-        "venezuela"
+        "mali"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -565,20 +1043,227 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
+      "seen_date": "20270102T131500Z",
+      "source_country": "Bosnia-Herzegovina",
       "tier": "medium",
-      "title": "It All About the Corruption : Sen . Murphy Accuses Trump Allies of Profiting From Iran , Venezuela",
+      "title": "Iran tvrdi da su SAD i Izrael u zemlji imali naoružane ćelije : Dio njih uhapšen , poslali poruku građanima",
       "tone": null,
-      "url": "https://www.ibtimes.co.uk/murphy-accuses-trump-allies-iran-venezuela-profits-1841935"
+      "url": "https://www.klix.ba/vijesti/svijet/iran-tvrdi-da-su-sad-i-izrael-u-zemlji-imali-naoruzane-celije-dio-njih-uhapsen-poslali-poruku-gradanima/270102077"
+    },
+    {
+      "actors": [
+        "Albania"
+      ],
+      "domain": "albeu.com",
+      "id": "evt_9e25a5cea3230869",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Albania",
+      "tier": "medium",
+      "title": "US uses  Mother of All Bombs  against Iran : What is known about the strike",
+      "tone": null,
+      "url": "https://albeu.com/english/us-uses-mother-of-all-bombs-against-iran-what-is-known-about-the-strike/1162551/"
+    },
+    {
+      "actors": [
+        "Syria"
+      ],
+      "domain": "english.aawsat.com",
+      "id": "evt_a48c2d61661a925d",
+      "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "killed",
+        "attack"
+      ],
+      "region": "Global",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Syria",
+      "tier": "medium",
+      "title": "3 Egyptians Killed in Attacks on Kuwait",
+      "tone": null,
+      "url": "https://english.aawsat.com/gulf/5359460-3-egyptians-killed-attacks-kuwait"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "prokerala.com",
+      "id": "evt_95820e6d59c2f892",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "India",
+      "tier": "medium",
+      "title": "South Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
+      "tone": null,
+      "url": "https://www.prokerala.com/news/articles/a1856530.html"
+    },
+    {
+      "actors": [
+        "Ukraine"
+      ],
+      "domain": "kyivpost.com",
+      "id": "evt_e9605430325f19f4",
+      "language": "English",
+      "matched_regions": [
+        "iran",
+        "iranian"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Ukraine",
+      "tier": "medium",
+      "title": "US Drops  Mother of All Bomb on Iranian Island in First Use Since 2017",
+      "tone": null,
+      "url": "https://www.kyivpost.com/post/94374"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "jpost.com",
+      "id": "evt_1c864d73a94c26dd",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [
+        "strike"
+      ],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 1.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Israel",
+      "tier": "medium",
+      "title": "Donald Trump posts  Explosions & Strike graphic of 159 locations across Iran",
+      "tone": null,
+      "url": "https://www.jpost.com:443/middle-east/iran-news/article-920102"
+    },
+    {
+      "actors": [],
+      "domain": "zhurnal.mk",
+      "id": "evt_dd13de1871235e62",
+      "language": "Albanian",
+      "matched_regions": [
+        "iran",
+        "iranian"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 3.5,
+      "score_breakdown": {
+        "region": 3.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "",
+      "tier": "medium",
+      "title": "Tre raketa balistike iraniane drejt Qipros , dy përfundojnë në Mesdhe",
+      "tone": null,
+      "url": "https://zhurnal.mk/tre-raketa-balistike-iraniane-drejt-qipros-dy-perfundojne-ne-mesdhe/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "wbaa.org",
-      "id": "evt_ef7976c449a859a4",
+      "domain": "collider.com",
+      "id": "evt_806733c19c187f68",
       "language": "English",
+      "matched_regions": [],
+      "matched_themes": [
+        "war"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "United States",
+      "tier": "monitor",
+      "title": "43 Years Later , This World War II Miniseries Is Still a Masterpiece From Start to Finish",
+      "tone": null,
+      "url": "https://collider.com/the-winds-of-war-abc-ww2-miniseries-masterpiece/"
+    },
+    {
+      "actors": [
+        "Romania"
+      ],
+      "domain": "romaniatv.net",
+      "id": "evt_81160de4d02b12ae",
+      "language": "Romanian",
+      "matched_regions": [],
+      "matched_themes": [
+        "bombard"
+      ],
+      "region": "Global",
+      "score": 3.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 3.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Romania",
+      "tier": "monitor",
+      "title": "Război reluat în Ucraina . Rusia a bombardat masiv mai multe regiuni şi o navă în Marea Neagră imediat după Anul Nou",
+      "tone": null,
+      "url": "https://www.romaniatv.net/razboi-reluat-in-ucraina-rusia-a-bombardat-masiv-mai-multe-regiuni-imediat-dupa-anul-nou_10004794.html"
+    },
+    {
+      "actors": [
+        "United States"
+      ],
+      "domain": "es.euronews.com",
+      "id": "evt_771fd41ac5aa5170",
+      "language": "Spanish",
       "matched_regions": [
         "cuba"
       ],
@@ -592,95 +1277,19 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T131500Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "Lawmakers question Cuba drone threat . And , Trump D . C . projects",
+      "title": "Cuba afirma que los drones atacados por EE . UU . son  puramente defensivos",
       "tone": null,
-      "url": "https://www.wbaa.org/npr-news/2026-12-30/lawmakers-question-cubas-drone-threat-and-trumps-d-c-projects"
+      "url": "https://es.euronews.com/2027/01/02/cuba-afirma-que-los-drones-atacados-por-eeuu-son-puramente-defensivos"
     },
     {
       "actors": [
-        "Poland"
+        "Austria"
       ],
-      "domain": "wiadomosci.gazeta.pl",
-      "id": "evt_6290ad38998e58a5",
-      "language": "Polish",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Poland",
-      "tier": "monitor",
-      "title": "FT : Rosja stawia warunek . Nie chce Polski przy rozmowach ws . Ukrainy",
-      "tone": null,
-      "url": "https://wiadomosci.gazeta.pl/swiat/7,198077,33198705,ft-rosja-stawia-warunek-nie-chce-polski-przy-rozmowach-ws.html"
-    },
-    {
-      "actors": [
-        "Colombia"
-      ],
-      "domain": "lapatria.com",
-      "id": "evt_414b8c8054948d7b",
-      "language": "Spanish",
-      "matched_regions": [
-        "china",
-        "cuba"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 3.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Colombia",
-      "tier": "monitor",
-      "title": "China advierte a Estados Unidos que el uso de la fuerza contra Cuba puede abrir la  caja de Pandora",
-      "tone": null,
-      "url": "https://www.lapatria.com/internacional/china-advierte-estados-unidos-que-el-uso-de-la-fuerza-contra-cuba-puede-abrir-la-caja"
-    },
-    {
-      "actors": [
-        "Indonesia"
-      ],
-      "domain": "viva.co.id",
-      "id": "evt_f36c8fcc665bdeea",
-      "language": "Indonesian",
-      "matched_regions": [],
-      "matched_themes": [
-        "war"
-      ],
-      "region": "Global",
-      "score": 3.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 3.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Indonesia",
-      "tier": "monitor",
-      "title": "Hadapi Kecaman di PBB , AS Sebut Serangan ke Kuba untuk Lindungi Warga",
-      "tone": null,
-      "url": "https://www.viva.co.id/berita/dunia/1954228-hadapi-kecaman-di-pbb-as-sebut-serangan-ke-kuba-untuk-lindungi-warga"
-    },
-    {
-      "actors": [
-        "Germany"
-      ],
-      "domain": "solinger-tageblatt.de",
-      "id": "evt_0bf7446249daa75a",
+      "domain": "meinbezirk.at",
+      "id": "evt_d8ed61265c827c34",
       "language": "German",
       "matched_regions": [],
       "matched_themes": [
@@ -693,50 +1302,74 @@
         "themes": 3.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Germany",
+      "seen_date": "20270102T130000Z",
+      "source_country": "Austria",
       "tier": "monitor",
-      "title": "Die Liebe in den Zeiten der Schützengräben – Lukas Dhonts Soldatendrama „ Coward",
+      "title": "ADHS im Alltag : Warum Stimme mehr bewirkt als Belohnungspläne",
       "tone": null,
-      "url": "https://www.solinger-tageblatt.de/kultur/die-liebe-in-den-zeiten-der-schuetzengraeben-lukas-dhonts-soldatendrama-coward-55NNML5O4FCLLK2Q3AVVYWVIKQ.html"
+      "url": "https://www.meinbezirk.at/salzburg-stadt/c-regionauten-community/warum-stimme-mehr-bewirkt-als-belohnungsplaene_a9094290"
     },
     {
       "actors": [
-        "United States"
+        "Lebanon"
       ],
-      "domain": "westhawaiitoday.com",
-      "id": "evt_04285a2f246b898c",
-      "language": "English",
+      "domain": "cedarnews.net",
+      "id": "evt_6e425021f1e9fe49",
+      "language": "Polish",
       "matched_regions": [
-        "cuba"
+        "iran",
+        "united states"
       ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 3.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 3.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
+      "seen_date": "20270102T130000Z",
+      "source_country": "Lebanon",
       "tier": "monitor",
-      "title": "Trump pressured to justify Cuba attack as US vows to drive out communism",
+      "title": "Wojna w Iranie : Co wiemy o najnowszych atakach united states i Izraela ?",
       "tone": null,
-      "url": "https://www.westhawaiitoday.com/2026/12/30/top-news/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/"
+      "url": "https://cedarnews.net/polski/1394186/wojna-iranie-co-wiemy-najnowszych-atakach-usa/"
+    },
+    {
+      "actors": [
+        "Moldova"
+      ],
+      "domain": "protv.md",
+      "id": "evt_43db31a7f32f4a23",
+      "language": "Romanian",
+      "matched_regions": [],
+      "matched_themes": [
+        "conflict"
+      ],
+      "region": "Global",
+      "score": 2.5,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.5,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Moldova",
+      "tier": "monitor",
+      "title": "Traficul aerian perturbat din cauza conflictului din Orientul Mijlociu . Zboruri anulate și cu întârzieri și de pe aeroportul de la Chișinău",
+      "tone": null,
+      "url": "https://protv.md/actualitate/traficul-aerian-perturbat-din-cauza-conflictului-din-orientul-mijlociu-zboruri-anulate-si-cu-intarzieri-si-de-pe-aeroportul-de-la-chisinau---2775503.html"
     },
     {
       "actors": [
         "India"
       ],
-      "domain": "oneindia.com",
-      "id": "evt_7da082ef598a9f0a",
+      "domain": "ianslive.in",
+      "id": "evt_8ea5455e6095913c",
       "language": "English",
       "matched_regions": [],
       "matched_themes": [
-        "offensive"
+        "conflict"
       ],
       "region": "Global",
       "score": 2.5,
@@ -745,258 +1378,788 @@
         "themes": 2.5,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T130000Z",
       "source_country": "India",
       "tier": "monitor",
-      "title": "Totally Dumb And Wrong : Meta AI Chief Alexandr Wang Apologises Over Offensive Human Intelligence Remark",
+      "title": "West Asia conflict : QatarEnergy suspends all port operations",
       "tone": null,
-      "url": "https://www.oneindia.com/technology/totally-dumb-and-wrong-meta-ai-chief-alexandr-wang-apologises-over-offensive-human-intelligence-8304093.html"
+      "url": "https://ianslive.in/west-asia-crisis-qatarenergy-suspends-all-port-operations--20270102165347"
     },
     {
       "actors": [
-        "Uganda"
+        "Bosnia-Herzegovina"
       ],
-      "domain": "chimpreports.com",
-      "id": "evt_c0182fa88e61c970",
-      "language": "English",
+      "domain": "klix.ba",
+      "id": "evt_35c9b029ec3f2dbf",
+      "language": "Croatian",
       "matched_regions": [
-        "cuba"
+        "iran"
       ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Uganda",
+      "seen_date": "20270102T131500Z",
+      "source_country": "Bosnia-Herzegovina",
       "tier": "monitor",
-      "title": "Trump Isolated at UN as Britain , France Reject US Attack on Cuba",
+      "title": "Jedanaest republikanaca dijeli Trumpa od smjene : Može li ga Iran koštati fotelje ?",
       "tone": null,
-      "url": "https://chimpreports.com/trump-isolated-at-un-as-britain-france-reject-us-attack-on-cuba/"
+      "url": "https://www.klix.ba/vijesti/svijet/jedanaest-republikanaca-dijeli-trumpa-od-smjene-moze-li-ga-iran-kostati-fotelje/270102081"
     },
     {
       "actors": [
-        "United Kingdom"
+        "Serbia"
       ],
-      "domain": "timesandstar.co.uk",
-      "id": "evt_39cdb3192f0144a8",
-      "language": "English",
+      "domain": "novosti.rs",
+      "id": "evt_f847b40c6eef1a3f",
+      "language": "Serbian",
       "matched_regions": [
-        "cuba"
+        "iran"
       ],
-      "matched_themes": [
-        "assault"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
+      "seen_date": "20270102T131500Z",
+      "source_country": "Serbia",
       "tier": "monitor",
-      "title": "Police investigate after woman assaulted during demonstrations over Cuba",
+      "title": "Kosačov : Novi američki napad na Iran je besmislena i besperspektivna eskalacija",
       "tone": null,
-      "url": "https://www.timesandstar.co.uk/news/national/26854366.police-investigate-woman-assaulted-demonstrations-cuba/"
-    },
-    {
-      "actors": [],
-      "domain": "glasgowtimes.co.uk",
-      "id": "evt_5ca1c0ec750beb07",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "assault"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "",
-      "tier": "monitor",
-      "title": "Police investigate after woman assaulted during demonstrations over Cuba",
-      "tone": null,
-      "url": "https://www.glasgowtimes.co.uk/news/national/26854366.police-investigate-woman-assaulted-demonstrations-cuba/"
+      "url": "https://www.novosti.rs/planeta/svet/1686306/polagace-racune-kvadrat-kub-ruski-senator-uputio-upozorenje-trampu-zbog-napada-iran"
     },
     {
       "actors": [
-        "United States"
+        "Germany"
       ],
-      "domain": "channelnewsasia.com",
-      "id": "evt_13dca961ec1e5820",
-      "language": "English",
+      "domain": "kreisbote.de",
+      "id": "evt_68caf4e36c911c3c",
+      "language": "German",
       "matched_regions": [
-        "cuba"
+        "iran"
       ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
+      "seen_date": "20270102T131500Z",
+      "source_country": "Germany",
       "tier": "monitor",
-      "title": "US attack on Cuba : Trump hails  extremely good  talks with Havana",
+      "title": "Iran - Krieg : Wie Trump Putins Kriegskasse füllen könnte",
       "tone": null,
-      "url": "https://www.channelnewsasia.com/watch/us-attack-cuba-trump-hails-extremely-good-talks-havana-6743231"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "haitisun.com",
-      "id": "evt_bf3fcaaf473b0969",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "World Insights : U . S . strikes on Cuba raise stakes , path ahead uncertain",
-      "tone": null,
-      "url": "http://www.haitisun.com/news/279533603/world-insights-us-strikes-on-cuba-raise-stakes-path-ahead-uncertain"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "lehighvalleylive.com",
-      "id": "evt_cae53f9ab20186b5",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "New polls : Trump met with opposition from Americans over Cuba strike",
-      "tone": null,
-      "url": "https://www.lehighvalleylive.com/news/2026/12/new-polls-on-cuba-are-in-trump-wont-like-what-they-show.html"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "somersetcountygazette.co.uk",
-      "id": "evt_dd3c6bc03fdb8eef",
-      "language": "English",
-      "matched_regions": [
-        "cuba"
-      ],
-      "matched_themes": [
-        "assault"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
-      "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
-      "tier": "monitor",
-      "title": "Police investigate after woman assaulted during demonstrations over Cuba",
-      "tone": null,
-      "url": "https://www.somersetcountygazette.co.uk/news/national/26854366.police-investigate-woman-assaulted-demonstrations-cuba/"
+      "url": "http://www.kreisbote.de/wirtschaft/iran-krieg-trump-putin-russland-oelpreise-kriegskasse-zr-94661811.html"
     },
     {
       "actors": [
         "France"
       ],
-      "domain": "usine-digitale.fr",
-      "id": "evt_ea7d9555e1efebee",
+      "domain": "franceinfo.fr",
+      "id": "evt_b96898ad99a4f5fc",
       "language": "French",
-      "matched_regions": [],
-      "matched_themes": [
-        "coup"
+      "matched_regions": [
+        "iran"
       ],
-      "region": "Global",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.5,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T131500Z",
       "source_country": "France",
       "tier": "monitor",
-      "title": "« Les coupures temporaires de systèmes risquent fort de devenir la norme » : lAnssi appelle à repenser la réponse aux cyberattaques à l  ère de lagentique",
+      "title": "Emmanuel Macron demande à lIran de  ne pas étendre davantage la guerre  et annonce un conseil de défense et de sécurité nationale  consacré à la situation  dimanche",
       "tone": null,
-      "url": "https://www.usine-digitale.fr/cybersecurite/les-coupures-temporaires-de-systemes-risquent-fort-de-devenir-la-norme-lanssi-appelle-a-repenser-la-reponse-aux-cyberattaques-a-lere-de-lagentique.LPDDHJW5ZJGNZL5MAHJNISCKB4.html"
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/emmanuel-macron-demande-a-l-iran-de-ne-pas-etendre-davantage-la-guerre-et-annonce-un-conseil-de-defense-et-de-securite-nationale-consacre-a-la-situation-demain_8353532.html"
     },
     {
       "actors": [
-        "United Kingdom"
+        "Romania"
       ],
-      "domain": "express.co.uk",
-      "id": "evt_c140fff6bc6db276",
-      "language": "English",
+      "domain": "ziare.com",
+      "id": "evt_fb998752146aa2a7",
+      "language": "Romanian",
       "matched_regions": [
-        "cuba"
+        "iran"
       ],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "América Latina",
-      "score": 2.5,
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
       "score_breakdown": {
-        "region": 1.0,
-        "themes": 1.5,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
+      "seen_date": "20270102T131500Z",
+      "source_country": "Romania",
       "tier": "monitor",
-      "title": "Trump reason to attack Cuba slapped down as world  moving into quite a difficult place  | World | News",
+      "title": "Anca Alexandrescu , blocată în Abu Dhabi după reluarea atacurilor între SUA și Iran . Jurnalista critică modul în care gestionează situația autoritățile române",
       "tone": null,
-      "url": "https://www.express.co.uk/news/world/2277698/Donald-trump-justification-us-strike-Cuba-flimsy"
+      "url": "https://ziare.com/razboi-israel-iran/anca-alexandrescu-prinsa-abu-dhabi-critica-autoritatile-romane-2056946"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "today.it",
+      "id": "evt_32c82de3f9db4af5",
+      "language": "Italian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Attacco allIran , come cambiano i palinsesti tv : maratone ed edizioni straordinarie",
+      "tone": null,
+      "url": "https://www.today.it/tv/news/guerra-usa-iran-programmi-tv.html"
+    },
+    {
+      "actors": [
+        "France"
+      ],
+      "domain": "lopinion.fr",
+      "id": "evt_69dc18c9e3465cc3",
+      "language": "French",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "France",
+      "tier": "monitor",
+      "title": "Guerre en Iran : incertitude sur le sort du Guide suprême Mojtaba Khamenei , ciblé par les frappes",
+      "tone": null,
+      "url": "https://www.lopinion.fr/international/guerre-en-iran-incertitude-sur-le-sort-du-guide-supreme-mojtaba-khamenei-cible-par-les-frappes"
+    },
+    {
+      "actors": [
+        "Colombia"
+      ],
+      "domain": "elheraldo.co",
+      "id": "evt_0426c7ae141cc828",
+      "language": "Spanish",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Colombia",
+      "tier": "monitor",
+      "title": "Al menos 97 muertos y 389 heridos en los ataques de Estados Unidos e Israel contra Irán , según el balance oficial",
+      "tone": null,
+      "url": "https://www.elheraldo.co/mundo/2027/01/02/al-menos-97-muertos-y-389-heridos-en-los-ataques-de-estados-unidos-e-israel-contra-iran-segun-el-balance-oficial/"
+    },
+    {
+      "actors": [
+        "Serbia"
+      ],
+      "domain": "novosti.rs",
+      "id": "evt_9b75862f35167741",
+      "language": "Serbian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Serbia",
+      "tier": "monitor",
+      "title": "IZRAELSKI MEDIJI : Iranski vrhovni vođa Modžtaba Hamnei ubijen u vazdušnom napadu",
+      "tone": null,
+      "url": "https://www.novosti.rs/planeta/svet/1686312/izraelski-mediji-iranski-vrhovni-vodja-modztaba-hamnei-ubijen-vazdusnom-napadu"
+    },
+    {
+      "actors": [
+        "India"
+      ],
+      "domain": "punjabkesari.in",
+      "id": "evt_09195ee2823c17bf",
+      "language": "Hindi",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "India",
+      "tier": "monitor",
+      "title": "अमेरिका ने ईरान के दो बड़े पुल उड़ाए ; सड़क नेटवर्क किया तबाह , प्रमुख हाईवे हुए बंद ( Videos ) - main highway cut in northwest iran after bridges destroyed state tv",
+      "tone": null,
+      "url": "https://www.punjabkesari.in/international/news/main-highway-cut-in-northwest-iran-after-bridges-destroyed-state-tv-2415385"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "today.it",
+      "id": "evt_dcf6d8eaca480a3d",
+      "language": "Italian",
+      "matched_regions": [],
+      "matched_themes": [
+        "terror"
+      ],
+      "region": "Global",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 0.0,
+        "themes": 2.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Volavamo in mezzo ai missili che esplodevano accanto a noi , eravamo terrorizzati , il racconto di Cartasegna da Dubai",
+      "tone": null,
+      "url": "https://www.today.it/storie/personaggi/marco-cartasegna-missili-dubai-guerra.html"
+    },
+    {
+      "actors": [],
+      "domain": "nportal.novosti.rs",
+      "id": "evt_6d212dc5667b95fd",
+      "language": "Serbian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "Moćni lider pokušao da odvrati Trampa od napada na Iran : Šta se događalo uoči udara",
+      "tone": null,
+      "url": "https://nportal.novosti.rs/vest/142675/vesti/planeta/mocni-lider-pokusao-da-odvrati-trampa-od-napada-na-iran"
+    },
+    {
+      "actors": [
+        "Netherlands"
+      ],
+      "domain": "rd.nl",
+      "id": "evt_baa9de280ada597f",
+      "language": "Dutch",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Netherlands",
+      "tier": "monitor",
+      "title": "Democraten VS woedend na nieuwe aanval op Iran",
+      "tone": null,
+      "url": "https://www.rd.nl/artikel/democraten-vs-woedend-na-nieuwe-aanval-op-iran"
+    },
+    {
+      "actors": [
+        "Italy"
+      ],
+      "domain": "internazionale.it",
+      "id": "evt_97d1e7961e86a280",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Italy",
+      "tier": "monitor",
+      "title": "Middle East ports order vessels to leave after Iran threats",
+      "tone": null,
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/middle-east-ports-order-vessels-to-leave-after-iran-threats"
+    },
+    {
+      "actors": [
+        "Vietnam"
+      ],
+      "domain": "tienphong.vn",
+      "id": "evt_364850f2e6b712f3",
+      "language": "Vietnamese",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Vietnam",
+      "tier": "monitor",
+      "title": "Xinhua và Kan : Lãnh tụ tối cao Iran Mojtaba Khamenei thiệt mạng trong đợt không kích",
+      "tone": null,
+      "url": "https://tienphong.vn/xinhua-va-kan-lanh-tu-toi-cao-iran-mojtaba-khamenei-thiet-mang-trong-dot-khong-kich-post1908550.tpo"
+    },
+    {
+      "actors": [
+        "Indonesia"
+      ],
+      "domain": "news.republika.co.id",
+      "id": "evt_477c0b1187d4e2d3",
+      "language": "Indonesian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Indonesia",
+      "tier": "monitor",
+      "title": "Pesan Iran untuk Trump : Anda akan Pikul Tanggung Jawab atas Krisis Ekonomi Global",
+      "tone": null,
+      "url": "https://news.republika.co.id/berita/tr0iis487/pesan-iran-untuk-trump-anda-akan-pikul-tanggung-jawab-atas-krisis-ekonomi-global"
+    },
+    {
+      "actors": [
+        "Serbia"
+      ],
+      "domain": "novosti.rs",
+      "id": "evt_821dde920d7c740a",
+      "language": "Serbian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Serbia",
+      "tier": "monitor",
+      "title": "Meloni zatražila hitan sastanak lidera EU zbog kriza u Iranu i na Kubi",
+      "tone": null,
+      "url": "https://www.novosti.rs/planeta/svet/1686315/melonijeva-upalila-alarm-evropi-posle-napada-kubu-iran-zatrazila-hitan-sastanak-lidera"
+    },
+    {
+      "actors": [
+        "Netherlands"
+      ],
+      "domain": "nporadio1.nl",
+      "id": "evt_9b11dfeae64f53cf",
+      "language": "Dutch",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Netherlands",
+      "tier": "monitor",
+      "title": "VS en Israël vallen opnieuw Iran aan , Iran voert vergeldingsacties uit",
+      "tone": null,
+      "url": "https://www.nporadio1.nl/nieuws/buitenland/c76a6d3b-2359-413b-b264-fb72c762f4f4/vs-en-israel-vallen-opnieuw-iran-aan"
+    },
+    {
+      "actors": [
+        "Bosnia-Herzegovina"
+      ],
+      "domain": "klix.ba",
+      "id": "evt_79c40e3d5ed1b270",
+      "language": "Bosnian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Bosnia-Herzegovina",
+      "tier": "monitor",
+      "title": "Krhotine tokom iranskog napada usmrtile tri Egipćanina u Kuvajtu i Indijca u Dubaiju",
+      "tone": null,
+      "url": "https://www.klix.ba/vijesti/svijet/krhotine-tokom-iranskog-napada-usmrtile-tri-egipcanina-u-kuvajtu-i-indijca-u-dubaiju/270102141"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "hna.de",
+      "id": "evt_ac6cbcea04cb414a",
+      "language": "German",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Iran - Krieg : Wie Trump Putins Kriegskasse füllen könnte",
+      "tone": null,
+      "url": "https://www.hna.de/wirtschaft/iran-krieg-trump-putin-russland-oelpreise-kriegskasse-zr-94661811.html"
+    },
+    {
+      "actors": [],
+      "domain": "zhurnal.mk",
+      "id": "evt_c75784b59bee2ec6",
+      "language": "Albanian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "Irani i përgjigjet SHBA - së : As bomba më e fuqishme nuk do tju afrojë drejt qëllimeve tuaja",
+      "tone": null,
+      "url": "https://zhurnal.mk/irani-i-pergjigjet-shba-se-as-bomba-me-e-fuqishme-nuk-do-tju-afroje-drejt-qellimeve-tuaja/"
+    },
+    {
+      "actors": [
+        "Moldova"
+      ],
+      "domain": "protv.md",
+      "id": "evt_19e4a6a95c2a74c7",
+      "language": "Romanian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Moldova",
+      "tier": "monitor",
+      "title": "Prețul petrolului explodează după noile atacuri ale SUA asupra Iranului",
+      "tone": null,
+      "url": "https://protv.md/international/pretul-petrolului-explodeaza-dupa-noile-atacuri-ale-sua-asupra-iranului---2775507.html"
+    },
+    {
+      "actors": [
+        "Croatia"
+      ],
+      "domain": "index.hr",
+      "id": "evt_0601a3973a708889",
+      "language": "Croatian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Croatia",
+      "tier": "monitor",
+      "title": "SAD i Izrael nastavljaju napade . Poginulih ima u Iranu , Iraku , Kuvajtu i Dubaiju",
+      "tone": null,
+      "url": "https://www.index.hr/vijesti/clanak/sad-i-izrael-opet-napali-iran-trump-lakse-ga-je-poraziti-nego-se-dogovoriti/2875143.aspx?index_ref=homepage_comment_box_d&commentId=12852079"
+    },
+    {
+      "actors": [
+        "Serbia"
+      ],
+      "domain": "novosti.rs",
+      "id": "evt_847b7f65cb876cca",
+      "language": "Bosnian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Serbia",
+      "tier": "monitor",
+      "title": "RUSIJA SE OGLASILA O NAPADU NA IRAN : Čin agresije SAD i Izraela",
+      "tone": null,
+      "url": "https://www.novosti.rs/planeta/svet/1686322/rusija-oglasila-napadu-iran-cin-agresije-sad-izraela"
+    },
+    {
+      "actors": [
+        "Brazil"
+      ],
+      "domain": "portalaz.com.br",
+      "id": "evt_0e98229e22336754",
+      "language": "Portuguese",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Brazil",
+      "tier": "monitor",
+      "title": "EUA e Israel retomam ataques contra o Irã após meses de impasse",
+      "tone": null,
+      "url": "https://www.portalaz.com.br/noticia/geral/101275/eua-e-israel-retomam-ataques-contra-o-ira-apos-meses-de-impasse/"
+    },
+    {
+      "actors": [
+        "Israel"
+      ],
+      "domain": "israelherald.com",
+      "id": "evt_8651d8894b43bdde",
+      "language": "English",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Israel",
+      "tier": "monitor",
+      "title": "Iran calls for emergency UNSC meeting even as it vows",
+      "tone": null,
+      "url": "http://www.israelherald.com/news/279539184/iran-calls-for-emergency-unsc-meeting-even-as-it-vows-crushing-response-to-us-israeli-strikes"
+    },
+    {
+      "actors": [
+        "Switzerland"
+      ],
+      "domain": "suedostschweiz.ch",
+      "id": "evt_3e708af2971e4cab",
+      "language": "German",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Switzerland",
+      "tier": "monitor",
+      "title": "Iran meldet fast hundert Tote nach Angriffen",
+      "tone": null,
+      "url": "https://www.suedostschweiz.ch/schweiz-und-welt/iran-meldet-fast-hundert-tote-nach-angriffen-3-2287502"
+    },
+    {
+      "actors": [
+        "Germany"
+      ],
+      "domain": "schwarzwaelder-bote.de",
+      "id": "evt_54c83b05b3676f19",
+      "language": "German",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Germany",
+      "tier": "monitor",
+      "title": "Iran - Krieg : Bundesregierung beruft Sicherheitskabinett ein",
+      "tone": null,
+      "url": "https://www.schwarzwaelder-bote.de/politik/iran-krieg-bundesregierung-beruft-sicherheitskabinett-ein-79912721.html"
+    },
+    {
+      "actors": [],
+      "domain": "glassrpske.com",
+      "id": "evt_3f5084c1aff5e56d",
+      "language": "Bosnian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "",
+      "tier": "monitor",
+      "title": "Čardaklija : Državljani BiH u Iranu su dobro , niko nije tražio pomoć",
+      "tone": null,
+      "url": "https://www.glassrpske.com/lat/novosti/politika/cardaklija-drzavljani-bih-u-iranu-su-dobro-niko-nije-trazio-pomoc/669496"
+    },
+    {
+      "actors": [
+        "Indonesia"
+      ],
+      "domain": "liputan6.com",
+      "id": "evt_6507c4a6806ced99",
+      "language": "Indonesian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Indonesia",
+      "tier": "monitor",
+      "title": "AS Kembali Serang Iran , Harga Minyak Brent Bakal Sentuh US$ 100",
+      "tone": null,
+      "url": "https://www.liputan6.com/bisnis/read/8363533/as-kembali-serang-iran-harga-minyak-brent-bakal-sentuh-us-100"
+    },
+    {
+      "actors": [
+        "Indonesia"
+      ],
+      "domain": "antaranews.com",
+      "id": "evt_424e4d6aa05f7ef2",
+      "language": "Indonesian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Indonesia",
+      "tier": "monitor",
+      "title": "Iran sebut 97 orang tewas , 389 lainnya terluka akibat serangan AS",
+      "tone": null,
+      "url": "https://www.antaranews.com/berita/5947543/iran-sebut-97-orang-tewas-389-lainnya-terluka-akibat-serangan-as"
     },
     {
       "actors": [
         "Greece"
       ],
-      "domain": "efsyn.gr",
-      "id": "evt_b87a542644293b04",
+      "domain": "enikos.gr",
+      "id": "evt_3af2b522a36dda41",
       "language": "Greek",
       "matched_regions": [],
       "matched_themes": [
@@ -1009,222 +2172,247 @@
         "themes": 2.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T130000Z",
       "source_country": "Greece",
       "tier": "monitor",
-      "title": "Ειδικοί αποδομούν το αφήγημα Τραμπ για την επίθεση στην Κούβα : « Πρωτόγονα και άοπλα » τα drones που παρουσίασε",
+      "title": "Εκρήξεις σε Κουβέιτ και Ριάντ , drone κατά της πρεσβείας των ΗΠΑ στη Ντόχα - Απειλές Ιράν για πετρελαϊκές υποδομές",
       "tone": null,
-      "url": "https://www.efsyn.gr/kosmos/1540643/eidikoi-apodomoyn-to-afigima-tramp-gia-tin-epithesi-stin-koyva-protogona-kai-aopla-ta-drones-poy-paroysiase/"
+      "url": "https://www.enikos.gr/international/ekrixeis-se-kouveit-kai-riant-drone-kata-tis-presveias-ton-ipa-sti-ntocha-apeiles-iran-gia-petrelaikes-ypodomes/2701722/"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "pottsmerc.com",
-      "id": "evt_f3afc294fe142673",
-      "language": "English",
+      "domain": "efe.com",
+      "id": "evt_8fb392e47f6bb2e6",
+      "language": "Spanish",
       "matched_regions": [
-        "china"
+        "israel"
       ],
       "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "MENA",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T130000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "AI turbulent 2026 : Rogue agents , US - China race and Nvidia scandal",
+      "title": "Nueva escalada en Oriente Medio por los ataques de EEUU e Israel contra Irán",
       "tone": null,
-      "url": "https://www.pottsmerc.com/2026/12/30/ai-turbulent-2026/"
+      "url": "https://efe.com/mundo/2027-01-02/escalada-oriente-medio-ataques-eeuu-israel-iran/"
     },
     {
       "actors": [
-        "Romania"
+        "United States"
       ],
-      "domain": "ziare.com",
-      "id": "evt_c2ce1f80f801eb86",
-      "language": "Romanian",
-      "matched_regions": [],
-      "matched_themes": [
-        "drone"
-      ],
-      "region": "Global",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Romania",
-      "tier": "monitor",
-      "title": "Rusia a lansat un atac cu 55 de rachete și 350 de drone asupra Ucrainei , cu doar câteva ore înainte să intre în vigoare armistițiul de Anul Nou",
-      "tone": null,
-      "url": "https://ziare.com/razboi-ucraina/atac-rusesc-35-rachete-350-drone-asupra-ucrainei-2056475"
-    },
-    {
-      "actors": [
-        "Vietnam"
-      ],
-      "domain": "giaoducthoidai.vn",
-      "id": "evt_982a10ab43ce0040",
-      "language": "Vietnamese",
+      "domain": "kvia.com",
+      "id": "evt_57561720230aa9f0",
+      "language": "English",
       "matched_regions": [
-        "ukraine"
+        "russia"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
+      "region": "Eurasia",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Vietnam",
+      "seen_date": "20270102T130000Z",
+      "source_country": "United States",
       "tier": "monitor",
-      "title": "Máy bay chiến đấu Su - 35 vượt trội mọi tiêm kích Ukraine",
+      "title": "A new state - funded film in Russia is a hit with Putin but even state media says it sanitizes history",
       "tone": null,
-      "url": "https://giaoducthoidai.vn/tiem-kich-su-35-dang-gay-ra-nhung-van-de-nghiem-trong-cho-khong-quan-ukraine-post804613.html"
+      "url": "https://kvia.com/news/us-world/cnn-world/2027/01/01/a-new-state-funded-film-in-russia-is-a-hit-with-putin-but-even-state-media-says-it-sanitizes-history/"
     },
     {
       "actors": [
-        "Germany"
+        "Iran"
       ],
-      "domain": "freiepresse.de",
-      "id": "evt_807ee9454e08b299",
+      "domain": "iranpressnews.com",
+      "id": "evt_6c79ca12abac2d8a",
+      "language": "Persian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Iran",
+      "tier": "monitor",
+      "title": "IranPressNews : ايران پرس نيوز اخبار ايران و جهان",
+      "tone": null,
+      "url": "https://iranpressnews.com/source/246624.htm"
+    },
+    {
+      "actors": [
+        "Austria"
+      ],
+      "domain": "diepresse.com",
+      "id": "evt_b276751dfaf4c490",
       "language": "German",
       "matched_regions": [
-        "ukraine"
+        "iran"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
+      "region": "MENA",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Germany",
+      "seen_date": "20270102T130000Z",
+      "source_country": "Austria",
       "tier": "monitor",
-      "title": "Großer Gefangenenaustausch im Ukraine - Krieg läuft an",
+      "title": "Trump kaschiert Planlosigkeit im Iran mit Bomben",
       "tone": null,
-      "url": "https://www.freiepresse.de/nachrichten/welt/grosser-gefangenenaustausch-im-ukraine-krieg-laeuft-an-artikel14536744"
+      "url": "https://www.diepresse.com/41590689/trump-kaschiert-seine-planlosigkeit-im-iran-mit-bomben"
     },
     {
       "actors": [
-        "South Sudan"
+        "Argentina"
       ],
-      "domain": "radiotamazuj.org",
-      "id": "evt_8e3f41f5391a094b",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "fighting"
+      "domain": "perfil.com",
+      "id": "evt_d85605406a13105c",
+      "language": "Spanish",
+      "matched_regions": [
+        "israel"
       ],
-      "region": "Global",
+      "matched_themes": [],
+      "region": "MENA",
       "score": 2.0,
       "score_breakdown": {
-        "region": 0.0,
-        "themes": 2.0,
+        "region": 2.0,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "South Sudan",
+      "seen_date": "20270102T130000Z",
+      "source_country": "Argentina",
       "tier": "monitor",
-      "title": "Fighting erupts in North Darfur Kernoi Locality",
+      "title": "Irán confirmó 97 muertos tras ataque de EE . UU . e Israel : exige respuesta internacional y defiende su legítima defensa",
       "tone": null,
-      "url": "https://www.radiotamazuj.org/en/news/article/fighting-erupts-in-north-darfurs-kernoi-locality"
+      "url": "https://www.perfil.com/politica/iran-confirmo-97-muertos-tras-ataque-de-ee.uu.-e-israel-exige-respuesta-internacional-y-defiende-su-legitima-defensa-a77L22a9ohQe"
+    },
+    {
+      "actors": [
+        "Iran"
+      ],
+      "domain": "iranpressnews.com",
+      "id": "evt_562ec80c2c5ce41b",
+      "language": "Persian",
+      "matched_regions": [
+        "iran"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Iran",
+      "tier": "monitor",
+      "title": "IranPressNews : ايران پرس نيوز اخبار ايران و جهان",
+      "tone": null,
+      "url": "https://iranpressnews.com/source/246625.htm"
+    },
+    {
+      "actors": [
+        "Indonesia"
+      ],
+      "domain": "cnnindonesia.com",
+      "id": "evt_021fd66bfb23cd17",
+      "language": "Indonesian",
+      "matched_regions": [
+        "israel"
+      ],
+      "matched_themes": [],
+      "region": "MENA",
+      "score": 2.0,
+      "score_breakdown": {
+        "region": 2.0,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T130000Z",
+      "source_country": "Indonesia",
+      "tier": "monitor",
+      "title": "Serangan AS - Israel Sasar Markas PMF di Irak , 10 Orang Tewas",
+      "tone": null,
+      "url": "https://www.cnnindonesia.com/internasional/20270102170256-124-1445505/serangan-as-israel-sasar-markas-pmf-di-irak-10-orang-tewas"
     },
     {
       "actors": [
         "United States"
       ],
-      "domain": "dailyherald.com",
-      "id": "evt_150149e057fa83ff",
-      "language": "English",
+      "domain": "noticiassin.com",
+      "id": "evt_2c52cd7c17c89c66",
+      "language": "Spanish",
       "matched_regions": [
-        "china"
+        "israel"
       ],
       "matched_themes": [],
-      "region": "Asia-Pacífico",
+      "region": "MENA",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
+      "seen_date": "20270102T130000Z",
       "source_country": "United States",
       "tier": "monitor",
-      "title": "AI turbulent 2026 : Rogue agents , US - China race and Nvidia scandal",
+      "title": "Irán eleva a 97 los muertos por ataques de EE . UU . e Israel",
       "tone": null,
-      "url": "https://www.dailyherald.com/2026/12/30/ai-turbulent-2026/"
+      "url": "https://noticiassin.com/mundo/asia/2027/01/02/iran-eleva-a-97-los-muertos-por-ataques-de-ee-uu-e-israel-2198862/"
     },
     {
       "actors": [
-        "Denmark"
+        "Indonesia"
       ],
-      "domain": "jyllands-posten.dk",
-      "id": "evt_731a1871e18cc5c6",
-      "language": "Danish",
+      "domain": "antaranews.com",
+      "id": "evt_d44e4a2bae55ecd6",
+      "language": "Indonesian",
       "matched_regions": [
-        "ukraine"
+        "iran"
       ],
       "matched_themes": [],
-      "region": "Europa del Este",
+      "region": "MENA",
       "score": 2.0,
       "score_breakdown": {
         "region": 2.0,
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Denmark",
+      "seen_date": "20270102T130000Z",
+      "source_country": "Indonesia",
       "tier": "monitor",
-      "title": "Både Rusland og Ukraine melder om angreb kort før nytårsvåbenhvile",
+      "title": "IAEA terima laporan Iran soal serangan ke fasilitas nuklir Fordow",
       "tone": null,
-      "url": "https://jyllands-posten.dk/international/ECE19961878/baade-rusland-og-ukraine-melder-om-angreb-kort-foer-nytaarsvaabenhvile/"
+      "url": "https://www.antaranews.com/berita/5947535/iaea-terima-laporan-iran-soal-serangan-ke-fasilitas-nuklir-fordow"
     },
     {
       "actors": [
-        "India"
+        "Austria"
       ],
-      "domain": "prokerala.com",
-      "id": "evt_997c879741cbd6a0",
-      "language": "English",
+      "domain": "orf.at",
+      "id": "evt_a431eed9cec3cabd",
+      "language": "German",
       "matched_regions": [
-        "china"
-      ],
-      "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "India",
-      "tier": "monitor",
-      "title": "China digital repression model deepens threats to press freedom in Southeast Asia",
-      "tone": null,
-      "url": "https://www.prokerala.com/news/articles/a1855423.html"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "memphissun.com",
-      "id": "evt_b1a9b4900802fa9a",
-      "language": "English",
-      "matched_regions": [
-        "china"
+        "taiwan"
       ],
       "matched_themes": [],
       "region": "Asia-Pacífico",
@@ -1234,70 +2422,72 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
+      "seen_date": "20270102T130000Z",
+      "source_country": "Austria",
       "tier": "monitor",
-      "title": "Yearender : China - Egypt partnership opens new horizons in landmark year",
+      "title": "Taiwans Vizepräsidentin besuchte überraschend Österreich",
       "tone": null,
-      "url": "http://www.memphissun.com/news/279533412/yearender-china-egypt-partnership-opens-new-horizons-in-landmark-year"
+      "url": "https://orf.at/stories/3452647/"
     },
     {
       "actors": [
-        "United States"
+        "Italy"
       ],
-      "domain": "nbcwashington.com",
-      "id": "evt_1905210bbab0d0e3",
-      "language": "English",
+      "domain": "agensir.it",
+      "id": "evt_05d07fcbe465c46f",
+      "language": "Italian",
       "matched_regions": [
-        "china"
+        "nato"
       ],
       "matched_themes": [],
-      "region": "Asia-Pacífico",
-      "score": 2.0,
-      "score_breakdown": {
-        "region": 2.0,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Pentagon says China has advanced its military capabilities – NBC4 Washington",
-      "tone": null,
-      "url": "https://www.nbcwashington.com/news/national-international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/4201143/"
-    },
-    {
-      "actors": [
-        "Canada"
-      ],
-      "domain": "niagarafallsreview.ca",
-      "id": "evt_27bc1fad991e290a",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "strike"
-      ],
       "region": "Global",
       "score": 1.5,
       "score_breakdown": {
-        "region": 0.0,
-        "themes": 1.5,
+        "region": 1.5,
+        "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Canada",
+      "seen_date": "20270102T131500Z",
+      "source_country": "Italy",
       "tier": "monitor",
-      "title": "A vessel is ablaze after a projectile strike off the UAE coast and other Mideast news",
+      "title": "Giornata mondiale Pace : mons . Crociata ( Latina ),  Un uso dissennato della tecnica genera rischi mortali per la dignità e la libertà della persona umana",
       "tone": null,
-      "url": "https://www.niagarafallsreview.ca/business/a-vessel-is-ablaze-after-a-projectile-strike-off-the-uae-coast-and-other-mideast-news/article_0fd4cc47-5619-5e92-ab60-56eb4057c12a.html"
+      "url": "https://www.agensir.it/quotidiano/2027/1/2/giornata-mondiale-pace-mons-crociata-latina-un-uso-dissennato-della-tecnica-genera-rischi-mortali-per-la-dignita-e-la-liberta-della-persona-umana/"
     },
     {
-      "actors": [],
-      "domain": "anlatilaninotesi.com.tr",
-      "id": "evt_7bc5dc2224a4d743",
-      "language": "Turkish",
+      "actors": [
+        "Australia"
+      ],
+      "domain": "westernadvocate.com.au",
+      "id": "evt_ff89e9357da2af3f",
+      "language": "English",
       "matched_regions": [
-        "yemen"
+        "kashmir"
+      ],
+      "matched_themes": [],
+      "region": "Asia del Sur",
+      "score": 1.5,
+      "score_breakdown": {
+        "region": 1.5,
+        "themes": 0.0,
+        "tone": 0.0
+      },
+      "seen_date": "20270102T131500Z",
+      "source_country": "Australia",
+      "tier": "monitor",
+      "title": "Kashmir avalanches kill 72 as rescue enters third day",
+      "tone": null,
+      "url": "https://www.westernadvocate.com.au/story/9416362/kashmir-avalanches-kill-72-as-rescue-enters-third-day/"
+    },
+    {
+      "actors": [
+        "Lebanon"
+      ],
+      "domain": "lebanondebate.com",
+      "id": "evt_17b7eda75f218764",
+      "language": "Arabic",
+      "matched_regions": [
+        "lebanon"
       ],
       "matched_themes": [],
       "region": "MENA",
@@ -1307,137 +2497,12 @@
         "themes": 0.0,
         "tone": 0.0
       },
-      "seen_date": "20261230T134500Z",
-      "source_country": "",
+      "seen_date": "20270102T131500Z",
+      "source_country": "Lebanon",
       "tier": "monitor",
-      "title": "Yemende Husiler ile Suudi Arabistan arasındaki gerilim tırmanıyor : Karşılıklı saldırı açıklamaları",
+      "title": "بعد جليلي ... إيران تنعى باقري كني | Lebanon Debate",
       "tone": null,
-      "url": "https://anlatilaninotesi.com.tr/20261230/yemende-husiler-ile-suudi-arabistan-arasindaki-gerilim-tirmaniyor-karsilikli-saldiri-aciklamalari-1111362962.html"
-    },
-    {
-      "actors": [
-        "United Kingdom"
-      ],
-      "domain": "aol.co.uk",
-      "id": "evt_55003d65c081fcbf",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "attack"
-      ],
-      "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United Kingdom",
-      "tier": "monitor",
-      "title": "Record sightings , fatal attacks , brutal culls : why 2026 was the year of the bear",
-      "tone": null,
-      "url": "https://www.aol.co.uk/articles/record-sightings-fatal-attacks-brutal-130021000.html"
-    },
-    {
-      "actors": [
-        "Ghana"
-      ],
-      "domain": "ghanamma.com",
-      "id": "evt_2704aede2832af84",
-      "language": "English",
-      "matched_regions": [
-        "niger"
-      ],
-      "matched_themes": [],
-      "region": "Sahel",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Ghana",
-      "tier": "monitor",
-      "title": "Boko Haram Ambush Kills 12 Cameroonian Soldiers Near Nigeria – Ghanamma . com",
-      "tone": null,
-      "url": "https://www.ghanamma.com/2026/12/30/boko-haram-ambush-kills-12-cameroonian-soldiers-near-nigeria-3/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "dailykos.com",
-      "id": "evt_7ac5a2bcfb08bf84",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "Rogue nation strikes again",
-      "tone": null,
-      "url": "https://www.dailykos.com/stories/2026/12/30/800148502/community/rogue-nation-strikes-again/"
-    },
-    {
-      "actors": [
-        "United States"
-      ],
-      "domain": "kdhnews.com",
-      "id": "evt_0009b9fe239010c5",
-      "language": "English",
-      "matched_regions": [],
-      "matched_themes": [
-        "strike"
-      ],
-      "region": "Global",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 0.0,
-        "themes": 1.5,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "United States",
-      "tier": "monitor",
-      "title": "A vessel is ablaze after a projectile strike off the UAE coast and other Mideast news",
-      "tone": null,
-      "url": "https://kdhnews.com/news/nation/a-vessel-is-ablaze-after-a-projectile-strike-off-the-uae-coast-and-other-mideast/article_c3c9fe69-3d8e-52d6-9da4-f2900327e1db.html"
-    },
-    {
-      "actors": [
-        "Ghana"
-      ],
-      "domain": "ghanamma.com",
-      "id": "evt_ec037384174972b2",
-      "language": "English",
-      "matched_regions": [
-        "burkina"
-      ],
-      "matched_themes": [],
-      "region": "Sahel",
-      "score": 1.5,
-      "score_breakdown": {
-        "region": 1.5,
-        "themes": 0.0,
-        "tone": 0.0
-      },
-      "seen_date": "20261230T134500Z",
-      "source_country": "Ghana",
-      "tier": "monitor",
-      "title": "Wuru emerges as security flashpoint amid concerns over jihadists infiltration along Ghana - Burkina Faso border – Ghanamma . com",
-      "tone": null,
-      "url": "https://www.ghanamma.com/2026/12/30/wuru-emerges-as-security-flashpoint-amid-concerns-over-jihadists-infiltration-along-ghana-burkina-faso-border-3/"
+      "url": "https://www.lebanondebate.com/article/917930-%D8%A8%D8%B9%D8%AF-%D8%AC%D9%84%D9%8A%D9%84%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D9%86%D8%B9%D9%89-%D8%A8%D8%A7%D9%82%D8%B1%D9%8A-%D9%83%D9%86%D9%8A"
     }
   ],
   "filters": {
@@ -1451,13 +2516,13 @@
     "tone_negative_threshold": -5.0,
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-30T14:17:37Z",
+  "generated_at": "2027-01-02T13:45:07Z",
   "query_window": "last 24h",
   "source": "GDELT 2.0 DOC API",
   "tier_counts": {
-    "high": 6,
-    "medium": 15,
-    "monitor": 34
+    "high": 11,
+    "medium": 33,
+    "monitor": 52
   },
-  "total_events": 55
+  "total_events": 96
 }
